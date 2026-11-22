@@ -41,5 +41,7 @@ export interface UserSettingsDto {
   language1Tag: string;
   language2Tag: string;
   vocabularyBatchSize: number;
+  successfulAttemptsToLearn: number;
+  daysAfterLastLearn: number;
   theme: AppTheme;
 }

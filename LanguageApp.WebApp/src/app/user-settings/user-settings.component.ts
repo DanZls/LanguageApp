@@ -57,6 +57,22 @@ export class UserSettingsComponent {
     this.notificationService.info('Batch size updated.', 1800);
   }
 
+  setSuccessfulAttemptsToLearn(event: Event): void {
+    const input = event.target as HTMLInputElement;
+
+    this.userSettings.setSuccessfulAttemptsToLearn(input.valueAsNumber);
+    input.value = String(this.userSettings.successfulAttemptsToLearn());
+    this.notificationService.info('Successful attempts updated.', 1800);
+  }
+
+  setDaysAfterLastLearn(event: Event): void {
+    const input = event.target as HTMLInputElement;
+
+    this.userSettings.setDaysAfterLastLearn(input.valueAsNumber);
+    input.value = String(this.userSettings.daysAfterLastLearn());
+    this.notificationService.info('Repetition interval updated.', 1800);
+  }
+
   setAudioLoudness(event: Event): void {
     const loudnessPercent = (event.target as HTMLInputElement).valueAsNumber;
 

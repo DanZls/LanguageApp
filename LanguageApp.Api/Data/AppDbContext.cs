@@ -25,6 +25,8 @@ public class AppDbContext : DbContext {
 			settings.Property(s => s.Language2Tag).HasMaxLength(10);
 			settings.Property(s => s.Theme).HasMaxLength(10);
 			settings.Property(s => s.VocabularyBatchSize).HasDefaultValue(UserSettings.DefaultVocabularyBatchSize);
+			settings.Property(s => s.SuccessfulAttemptsToLearn).HasDefaultValue(UserSettings.DefaultSuccessfulAttemptsToLearn);
+			settings.Property(s => s.DaysAfterLastLearn).HasDefaultValue(UserSettings.DefaultDaysAfterLastLearn);
 		});
 
 		// 1:1 with Translation; the audio column is named "Pronunciation" (a property can't share its type's name)

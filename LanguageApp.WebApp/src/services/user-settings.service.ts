@@ -14,6 +14,10 @@ export class UserSettingsService {
   readonly languages = ['ru', 'de'];
   readonly minBatchSize = 5;
   readonly maxBatchSize = 200;
+  readonly minSuccessfulAttempts = 1;
+  readonly maxSuccessfulAttempts = 10;
+  readonly minDaysAfterLastLearn = 1;
+  readonly maxDaysAfterLastLearn = 365;
 
   // The email stays in localStorage; everything else lives in the backend (UserSettings table)
   readonly userEmail = signal('dan.zloschastiev@gmail.com');
@@ -23,6 +27,8 @@ export class UserSettingsService {
   readonly language1Tag = signal(this.languages[0]);
   readonly language2Tag = signal(this.languages[1]);
   readonly vocabularyBatchSize = signal(50);
+  readonly successfulAttemptsToLearn = signal(2);
+  readonly daysAfterLastLearn = signal(3);
   readonly theme = signal<AppTheme>('light');
 
   private saveTimer: ReturnType<typeof setTimeout> | undefined;
@@ -100,6 +106,28 @@ export class UserSettingsService {
     this.scheduleSave();
   }
 
+  setSuccessfulAttemptsToLearn(value: number): void {
+    if (!Number.isFinite(value)) {
+      return;
+    }
+
+    this.successfulAttemptsToLearn.set(
+      Math.min(this.maxSuccessfulAttempts, Math.max(this.minSuccessfulAttempts, Math.round(value))),
+    );
+    this.scheduleSave();
+  }
+
+  setDaysAfterLastLearn(value: number): void {
+    if (!Number.isFinite(value)) {
+      return;
+    }
+
+    this.daysAfterLastLearn.set(
+      Math.min(this.maxDaysAfterLastLearn, Math.max(this.minDaysAfterLastLearn, Math.round(value))),
+    );
+    this.scheduleSave();
+  }
+
   setTheme(theme: AppTheme): void {
     this.theme.set(theme);
     this.scheduleSave();
@@ -133,6 +161,10 @@ export class UserSettingsService {
       this.language2Tag.set(settings.language2Tag);
     }
     this.vocabularyBatchSize.set(settings.vocabularyBatchSize || this.vocabularyBatchSize());
+    this.successfulAttemptsToLearn.set(
+      settings.successfulAttemptsToLearn || this.successfulAttemptsToLearn(),
+    );
+    this.daysAfterLastLearn.set(settings.daysAfterLastLearn || this.daysAfterLastLearn());
     this.theme.set(settings.theme === 'dark' ? 'dark' : 'light');
   }
 
@@ -149,6 +181,8 @@ export class UserSettingsService {
       language1Tag: this.language1Tag(),
       language2Tag: this.language2Tag(),
       vocabularyBatchSize: this.vocabularyBatchSize(),
+      successfulAttemptsToLearn: this.successfulAttemptsToLearn(),
+      daysAfterLastLearn: this.daysAfterLastLearn(),
       theme: this.theme(),
     };
 

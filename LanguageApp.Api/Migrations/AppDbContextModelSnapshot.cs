@@ -180,6 +180,11 @@ namespace LanguageApp.Dotnet.Migrations
                     b.Property<bool>("AutoPlayAudio")
                         .HasColumnType("bit");
 
+                    b.Property<int>("DaysAfterLastLearn")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasDefaultValue(3);
+
                     b.Property<string>("Language1Tag")
                         .IsRequired()
                         .HasMaxLength(10)
@@ -189,6 +194,11 @@ namespace LanguageApp.Dotnet.Migrations
                         .IsRequired()
                         .HasMaxLength(10)
                         .HasColumnType("nvarchar(10)");
+
+                    b.Property<int>("SuccessfulAttemptsToLearn")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasDefaultValue(2);
 
                     b.Property<string>("Theme")
                         .IsRequired()

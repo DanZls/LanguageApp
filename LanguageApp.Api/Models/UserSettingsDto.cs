@@ -4,5 +4,7 @@ public record UserSettingsDto(
 	string Language1Tag,
 	string Language2Tag,
 	int VocabularyBatchSize,
+	int SuccessfulAttemptsToLearn,
+	int DaysAfterLastLearn,
 	string Theme
 );

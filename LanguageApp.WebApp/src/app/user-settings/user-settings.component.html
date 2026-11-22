@@ -61,6 +61,48 @@
         />
       </label>
 
+        <label class="field field--inline" for="successful-attempts">
+          <span class="field__text">
+            <span class="field__label">Successful attempts to learn</span>
+            <span class="field__hint">
+              Correct answers needed before a term counts as learned (allowed:
+              {{ userSettings.minSuccessfulAttempts }} to {{ userSettings.maxSuccessfulAttempts }})
+            </span>
+          </span>
+          <input
+            id="successful-attempts"
+            class="field__number"
+            type="number"
+            inputmode="numeric"
+            [min]="userSettings.minSuccessfulAttempts"
+            [max]="userSettings.maxSuccessfulAttempts"
+            step="1"
+            [value]="userSettings.successfulAttemptsToLearn()"
+            (change)="setSuccessfulAttemptsToLearn($event)"
+          />
+        </label>
+
+        <label class="field field--inline" for="days-after-last-learn">
+          <span class="field__text">
+            <span class="field__label">Days between repetitions</span>
+            <span class="field__hint">
+              Days before a learned term shows up again (allowed:
+              {{ userSettings.minDaysAfterLastLearn }} to {{ userSettings.maxDaysAfterLastLearn }})
+            </span>
+          </span>
+          <input
+            id="days-after-last-learn"
+            class="field__number"
+            type="number"
+            inputmode="numeric"
+            [min]="userSettings.minDaysAfterLastLearn"
+            [max]="userSettings.maxDaysAfterLastLearn"
+            step="1"
+            [value]="userSettings.daysAfterLastLearn()"
+            (change)="setDaysAfterLastLearn($event)"
+          />
+        </label>
+
       <div class="field-pair">
           <label class="field">
             <span class="field__label">Language 1</span>

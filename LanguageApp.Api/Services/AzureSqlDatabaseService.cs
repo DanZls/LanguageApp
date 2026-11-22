@@ -14,20 +14,25 @@ public class AzureSqlDatabaseService(AppDbContext db)
 		string language1Tag,
 		string language2Tag
 	) {
-		int successfulAttemptsToLearn = 2;
-		int daysAfterLastLearn = 3;
-		// Translations learned on day D become available again on day D + 3 at 00:00,
-		// so anything learned before the start of (today - (days - 1)) is due.
+		// Users without a saved row (or unknown emails) get defaults
+		UserSettings settings = await _db.UserSettingsTable
+			.AsNoTracking()
+			.FirstOrDefaultAsync(s => s.User.Email == userEmail)
+			?? new UserSettings();
+		int batchMaxSize = settings.VocabularyBatchSize > 0
+			? settings.VocabularyBatchSize
+			: UserSettings.DefaultVocabularyBatchSize;
+		int successfulAttemptsToLearn = settings.SuccessfulAttemptsToLearn > 0
+			? settings.SuccessfulAttemptsToLearn
+			: UserSettings.DefaultSuccessfulAttemptsToLearn;
+		int daysAfterLastLearn = settings.DaysAfterLastLearn > 0
+			? settings.DaysAfterLastLearn
+			: UserSettings.DefaultDaysAfterLastLearn;
+
+		// Translations learned on day D become available again on day D + N at 00:00,
+		// so anything learned before the start of (today - (N - 1)) is due.
 		DateTimeOffset now = DateTimeOffset.Now;
 		DateTimeOffset lastLearnCutoff = new DateTimeOffset(now.Date.AddDays(-(daysAfterLastLearn - 1)), now.Offset);
-
-		int batchMaxSize = await _db.UserSettingsTable
-			.AsNoTracking()
-			.Where(s => s.User.Email == userEmail)
-			.Select(s => s.VocabularyBatchSize)
-			.FirstOrDefaultAsync();
-		if (batchMaxSize <= 0)
-			batchMaxSize = UserSettings.DefaultVocabularyBatchSize;
 
 		// Lightweight projection (no audio blob); the batch is the lowest-frequency due translations
 		var batch = await _db.TranslationLearningInfoTable
@@ -192,6 +197,14 @@ public class AzureSqlDatabaseService(AppDbContext db)
 			|| dto.VocabularyBatchSize > UserSettings.MaxVocabularyBatchSize)
 			throw new ArgumentException(
 				$"Batch size must be between {UserSettings.MinVocabularyBatchSize} and {UserSettings.MaxVocabularyBatchSize}.");
+		if (dto.SuccessfulAttemptsToLearn < UserSettings.MinSuccessfulAttemptsToLearn
+			|| dto.SuccessfulAttemptsToLearn > UserSettings.MaxSuccessfulAttemptsToLearn)
+			throw new ArgumentException(
+				$"Successful attempts must be between {UserSettings.MinSuccessfulAttemptsToLearn} and {UserSettings.MaxSuccessfulAttemptsToLearn}.");
+		if (dto.DaysAfterLastLearn < UserSettings.MinDaysAfterLastLearn
+			|| dto.DaysAfterLastLearn > UserSettings.MaxDaysAfterLastLearn)
+			throw new ArgumentException(
+				$"Days after last learn must be between {UserSettings.MinDaysAfterLastLearn} and {UserSettings.MaxDaysAfterLastLearn}.");
 		if (double.IsNaN(dto.AudioLoudness))
 			throw new ArgumentException("Invalid audio loudness.");
 
@@ -205,6 +218,8 @@ public class AzureSqlDatabaseService(AppDbContext db)
 		user.Settings.Language1Tag = dto.Language1Tag;
 		user.Settings.Language2Tag = dto.Language2Tag;
 		user.Settings.VocabularyBatchSize = dto.VocabularyBatchSize;
+		user.Settings.SuccessfulAttemptsToLearn = dto.SuccessfulAttemptsToLearn;
+		user.Settings.DaysAfterLastLearn = dto.DaysAfterLastLearn;
 		user.Settings.Theme = dto.Theme;
 		await _db.SaveChangesAsync();
 		return ToDto(user.Settings);
@@ -212,7 +227,8 @@ public class AzureSqlDatabaseService(AppDbContext db)
 
 
 	private static UserSettingsDto ToDto(UserSettings s) =>
-		new(s.AutoPlayAudio, s.AudioLoudness, s.Language1Tag, s.Language2Tag, s.VocabularyBatchSize, s.Theme);
+		new(s.AutoPlayAudio, s.AudioLoudness, s.Language1Tag, s.Language2Tag, s.VocabularyBatchSize,
+			s.SuccessfulAttemptsToLearn, s.DaysAfterLastLearn, s.Theme);
 
 
 	private async Task<int> GetUserId (string userEmail) {
