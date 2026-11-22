@@ -19,7 +19,7 @@ export class UserSettingsService {
   readonly minDaysAfterLastLearn = 1;
   readonly maxDaysAfterLastLearn = 365;
 
-  // The email stays in localStorage; everything else lives in the backend (UserSettings table)
+  // The email and theme stay in localStorage; everything else lives in the backend (UserSettings table)
   readonly userEmail = signal('dan.zloschastiev@gmail.com');
   readonly autoPlayAudio = signal(false);
   readonly audioLoudness = signal(0.8);
@@ -40,6 +40,10 @@ export class UserSettingsService {
     private readonly httpService: TranslationHttpService,
   ) {
     const storedUserEmail = this.localStorageService.getUserEmail();
+
+    if (this.localStorageService.getTheme() === 'dark') {
+      this.theme.set('dark');
+    }
 
     if (storedUserEmail) {
       this.userEmail.set(storedUserEmail);
@@ -130,7 +134,7 @@ export class UserSettingsService {
 
   setTheme(theme: AppTheme): void {
     this.theme.set(theme);
-    this.scheduleSave();
+    this.localStorageService.setTheme(theme);
   }
 
   toggleTheme(): void {
@@ -165,7 +169,6 @@ export class UserSettingsService {
       settings.successfulAttemptsToLearn || this.successfulAttemptsToLearn(),
     );
     this.daysAfterLastLearn.set(settings.daysAfterLastLearn || this.daysAfterLastLearn());
-    this.theme.set(settings.theme === 'dark' ? 'dark' : 'light');
   }
 
   private scheduleSave(): void {
@@ -183,7 +186,6 @@ export class UserSettingsService {
       vocabularyBatchSize: this.vocabularyBatchSize(),
       successfulAttemptsToLearn: this.successfulAttemptsToLearn(),
       daysAfterLastLearn: this.daysAfterLastLearn(),
-      theme: this.theme(),
     };
 
     try {

@@ -4,7 +4,6 @@ public class AzureSqlDatabaseService(AppDbContext db)
 {
 	private readonly AppDbContext _db = db;
 	private static readonly string[] AllowedLanguages = ["ru", "de"];
-	private static readonly string[] AllowedThemes = ["light", "dark"];
 
 
   // Returns the whole "current bucket" of due translations (see the selection rules below), so the
@@ -200,8 +199,6 @@ public class AzureSqlDatabaseService(AppDbContext db)
 	public async Task<UserSettingsDto> SaveUserSettings(string userEmail, UserSettingsDto dto) {
 		if (!AllowedLanguages.Contains(dto.Language1Tag) || !AllowedLanguages.Contains(dto.Language2Tag))
 			throw new ArgumentException("Unsupported language tag.");
-		if (!AllowedThemes.Contains(dto.Theme))
-			throw new ArgumentException("Unsupported theme.");
 		if (dto.VocabularyBatchSize < UserSettings.MinVocabularyBatchSize
 			|| dto.VocabularyBatchSize > UserSettings.MaxVocabularyBatchSize)
 			throw new ArgumentException(
@@ -229,7 +226,6 @@ public class AzureSqlDatabaseService(AppDbContext db)
 		user.Settings.VocabularyBatchSize = dto.VocabularyBatchSize;
 		user.Settings.SuccessfulAttemptsToLearn = dto.SuccessfulAttemptsToLearn;
 		user.Settings.DaysAfterLastLearn = dto.DaysAfterLastLearn;
-		user.Settings.Theme = dto.Theme;
 		await _db.SaveChangesAsync();
 		return ToDto(user.Settings);
 	}
@@ -237,7 +233,7 @@ public class AzureSqlDatabaseService(AppDbContext db)
 
 	private static UserSettingsDto ToDto(UserSettings s) =>
 		new(s.AutoPlayAudio, s.AudioLoudness, s.Language1Tag, s.Language2Tag, s.VocabularyBatchSize,
-			s.SuccessfulAttemptsToLearn, s.DaysAfterLastLearn, s.Theme);
+			s.SuccessfulAttemptsToLearn, s.DaysAfterLastLearn);
 
 
 	private async Task<int> GetUserId (string userEmail) {

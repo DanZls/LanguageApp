@@ -43,5 +43,4 @@ export interface UserSettingsDto {
   vocabularyBatchSize: number;
   successfulAttemptsToLearn: number;
   daysAfterLastLearn: number;
-  theme: AppTheme;
 }

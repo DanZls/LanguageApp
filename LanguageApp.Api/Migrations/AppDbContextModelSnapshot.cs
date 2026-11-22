@@ -200,11 +200,6 @@ namespace LanguageApp.Dotnet.Migrations
                         .HasColumnType("int")
                         .HasDefaultValue(2);
 
-                    b.Property<string>("Theme")
-                        .IsRequired()
-                        .HasMaxLength(10)
-                        .HasColumnType("nvarchar(10)");
-
                     b.Property<int>("VocabularyBatchSize")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int")

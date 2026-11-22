@@ -23,7 +23,6 @@ public class AppDbContext : DbContext {
 				.OnDelete(DeleteBehavior.Cascade);
 			settings.Property(s => s.Language1Tag).HasMaxLength(10);
 			settings.Property(s => s.Language2Tag).HasMaxLength(10);
-			settings.Property(s => s.Theme).HasMaxLength(10);
 			settings.Property(s => s.VocabularyBatchSize).HasDefaultValue(UserSettings.DefaultVocabularyBatchSize);
 			settings.Property(s => s.SuccessfulAttemptsToLearn).HasDefaultValue(UserSettings.DefaultSuccessfulAttemptsToLearn);
 			settings.Property(s => s.DaysAfterLastLearn).HasDefaultValue(UserSettings.DefaultDaysAfterLastLearn);

@@ -19,5 +19,4 @@ public class UserSettings {
 	public const int DefaultDaysAfterLastLearn = 3;
 	public const int MinDaysAfterLastLearn = 1;
 	public const int MaxDaysAfterLastLearn = 365;
-	public string Theme { get; set; } = "light";
 }
