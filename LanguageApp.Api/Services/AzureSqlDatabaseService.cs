@@ -48,6 +48,7 @@ public class AzureSqlDatabaseService(AppDbContext db)
 			.Select(tlInfo => new {
 				tlInfo.Id,
 				tlInfo.LastViewAt,
+				tlInfo.LastLearnAt,
 				FrequencyIndex = tlInfo.Translation.FrequencyIndex!.Value,
 			})
 			.ToListAsync();
@@ -55,11 +56,19 @@ public class AzureSqlDatabaseService(AppDbContext db)
 		if (batch.Count == 0)
 			return [];
 
-		// Only translations from the same frequency bucket as the first one are served together,
-		// least recently viewed first (never viewed first), then by frequency
+		// Already-learned translations (learned at least once) take priority: if the batch has any,
+		// the first batchMaxSize of them are used. Otherwise fall back to the frequency bucket.
+		var learnedItems = batch
+			.Where(t => t.LastLearnAt != null)
+			.Take(batchMaxSize)
+			.ToList();
 		int firstBucket = (int)Math.Floor((double)batch.First().FrequencyIndex / batchMaxSize);
-		var bucketItems = batch
+		var nonLearnedItems = batch
 			.Where(t => (int)Math.Floor((double)t.FrequencyIndex / batchMaxSize) == firstBucket)
+			.ToList();
+		var selectedItems = (learnedItems.Count != 0) ? learnedItems : nonLearnedItems;
+		
+		var bucketItems = selectedItems
 			.OrderBy(t => t.LastViewAt)
 			.ThenBy(t => t.FrequencyIndex)
 			.ToList();
