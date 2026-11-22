@@ -1,13 +1,4 @@
 <section class="card card--vocabulary">
-  <div class="card__toolbar">
-    <span class="toolbar-pill">
-      {{ userSettings.language1Tag() }} → {{ userSettings.language2Tag() }}
-    </span>
-    <span class="toolbar-pill" [class.toolbar-pill--active]="userSettings.autoPlayAudio()">
-      Auto-play {{ userSettings.autoPlayAudio() ? 'on' : 'off' }}
-    </span>
-  </div>
-
   <div class="card__body">
     <div class="word-panel">
       <div class="field field--word">
