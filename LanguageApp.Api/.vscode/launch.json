@@ -5,7 +5,7 @@
 			"name": "debug: localhost",
 			"type": "dotnet",
 			"request": "launch",
-			"projectPath": "${workspaceFolder}/LanguageApp.Dotnet.csproj",
+			"projectPath": "${workspaceFolder}/src/LanguageApp.Api/LanguageApp.Api.csproj",
 			// "serverReadyAction": {
 			// 	"action": "openExternally",
 			// 	"pattern": "\\bNow listening on:\\s+(https?://\\S+)",

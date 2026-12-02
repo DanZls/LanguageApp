@@ -12,7 +12,7 @@
       "label": "build-api",
       "command": "dotnet",
       "type": "process",
-      "args": ["build", "${workspaceFolder}/LanguageApp.Api/LanguageApp.Dotnet.csproj"],
+      "args": ["build", "${workspaceFolder}/LanguageApp.Api/src/LanguageApp.Api/LanguageApp.Api.csproj"],
       "problemMatcher": "$msCompile"
     },
     {

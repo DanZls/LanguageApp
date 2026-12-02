@@ -24,13 +24,13 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore ./LanguageApp.Api/LanguageApp.Dotnet.csproj -r linux-x64
+        run: dotnet restore ./LanguageApp.Api/src/LanguageApp.Api/LanguageApp.Api.csproj -r linux-x64
 
       - name: Build
-        run: dotnet build ./LanguageApp.Api/LanguageApp.Dotnet.csproj --configuration Release --no-restore -r linux-x64
+        run: dotnet build ./LanguageApp.Api/src/LanguageApp.Api/LanguageApp.Api.csproj --configuration Release --no-restore -r linux-x64
 
       - name: Publish
-        run: dotnet publish ./LanguageApp.Api/LanguageApp.Dotnet.csproj --configuration Release --no-build --output ./publish -r linux-x64 --self-contained false
+        run: dotnet publish ./LanguageApp.Api/src/LanguageApp.Api/LanguageApp.Api.csproj --configuration Release --no-build --output ./publish -r linux-x64 --self-contained false
 
       - name: Upload artifact for deployment jobs
         uses: actions/upload-artifact@v6
