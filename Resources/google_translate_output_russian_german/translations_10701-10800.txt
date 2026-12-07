@@ -1,0 +1,739 @@
+павлин (ru -> de)
+Translations:
+1. (noun; der) Pfau (павлин)
+Definitions:
+1. (noun) Птица из сем. фазановых с нарядным оперением.
+
+опровергать (ru -> de)
+Translations:
+1. (verb) revozieren (опровергать, отменять, отзывать, брать обратно)
+2. (verb) widerlegen (опровергать, оспаривать)
+3. (verb) widerrufen (отменять, опровергать, отказываться, отрекаться)
+4. (verb) bestreiten (оспаривать, опровергать, покрывать издержки, оплачивать, участвовать)
+5. (verb) berichtigen (исправлять, поправлять, выправлять, корректировать, опровергать, улаживать)
+Definitions: (none)
+
+ошейник (ru -> de)
+Translations:
+1. (noun; das) Halsband (ошейник, колье, ожерелье)
+Definitions:
+1. (noun) Ремешок с застёжкой, надеваемый на шею животных.
+
+келья (ru -> de)
+Translations:
+1. (noun; der) Klause (келья, ущелье, горный проход, скит)
+2. (noun; der) Zelle (ячейка, клетка, камера, кабина, секция, келья)
+Definitions:
+1. (noun) Отдельная комната монаха в монастыре.
+
+мольба (ru -> de)
+Translations:
+1. (noun; die) flehende Bitte (мольба)
+2. (noun; die) inständige Bitte (мольба)
+3. (noun; die) Beschwörung (заклинание, мольба, заговаривание)
+4. (noun; das) Flehen (мольба)
+Definitions:
+1. (noun) Горячая просьба.
+
+покаяться (ru -> de)
+Translations:
+1. bereuen
+Definitions: (none)
+
+гостевой (ru -> de)
+Translations:
+1. (adjective) Gäste- (гостевой)
+Definitions:
+1. Предназначенный для временного пребывания (проживания) гостей.
+
+светильник (ru -> de)
+Translations:
+1. (noun; das) Geleucht (свет, блеск, светильник)
+2. (noun; die) Leuchte (лампа, светильник, светило, светоч, фонарь)
+3. (noun; der) Geleuchte (свет, блеск, светильник)
+4. (noun; der) Blaker (светильник)
+Definitions:
+1. (noun) Большая лампа, осветительный прибор.
+2. (noun) В старину: лампада, плошка с горящим маслом.
+
+распахиваться (ru -> de)
+Translations:
+1. (verb) aufspringen (подпрыгивать, вскочить, подскакивать, вскакивать, напрыгивать, распахиваться)
+Definitions: (none)
+
+канавка (ru -> de)
+Translations:
+1. (noun; die) Rinne (желоб, лоток, канавка)
+2. (noun; die) Rille (канавка, желобок, дорожка, борозда, гофр)
+3. (noun; der) Nute (паз, канавка)
+4. (noun; der) Einstich (канавка)
+Definitions: (none)
+
+кило (ru -> de)
+Translations:
+1. (noun; das) Kilo (килограмм, кило)
+Definitions:
+1. (noun) То же, что килограмм.
+2. Первая часть сложных слов со знач.: равный тысяче единиц; в тысячу раз больше единицы, обозначенной во второй части слова.
+
+осадок (ru -> de)
+Translations:
+1. (noun; der) Inkrustation (осадок, накипь, налет, образование корки, инкрустация)
+2. (noun; das) Trübe (муть, осадок, шлам, суспензия)
+3. (noun; der) Niederschlag (нокдаун, осадок, конденсат)
+4. (noun; der) Rückstand (недоимка, долг, задолженность, задержка, отставание, осадок)
+5. (noun; der) Bodensatz (осадок, отстой, гуща, муть)
+6. (noun; der) Absatz (осадок, уступ, отступ, каблук, абзац, сбыт)
+7. (noun; das) Sediment (осадок, отстой, отложение)
+8. (noun; der) Residuum (осадок, остаток, пек)
+9. (noun; der) Aussalzung (высаливание, осадок)
+10. (noun; der) Lösungsrückstand (осадок)
+11. (noun; der) Sinkstoff (осадок, осаждающийся материал)
+Definitions:
+1. (noun) Твёрдые частицы, находящиеся в жидкости и осаждающиеся на дно или на стенки сосуда после отстаивания.
+2. (noun) Тяжёлое чувство, остающееся после чего-н.
+
+увешать (ru -> de)
+Translations:
+1. aufhängen
+Definitions:
+1. Вешая что-н. на кого-что-н., закрыть какое-н. пространство.
+
+костяной (ru -> de)
+Translations:
+1. (adjective) knöchern (костяной, костный, костлявый)
+Definitions:
+1. Сделанный из кости, добываемый из неё.
+
+завистливый (ru -> de)
+Translations:
+1. (adjective) neidisch (завистливый)
+2. (adjective) missgünstig (недоброжелательный, неприязненный, завистливый)
+3. (adjective) eifersüchtig (ревнивый, завистливый)
+Definitions:
+1. Постоянно завидующий, полный зависти, выражающий зависть.
+
+прокурить (ru -> de)
+Translations:
+1. Rauch
+Definitions:
+1. Пропитать табачным дымом.
+2. Израсходовать на курение.
+3. Провести какое-н. время куря.
+
+волевой (ru -> de)
+Translations:
+1. (adjective) willensstark (волевой)
+2. (adjective) energisch (энергичный, волевой, напористый)
+3. (adjective) tatkräftig (энергичный, активный, деятельный, волевой)
+Definitions:
+1. Обладающий твёрдой волей, обнаруживающий твёрдую волю.
+
+освоиться (ru -> de)
+Translations:
+1. Machen Sie es sich bequem
+Definitions:
+1. Привыкнуть к чему-н.
+
+разгуливать (ru -> de)
+Translations:
+1. (verb) umhergehen (бродить, разгуливать, расхаживать)
+Definitions:
+1. Прохаживаться, прогуливаться.
+
+медикамент (ru -> de)
+Translations:
+1. (noun; der) Medizin (медицина, лекарство, медикамент)
+2. (noun; die) Arznei (лекарство, медикамент)
+3. (noun; das) Medikament (медикамент, лекарство)
+4. (noun; das) Therapeutikum (медикамент, средство для лечения больных, терапевтическая лечебница)
+Definitions: (none)
+
+наследие (ru -> de)
+Translations:
+1. (noun; die) Erbschaft (наследство, наследие)
+2. (noun; die) Hinterlassenschaft (наследство, наследие)
+3. (noun; der) Nachlass (скидка, уступка, наследство, наследие)
+4. (noun; das) Erbe (наследник, наследство, наследие)
+Definitions:
+1. (noun) Явление культуры, быта и т. п., полученное от предыдущих эпох, от прежних деятелей.
+
+опустошить (ru -> de)
+Translations:
+1. leer
+Definitions:
+1. Сделать пустым, превратить в пустыню, разорить.
+2. Лишить нравственных сил, богатства внутреннего содержания.
+
+стюардесса (ru -> de)
+Translations:
+1. (noun; die) Stewardess (стюардесса, бортпроводница)
+Definitions:
+1. (noun) На самолётах: официантка, бортпроводница.
+
+каштановый (ru -> de)
+Translations:
+1. (adjective) kastanienbraun (каштановый)
+Definitions: (none)
+
+бдительный (ru -> de)
+Translations:
+1. (adjective) überwach (бдительный, бодрствующий, зоркий, чуткий)
+2. (adjective) wachsam (бдительный, чуткий, зоркий, настороже, неусыпный)
+3. (adjective) sprungbereit (бдительный, настороженный, готовый действовать)
+4. (adjective) sprungfertig (бдительный, настороженный, готовый действовать)
+Definitions:
+1. Крайне внимательный, неослабный.
+
+светать (ru -> de)
+Translations:
+1. (verb) tagen (светать, рассветать, заседать)
+2. (verb) dämmern (смеркаться, рассветать, светать, затемнять)
+Definitions:
+1. О восходе солнца: рассветать.
+
+инфляция (ru -> de)
+Translations:
+1. (noun; die) Inflation (инфляция)
+Definitions:
+1. (noun) Чрезмерное увеличение количества обращающихся в стране бумажных денег, вызывающее их обесценение.
+
+таможенник (ru -> de)
+Translations:
+1. (noun; der) Douanier (таможенник)
+2. (noun; der) Zollbeamte (таможенник)
+3. (noun; die) Zöllner (таможенник)
+Definitions:
+1. (noun) Служащий таможни.
+
+преждевременный (ru -> de)
+Translations:
+1. (adjective) unzeitig (несвоевременный, незрелый, неуместный, преждевременный)
+2. (adjective) vorzeitig (досрочный, преждевременный, безвременный)
+3. (adjective) verfrüht (безвременный, преждевременный)
+4. (adjective) früh zeitig (ранний, преждевременный, заблаговременный)
+5. (adjective) zeitig (ранний, своевременный, преждевременный)
+6. (adjective) voreilig (поспешный, опрометчивый, преждевременный)
+Definitions:
+1. Наступивший раньше надлежащего времени, срока.
+
+юлить (ru -> de)
+Translations:
+1. (verb) fickfacken (интриговать, заниматься интригами, вилять, юлить, изворачиваться)
+Definitions:
+1. Суетиться, вертеться (как юла).
+
+окрик (ru -> de)
+Translations:
+1. (noun; der) Anruf (оклик, окрик, вызов, телефонный звонок, запрос)
+2. (noun; der) Anschnauzer (нагоняй, взбучка, головомойка, окрик)
+3. (noun; der) Ranzer (выговор, нагоняй, окрик)
+Definitions:
+1. (noun) Возглас, к-рым окрикивают, окликают кого-н.
+2. (noun) Резкий возглас с приказанием, выговором, угрозой.
+
+питон (ru -> de)
+Translations:
+1. (noun; die) Riesenschlange (питон)
+2. (noun; der) Python (питон)
+Definitions:
+1. (noun) Крупная неядовитая тропическая змея сем. удавов.
+
+озорной (ru -> de)
+Translations:
+1. (adjective) ausgelassen (шаловливый, резвый, необузданный, озорной, бесшабашный, топленый)
+2. (adjective) mutwillig (преднамеренный, шаловливый, озорной)
+3. (adjective) schelmisch (проказливый, шаловливый, плутовской, озорной, лукавый, задорный)
+4. (adjective) spitzbübisch (мошеннический, жуликоватый, плутовской, лукавый, озорной)
+5. (adjective) unartig (шаловливый, озорной, непослушный, невоспитанный)
+6. (adjective) verschmitzt (плутовской, озорной, лукавый, хитрый)
+7. (adjective) schimpflich (гнусный, мерзкий, позорный, позорящий, постыдный, озорной)
+Definitions:
+1. Склонный к озорству, полный озорства.
+
+кокетливый (ru -> de)
+Translations:
+1. (adjective) kokett (кокетливый, игривый)
+2. (adjective) gefallsüchtig (кокетливый)
+Definitions:
+1. Исполненный кокетства, выражающий кокетство.
+
+ломтик (ru -> de)
+Translations:
+1. (noun; die) Scheibe (диск, круг, мишень, шайба, кружок, ломтик)
+2. (noun; die) Schnitte (ломоть, ломтик)
+3. (noun; das) Scheibchen (ломтик)
+Definitions: (none)
+
+мячик (ru -> de)
+Translations:
+1. Ball
+Definitions: (none)
+
+тонус (ru -> de)
+Translations:
+1. (noun; der) Tonus (тонус)
+Definitions:
+1. (noun) Степень жизнедеятельности организма или отдельных тканей.
+
+переминаться (ru -> de)
+Translations:
+1. Shuffle
+Definitions: (none)
+
+оттолкнуться (ru -> de)
+Translations:
+1. abstoßen
+Definitions:
+1. Упёршись во что-н., толчком отодвинуться.
+2. Имея что-н. отправным, исходным пунктом, пойти дальше (в рассуждениях, работе и т. п.).
+
+обрушить (ru -> de)
+Translations:
+1. herunterbringen
+Definitions:
+1. С силой направить, устремить.
+
+качка (ru -> de)
+Translations:
+1. (noun; das) Schaukeln (качание, раскачивание, шатание, колебание, качка, покачивание)
+2. (noun; der) Rollbewegung (качение, качка)
+Definitions:
+1. (noun) Качание судна при волнении.
+
+насос (ru -> de)
+Translations:
+1. (noun; die) Pumpe (насос, помпа)
+Definitions:
+1. (noun) Машина, приспособление для накачивания или выкачивания жидкостей, газов.
+
+гуманный (ru -> de)
+Translations:
+1. (adjective) human (гуманный, человечный, человеческий)
+2. (adjective) menschlich (человеческий, человечный, людской, гуманный, сносный)
+3. (adjective) menschenfreundlich (человечный, гуманный, филантропический)
+Definitions:
+1. Человечный, отзывчивый, культурный.
+
+штурвал (ru -> de)
+Translations:
+1. (noun; das) Steuerrad (штурвал)
+2. (noun; das) Lenkrad (руль, рулевое колесо, штурвал)
+Definitions:
+1. (noun) Рулевое колесо на судне, самолёте, комбайне.
+
+пинать (ru -> de)
+Translations:
+1. (verb) treten (ступать, шагать, стать, вставать, нажимать ногой, пинать)
+2. (verb) stoßen (толкать, пихать, двигать, пинать, ударять, толочь)
+3. (verb) stupsen (подталкивать, пихать, пинать)
+4. (verb) puffen (толкать, пинать, палить)
+Definitions: (none)
+
+благосостояние (ru -> de)
+Translations:
+1. (noun; der) Wohlstand (благосостояние, благоденствие, зажиточность, благополучие, состоятельность, достаток)
+2. (noun; das) Wohlergehen (благополучие, хорошее самочувствие, благосостояние)
+3. (noun; die) Wohlfahrt (благополучие, благоденствие, благотворительность, благосостояние, польза)
+Definitions:
+1. (noun) Достаток, благополучие.
+
+черпать (ru -> de)
+Translations:
+1. (verb) schöpfen (черпать, зачерпнуть, творить, зачерпывать, создавать)
+Definitions:
+1. Доставать каким-н. сосудом из чего-н. жидкого или сыпучего.
+2. Приобретать, извлекать откуда-н.
+
+поговаривать (ru -> de)
+Translations:
+1. sprechen
+Definitions:
+1. От времени до времени возобновлять разговор о чём-н., обсуждая что-н., передавая какие-н. слухи.
+
+черед (ru -> de)
+Translations:
+1. drehen
+Definitions:
+1. (noun) То же, что очередь (в 1, 2 знач.).
+
+сокрушительный (ru -> de)
+Translations:
+1. (adjective) vernichtend (уничтожающий, сокрушительный, пагубный, опустошительный, убийственный)
+Definitions:
+1. Уничтожающий, разрушительный.
+
+грустить (ru -> de)
+Translations:
+1. (verb) sich hintersinnen (грустить, грустно задумываться, тосковать)
+2. (verb) traurig sein (грустить)
+3. (verb) sich grämen (скорбеть, грустить, печалиться, тосковать, горевать, убиваться)
+Definitions:
+1. Испытывать чувство грусти.
+
+шальной (ru -> de)
+Translations:
+1. (adjective) stürmisch (бурный, буйный, шальной, порывистый)
+2. (adjective) toll (бешеный, сумасшедший, безумный, сумасбродный, шальной, буйный)
+3. (adjective) wild (дикий, одичавший, одичалый, первобытный, нетронутый, шальной)
+Definitions:
+1. Шалый, безрассудный, безудержный.
+
+золоченый (ru -> de)
+Translations:
+1. (adjective) vergoldet (золоченый, позолоченный)
+Definitions:
+1. Покрытый слоем золота.
+
+гетто (ru -> de)
+Translations:
+1. (noun; das) Ghetto (гетто)
+Definitions:
+1. (noun) Особые еврейские городские кварталы, за пределами к-рых евреи не имели права селиться и к-рые сохранились в нек-рых странах, где существует расовая дискриминация.
+
+вытряхнуть (ru -> de)
+Translations:
+1. ausschütteln
+Definitions:
+1. Тряхнув, уронить, выбросить.
+
+набегать (ru -> de)
+Translations:
+1. hochlaufen
+Definitions:
+1. Причинить себе что-н. беганьем.
+2. Собираться складками, морщить (об одежде; разг.).
+
+растерзать (ru -> de)
+Translations:
+1. (verb) zerreißen (разрывать, задрать, порвать, рвать, раздирать, растерзать)
+2. (verb) zerfetzen (кромсать, раздирать, драть, разрывать, изорвать, растерзать)
+3. (verb) zerfleischen (терзать, растерзать, раздирать)
+Definitions:
+1. Разорвать на части.
+2. Нравственно измучить.
+
+вздорный (ru -> de)
+Translations:
+1. (adjective) unsinnig (бессмысленный, нелепый, абсурдный, несообразный, безрассудный, вздорный)
+2. (adjective) streitsüchtig (любящий спорить, сварливый, задиристый, вздорный)
+3. (adjective) zänkisch (неуживчивый, вздорный, сварливый, задиристый)
+Definitions:
+1. Представляющий собой вздор, нелепый.
+2. Сварливый, ворчливый.
+
+бачок (ru -> de)
+Translations:
+1. (noun; das) Back (бак, бачок)
+2. (noun; das) Gefäß (сосуд, посудина, бачок)
+Definitions: (none)
+
+царапать (ru -> de)
+Translations:
+1. (verb) knibbeln (царапать, распутывать, разматывать, крошить, отламывать)
+2. (verb) kratzen (царапать, поцарапать, скрести, чесать, скоблить, пиликать)
+3. (verb) ritzen (царапать, поцарапать, порезать, оцарапывать, нацарапать)
+4. (verb) kritzeln (царапать, калякать, нацарапать, писать каракулями)
+Definitions:
+1. Делать царапины на чём-н. или кому-н.
+2. Изображать царапинами.
+
+углубление (ru -> de)
+Translations:
+1. (noun; die) Vertiefung (углубление, впадина, ямка, ложбина, лощина, усиление)
+2. (noun; die) Delle (углубление, вмятина, впадина)
+3. (noun; der) Mulde (лощина, впадина, углубление, мульда, корыто, лохань)
+4. (noun; der) Einschnitt (надрез, разрез, порез, прорез, зарубка, углубление)
+Definitions:
+1. (noun) Выемка, впадина, ямка.
+
+стержень (ru -> de)
+Translations:
+1. (noun; der) Stange (штанга, рейка, столб, шест, жердь, стержень)
+2. (noun; der) Stiel (рукоятка, черенок, ручка, палка, топорище, стержень)
+3. (noun; der) Schaft (стержень, ручка, рукоятка, шест, ствол, древко)
+4. (noun; das) Stift (штифт, шпилька, шпенек, штырь, стержень, карандаш)
+5. (noun; die) Zapfen (затычка, пробка, втулка, цапфа, шип, стержень)
+6. (noun; der) Strunk (кочерыжка, стержень, пень, стебель)
+7. (noun; der) Kern (косточка, зерно, зернышко, семя, ядро, стержень)
+8. (noun; die) Seele (душа, жила, канал ствола, стержень)
+9. (noun; der) Probestab (стержень)
+Definitions:
+1. (noun) Предмет удлинённой формы, являющийся осью или основой чего-н.
+2. (noun) Основная, ведущая часть чего-н.
+
+измерить (ru -> de)
+Translations:
+1. (verb) abmessen (измерять, отмерять)
+2. (verb) messen (мерить, измерять, обмерять, межевать, сопоставлять)
+3. (verb) vermessen (измерять, обмерять, размежевывать)
+Definitions:
+1. Определить какой-н. мерой величину чего-н.
+
+рулевой (ru -> de)
+Translations:
+1. (noun; der) Steuermann (штурман, рулевой, кормчий)
+2. (noun; der) Pilot (пилот, рулевой)
+Definitions:
+1. (noun) Человек, к-рый правит рулём на судне, лодке.
+
+скатываться (ru -> de)
+Translations:
+1. (verb) hinunterrollen (скатывать, скатываться, сыпаться)
+2. (verb) hinunterrutschen (скатываться)
+3. (verb) sich zusammenrollen (скатываться, съеживаться, сворачиваться)
+Definitions: (none)
+
+сливочный (ru -> de)
+Translations:
+1. (adjective) sahnig (сливочный)
+Definitions: (none)
+
+неосознанный (ru -> de)
+Translations:
+1. unbewusst
+Definitions: (none)
+
+искалечить (ru -> de)
+Translations:
+1. (verb) verstümmeln (увечить, изувечить, изувечивать, искалечить, калечить, искалечивать)
+2. (verb) zum Krüppel machen (калечить, искалечить)
+Definitions: (none)
+
+нетрезвый (ru -> de)
+Translations:
+1. betrunken
+Definitions: (none)
+
+зачаровать (ru -> de)
+Translations:
+1. (verb) verzaubern (заколдовывать, заколдовать, околдовывать, зачаровать, очаровывать, зачаровывать)
+2. (verb) bezaubern (очаровывать, восхитить, восхищать, зачаровать, обвораживать, пленять)
+Definitions:
+1. Увлечь, покорить себе, привести в восторг.
+
+фляжка (ru -> de)
+Translations:
+1. (noun; der) Flasche (бутылка, фляга, фляжка, баллон)
+Definitions:
+1. (noun) То же, что фляга (в 1 знач.).
+
+запоздать (ru -> de)
+Translations:
+1. (verb) sich verspäten (опаздывать, запоздать, запаздывать, замешкаться)
+2. (verb) zu spät kommen (запоздать, опаздывать)
+Definitions:
+1. Немного опоздать.
+
+перекрывать (ru -> de)
+Translations:
+1. (verb) überdecken (перекрывать)
+2. (verb) absperren (перекрывать, преграждать, оцеплять)
+3. (verb) abdrehen (отвертывать, перекрывать, менять направление)
+4. (verb) überbieten (предлагать более высокую цену, превосходить, превышать, перекрывать, перевыполнять, перещеголять)
+5. (verb) übertreffen (превосходить, затмить, превышать, перевыполнять, перекрывать)
+Definitions: (none)
+
+покормить (ru -> de)
+Translations:
+1. (verb) füttern (кормить, давать корм, класть на подкладку, подкладывать, подбивать)
+2. (verb) nähren (питать, кормить)
+3. (verb) ernähren (питать, кормить, вскармливать, содержать семью)
+4. (verb) unterhalten (подставлять, поддерживать, содержать, иметь на иждивении, кормить, занимать)
+Definitions: (none)
+
+берлога (ru -> de)
+Translations:
+1. (noun; der) Höhle (пещера, логово, нора, полость, пазуха, берлога)
+2. (noun; das) Lager (ложе, постель, лагерь, бивак, стан, берлога)
+Definitions:
+1. (noun) Зимнее логовище медведя.
+
+вечеря (ru -> de)
+Translations:
+1. Abendessen
+Definitions: (none)
+
+насвистывать (ru -> de)
+Translations:
+1. (verb) pfeifen (свистеть, насвистывать, дудеть, проболтаться)
+Definitions:
+1. Свистом передавать какой-н. напев; свистеть.
+
+чистейший (ru -> de)
+Translations:
+1. (adjective) quellfrisch (свежий, чистый)
+2. (adjective) rein (чистый, незагрязненный, голый, опрятный, невинный, непорочный)
+3. (adjective) sauber (чистый, опрятный, чистоплотный, аккуратный, тщательный)
+4. (adjective) säuberlich (чистый, опрятный, аккуратный, тщательный)
+5. (adjective) blank (голый, блестящий, чистый)
+6. (adjective) unvermischt (беспримесный, чистый)
+7. (adjective) pur (чистый, без примеси)
+8. (adjective) echt (настоящий, неподдельный, подлинный, сущий, оригинальный, достоверный)
+9. (adjective) reinlich (опрятный, чистый, чистоплотный)
+10. (adjective) frisch (свежий, неиспорченный, недавний, новый, чистый, здоровый)
+11. (adjective) glatt (гладкий, ровный, благополучный, лощеный, скользкий, льстивый)
+12. (adjective) keusch (целомудренный, девственный, непорочный, чистый)
+13. (adjective) schier (чистый, без примеси, сущий)
+14. (adjective) lauter (прозрачный, чистый, честный)
+Definitions: (none)
+
+бочонок (ru -> de)
+Translations:
+1. (noun; das) Fass (бочка, бочонок)
+2. (noun; das) Fässchen (бочонок)
+Definitions:
+1. (noun) Маленькая бочка.
+
+бум (ru -> de)
+Translations:
+1. (noun; der) Boom (бум, оживление, подъем, ажиотаж, шумная реклама)
+Definitions:
+1. (noun) Шумиха, искусственное оживление (первонач. о спекулятивном подъёме на бирже).
+2. (interjection) Употр. для обозначения удара колокола, выстрела из орудия и т. п.
+
+сигаретка (ru -> de)
+Translations:
+1. Zigarette
+Definitions: (none)
+
+наркоз (ru -> de)
+Translations:
+1. (noun; der) Narkose (наркоз)
+2. (noun; die) Betäubung (обезболивание, анестезия, наркоз, обморок, одурь)
+Definitions:
+1. (noun) Искусственно вызванная потеря чувствительности у какого-н. органа (местный наркоз) или усыпление с потерей сознания и полной нечувствительностью (общий наркоз).
+
+романс (ru -> de)
+Translations:
+1. (noun; die) Romanze (романс, баллада)
+Definitions:
+1. (noun) Небольшое вокальное произведение лирического характера.
+
+ас (ru -> de)
+Translations:
+1. (noun; das) As (ас, туз, ля-бемоль)
+Definitions:
+1. (noun) Выдающийся по лётному и боевому мастерству лётчик; большой мастер в каком-н. деле вообще.
+
+отрывисто (ru -> de)
+Translations:
+1. (adjective) abgerissen (изодранный, драный, оборванный, прерывистый, ободранный, отрывочный)
+2. (adjective) abgehackt (отрывистый)
+3. (adjective) abrupt (внезапный, резкий, отрывочный, отрывистый)
+4. (adjective) ruckartig (отрывистый)
+Definitions: (none)
+
+щечка (ru -> de)
+Translations:
+1. Wange
+Definitions: (none)
+
+удалить (ru -> de)
+Translations:
+1. (verb) abbeizen (удалить, удалять, смывать, смыть)
+Definitions:
+1. Отдалить на какое-н. расстояние.
+2. Заставить уйти откуда-н.
+3. Вырвать, вынуть, вывести (в 4 знач.).
+
+карательный (ru -> de)
+Translations:
+1. (adjective) Straf- (карательный)
+Definitions:
+1. Имеющий целью наказать, покарать.
+
+умелец (ru -> de)
+Translations:
+1. Handwerker
+Definitions:
+1. (noun) Умелый и искусный работник.
+
+фокусный (ru -> de)
+Translations:
+1. Schwerpunkt
+Definitions: (none)
+
+судак (ru -> de)
+Translations:
+1. (noun; der) Zander (судак)
+Definitions:
+1. (noun) Промысловая рыба из сем. окуневых, водящаяся в пресной и морской воде.
+
+закоптить (ru -> de)
+Translations:
+1. (verb) verräuchern (закуривать, закоптить)
+Definitions: (none)
+
+заглушать (ru -> de)
+Translations:
+1. (verb) übertönen (заглушать, заглушить)
+2. (verb) betäuben (оглушать, глушить, заглушать, обезболивать, анестезировать, дурманить)
+3. (verb) dämpfen (глушить, заглушить, заглушать, тушить, притуплять, смягчать)
+4. (verb) überwuchern (разрастаться, заглушать)
+5. (verb) ersticken (душить, задохнуться, задушить, задавить, удушить, заглушать)
+6. (verb) unterdrücken (подавлять, затушить, угнетать, преследовать, задавить, заглушать)
+Definitions:
+1. То же, что глушить (во 2 знач.).
+
+отразить (ru -> de)
+Translations:
+1. (verb) abwehren (отражать, отбивать, парировать, отклонять, отвергать, предотвращать)
+2. (verb) zurückschlagen (отбивать, отражать, отбрасывать, откидывать, контратаковать, отрицательно сказываться)
+3. (verb) parieren (парировать, отражать, отбивать, осаждать)
+4. (verb) zurückweisen (отделываться, отказывать, отклонять, отводить, поставить на место, отвергать)
+5. (verb) reflektieren (отражать, отсвечивать)
+6. (verb) spiegeln (блестеть, сверкать, отсвечивать, отражать)
+7. (verb) widerspiegeln (отражать)
+Definitions:
+1. Отбить, защититься от кого-чего-н.
+2. Воспроизвести чей-н. образ (о гладкой поверхности).
+3. Воспроизвести, представить в образах, выразить, показать.
+
+неподходящий (ru -> de)
+Translations:
+1. (adjective) unpassend (неподходящий, неуместный)
+2. (adjective) unangemessen (несоответствующий, неадекватный, несвоевременный, неподходящий)
+3. (adjective) nicht passend (неподходящий)
+4. (adjective) unbrauchbar (непригодный, неподходящий, бросовый, порченый)
+5. (adjective) ungeeignet (неподходящий)
+6. (adjective) ungelegen (неудобный, неподходящий, несвоевременный)
+Definitions: (none)
+
+актерский (ru -> de)
+Translations:
+1. (adjective) schauspielerisch (актерский)
+2. (adjective) darstellerisch (актерский)
+3. (adjective) Schauspieler- (актерский)
+Definitions: (none)
+
+завезти (ru -> de)
+Translations:
+1. (verb) hinbringen (завезти)
+Definitions:
+1. Везя, доставить куда-н. мимоходом, по пути.
+2. Везя, направить куда-н. очень далеко, не туда, куда следует, и т. п.
+3. Доставить куда-н. по назначению.
+
+простодушно (ru -> de)
+Translations:
+1. (adjective) treuherzig (бесхитростный, чистосердечный, прямодушный, простодушный, искренний)
+2. (adjective) vertrauensselig (доверчивый, легковерный, простодушный)
+3. (adjective) arglos (простодушный, безобидный, беззлобный, бесхитростный)
+4. (adjective) kindlich (детский, ребяческий, наивный, простодушный)
+5. (adjective) naiv (наивный, простодушный, легковерный, доверчивый)
+6. (adjective) bieder (честный, порядочный, простодушный, обывательский)
+7. (adjective) einfältig (наивный, простодушный, глуповатый, придурковатый, туповатый, ограниченный)
+Definitions: (none)
+
+ненароком (ru -> de)
+Translations:
+1. versehentlich
+Definitions:
+1. (adverb) Ненамеренно, случайно.
+
+неотвратимый (ru -> de)
+Translations:
+1. (adjective) unabwendbar (неизбежный, неотвратимый)
+Definitions:
+1. То же, что неизбежный.

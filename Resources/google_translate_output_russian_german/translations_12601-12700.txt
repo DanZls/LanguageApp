@@ -1,0 +1,694 @@
+вкратце (ru -> de)
+Translations:
+1. (adverb) in Kürze (вкратце)
+Definitions:
+1. (adverb) В кратком виде.
+
+экономически (ru -> de)
+Translations:
+1. wirtschaftlich
+Definitions: (none)
+
+передвинуть (ru -> de)
+Translations:
+1. bewegen
+Definitions:
+1. Двинув, переместить.
+2. Изменить, продлив.
+
+грабли (ru -> de)
+Translations:
+1. (noun; der) Harke (грабли)
+2. (noun; der) Rechen (грабли, решетка)
+3. (noun; der) Rastel (решетчатая ограда, грабли)
+Definitions:
+1. Сельскохозяйственное орудие в виде колодки с зубьями, насаженной на длинную рукоятку, для сгребания сена, для разрыхления земли на грядах.
+
+ускользнуть (ru -> de)
+Translations:
+1. entgleiten
+Definitions:
+1. Скользнув, вырваться.
+2. Быстро и внезапно уйти, скрыться, исчезнуть.
+3. Остаться незамеченным.
+
+федерализм (ru -> de)
+Translations:
+1. Föderalismus
+Definitions:
+1. (noun) Государственный строй, основанный на принципе федерации.
+2. (noun) Политическое течение, стремящееся к установлению такого строя.
+
+вытолкнуть (ru -> de)
+Translations:
+1. (verb) hinausstoßen (вытолкнуть)
+2. (verb) hinausjagen (вытолкнуть)
+Definitions:
+1. Толчком выбросить, удалить.
+
+пропагандистский (ru -> de)
+Translations:
+1. Propaganda
+Definitions: (none)
+
+втолковывать (ru -> de)
+Translations:
+1. (verb) beibringen (прививать, научать, обучать, учить, приучать, втолковывать)
+2. (verb) einprägen (выбивать, запечатлеть, вычеканить, выгравировать, втолковывать, вдалбливать)
+Definitions: (none)
+
+законность (ru -> de)
+Translations:
+1. (noun; die) Gesetzlichkeit (законность)
+2. (noun; die) Rechtmäßigkeit (законность, легальность)
+3. (noun; die) Rechtsgültigkeit (законность)
+4. (noun; der) Gerechtigkeit (справедливость, праведность, правда, законность, управа)
+5. (noun; die) Legitimität (законность)
+Definitions:
+1. (noun) Соблюдение законов, положение, при к-ром общественная жизнь и деятельность обеспечивается законами.
+
+хоботок (ru -> de)
+Translations:
+1. (noun; der) Saugrüssel (хоботок)
+Definitions:
+1. (noun) То же, что хобот (в 3 знач.).
+2. (noun) Орган сосания у членистоногих животных в виде вытянутого в трубку рта.
+
+просвещенный (ru -> de)
+Translations:
+1. (adjective) aufgeklärt (просвещенный, осведомленный)
+Definitions:
+1. Образованный, с высоким уровнем развития, культуры.
+
+фотонный (ru -> de)
+Translations:
+1. photonisch
+Definitions: (none)
+
+типично (ru -> de)
+Translations:
+1. (adjective) typisch (типичный, типовой, типический)
+2. (adjective) kennzeichnend (характерный, типичный, отличительный, знаменательный, показательный)
+3. (adjective) charakteristisch (характерный, типичный, показательный, отличительный, свойственный, присущий)
+4. (adjective) klassisch (классический, типичный, образцовый, классный)
+Definitions: (none)
+
+бунтовщик (ru -> de)
+Translations:
+1. (noun; die) Meuterer (бунтовщик, мятежник, бунтарь)
+Definitions:
+1. (noun) Участник бунта.
+
+диспетчерский (ru -> de)
+Translations:
+1. Dispatcher
+Definitions: (none)
+
+горесть (ru -> de)
+Translations:
+1. (noun; die) Trübsal (печаль, горе, горесть, уныние, скорбь)
+Definitions:
+1. (noun) Горе, печаль, скорбь.
+2. (noun) Несчастье, тяжёлое переживание.
+
+посочувствовать (ru -> de)
+Translations:
+1. sympathisieren
+Definitions: (none)
+
+тишь (ru -> de)
+Translations:
+1. (noun; der) Stille (тишина, безмолвие, спокойствие, молчание, штиль)
+2. (noun; der) Ruhe (спокойствие, покой, отдых, неподвижность, тишина, мир)
+Definitions:
+1. (noun) То же, что тишина.
+
+имидж (ru -> de)
+Translations:
+1. (noun; das) Image (имидж)
+Definitions:
+1. (noun) Целенаправленно формируемый образ политического деятеля, телевизионного ведущего, актёра и т. п. в целях их широкой популяризации и рекламирования.
+
+вопиющий (ru -> de)
+Translations:
+1. (adjective) flagrant (явный, очевидный, вопиющий)
+2. (adjective) schreiend (вопиющий, кричащий, крикливый, бросающийся в глаза)
+3. (adjective) himmelschreiend (вопиющий)
+4. (adjective) empörend (возмутительный, вопиющий)
+5. (adjective) krass (резкий, бросающийся в глаза, яркий, разительный, вопиющий)
+Definitions:
+1. Вызывающий крайнее возмущение, совершенно недопустимый.
+
+деточка (ru -> de)
+Translations:
+1. Baby
+Definitions: (none)
+
+полотняный (ru -> de)
+Translations:
+1. (adjective) leinen (льняной, полотняный, холщовый)
+Definitions: (none)
+
+телезритель (ru -> de)
+Translations:
+1. (noun; die) Fernsehzuschauer (телезритель)
+2. (noun; der) Fernseher (телевизор, телезритель)
+Definitions: (none)
+
+полистать (ru -> de)
+Translations:
+1. durchschauen
+Definitions: (none)
+
+сетчатка (ru -> de)
+Translations:
+1. (noun; der) Netzhaut (сетчатка, сетчатая оболочка)
+2. (noun; das) Retina (сетчатка, ретина)
+Definitions:
+1. (noun) Внутренняя оболочка глазного яблока, воспринимающая свет.
+
+развязывать (ru -> de)
+Translations:
+1. (verb) losziehen (распускать, развязывать, открывать)
+2. (verb) lösen (развязывать, отделять, расторгать, растворять, распускать, распутывать)
+3. (verb) losbinden (развязывать, отвязывать)
+4. (verb) losmachen (развязывать, отчаливать)
+5. (verb) aufbinden (развязывать, подвязывать, навязывать, всучивать)
+6. (verb) aufknoten (развязывать)
+7. (verb) aufmachen (открывать, вскрывать, раскрывать, отворять, развязывать, расстегивать)
+8. (verb) auflösen (развязывать, распутывать, распускать, расплетать, растворять, разложить)
+9. (verb) entfesseln (дать волю, развязывать, спускать с привязи)
+10. (verb) aufknüpfen (развязывать, вздернуть, распутывать, вздергивать, повесить)
+Definitions: (none)
+
+сипло (ru -> de)
+Translations:
+1. (adjective) heiser (хриплый, охрипший, сиплый)
+2. (adjective) krächzend (сиплый, хриплый)
+3. (adjective) rau (шероховатый, загрубелый, шершавый, неровный, корявый, жесткий)
+Definitions: (none)
+
+молодожен (ru -> de)
+Translations:
+1. (noun; der) Jungverheiratete (новобрачная, новобрачный, молодожен)
+Definitions:
+1. (noun) Только что женившийся мужчина, а также (мн.) только что поженившиеся супруги.
+
+стоячий (ru -> de)
+Translations:
+1. (adjective) stehend (стоячий, стоящий)
+2. (adjective) aufrecht (прямой, честный, стоячий)
+3. (adjective) steif (жесткий, твердый, негнущийся, тугой, эректированный, стоячий)
+Definitions:
+1. Вертикальный, не лежащий, не сидячий, не висячий.
+2. Не проточный, не текущий.
+
+переделывать (ru -> de)
+Translations:
+1. (verb) ummachen (переделывать, сооружать вокруг чего-л., повязывать)
+2. (verb) umschaffen (изменять, переделывать, преобразовывать)
+3. (verb) umkrempeln (выворачивать наизнанку, заворачивать, засучивать, отгибать поля шляпы, перевоспитывать, переделывать)
+4. (verb) umdichten (переделывать, изменять)
+5. (verb) neu gestalten (перестраивать, преобразовывать, реорганизовывать, переделывать, реформировать)
+6. (verb) überarbeiten (перерабатывать, переделывать)
+7. (verb) umarbeiten (перерабатывать, переделывать)
+8. (verb) abändern (изменять, переделывать, пересматривать, видоизменять)
+9. (verb) umformen (переделывать, преобразовывать)
+10. (verb) modifizieren (модифицировать, видоизменять, преобразовывать, переделывать)
+11. (verb) ummodeln (переделывать)
+12. (verb) umändern (видоизменять, переделывать)
+Definitions: (none)
+
+щедрость (ru -> de)
+Translations:
+1. (noun; die) Freigebigkeit (щедрость)
+2. (noun; der) Gebefreudigkeit (щедрость)
+3. (noun; die) Großzügigkeit (щедрость, великодушие, широта натуры, масштабность)
+Definitions: (none)
+
+растекаться (ru -> de)
+Translations:
+1. (verb) zerfließen (таять, расплываться, растекаться)
+2. (verb) zerrinnen (растекаться, расплываться, таять, исчезать)
+Definitions: (none)
+
+средневековье (ru -> de)
+Translations:
+1. (noun; das) Mittelalter (средневековье)
+Definitions:
+1. (noun) Средние века.
+
+брод (ru -> de)
+Translations:
+1. (noun; der) Furt (брод)
+Definitions:
+1. (noun) Мелкое место реки или озера, удобное для перехода.
+
+неуязвимый (ru -> de)
+Translations:
+1. (adjective) unverwundbar (неуязвимый)
+2. (adjective) unverletzbar (неуязвимый)
+3. (adjective) unanfechtbar (неоспоримый, бесспорный, неуязвимый)
+4. (adjective) gefeit (неуязвимый, невосприимчивый)
+5. (adjective) immun (иммунный, невосприимчивый, неуязвимый)
+Definitions:
+1. Такой, что трудно уязвить, поразить, подвергнуть нападкам, обиде и т. п.
+
+белковый (ru -> de)
+Translations:
+1. (adjective) Eiweiß- (белковый)
+Definitions: (none)
+
+отпить (ru -> de)
+Translations:
+1. nimm einen Schluck
+Definitions:
+1. Выпить немного, часть чего-н.
+2. Кончить пить.
+
+юбилейный (ru -> de)
+Translations:
+1. Jubiläum
+Definitions: (none)
+
+всласть (ru -> de)
+Translations:
+1. (adverb) nach Herzenswunsch (вволю, всласть, сколько душе угодно)
+2. (adverb) nach Herzenslust (всласть)
+3. (adverb) zur Genüge (вдоволь, всласть, достаточно)
+Definitions:
+1. (adverb) До полного удовлетворения.
+
+отравлять (ru -> de)
+Translations:
+1. (verb) vergiften (отравлять, травить)
+2. (verb) verseuchen (заражать, отравлять)
+3. (verb) verpesten (заражать, отравлять)
+4. (verb) verbittern (отравлять, ожесточать)
+5. (verb) vergällen (отравлять, делать негодным к употреблению)
+Definitions: (none)
+
+нахал (ru -> de)
+Translations:
+1. (noun; der) Flegel (цеп, невежа, грубиян, хам, нахал, безобразник)
+2. (noun; der) Frechdachs (наглец, нахал)
+3. (noun; der) Grobian (грубый человек, грубиян, хам, нахал)
+4. (noun; der) Rüpel (грубиян, хам, нахал)
+5. (noun; der) Lackel (грубиян, нахал, балбес)
+6. (noun; der) ein frecher Lackel (нахал)
+Definitions:
+1. (noun) Беззастенчивый, грубо-бесцеремонный и дерзкий человек.
+
+зорко (ru -> de)
+Translations:
+1. (adjective) scharfsichtig (зоркий, дальновидный, проницательный)
+2. (adjective) scharfäugig (зоркий, остроглазый, наблюдательный)
+3. (adjective) hellsichtig (зоркий, прозорливый)
+4. (adjective) scharf (острый, резкий, четкий, яркий, отчетливый, меткий)
+5. (adjective) wachsam (бдительный, чуткий, зоркий, настороже, неусыпный)
+6. (adjective) überwach (бдительный, бодрствующий, зоркий, чуткий)
+Definitions: (none)
+
+взбить (ru -> de)
+Translations:
+1. (verb) rühren (двигать, взбить, шевелить, пошевеливать, мешать, помешивать)
+Definitions:
+1. Лёгкими ударами сделать рыхлым, пышным, пенистым.
+
+срабатывать (ru -> de)
+Translations:
+1. (verb) ansprechen (заговаривать, обращаться, нравиться, срабатывать)
+2. (verb) arbeiten (работать, трудиться, заниматься, действовать, функционировать, срабатывать)
+Definitions: (none)
+
+плантация (ru -> de)
+Translations:
+1. (noun; der) Plantage (плантация)
+2. (noun; die) Pflanzung (посадка, плантация)
+Definitions:
+1. (noun) Большое хозяйство, в к-ром возделываются специальные сельскохозяйственные культуры.
+2. (noun) Сельскохозяйственное предприятие.
+
+томик (ru -> de)
+Translations:
+1. Volumen
+Definitions: (none)
+
+бегло (ru -> de)
+Translations:
+1. (adverb) fließend (бегло, свободно)
+2. (adverb) flüchtig (мельком, мимоходом, вскользь, бегло, наспех)
+3. (adverb) geläufig (бегло, свободно)
+Definitions: (none)
+
+лис (ru -> de)
+Translations:
+1. (noun; der) Fuchs (лисица, лиса, лошадь рыжей масти, пройдоха)
+Definitions:
+1. (noun) Лисица-самец.
+
+заколебаться (ru -> de)
+Translations:
+1. zögern
+Definitions: (none)
+
+переваливаться (ru -> de)
+Translations:
+1. (verb) watscheln (переваливаться, идти переваливаясь, ходить вразвалку)
+Definitions:
+1. Ходить вразвалку, покачиваясь.
+
+потягивать (ru -> de)
+Translations:
+1. (verb) schlürfen (хлебать, чавкать, шлепать, потягивать, попивать)
+2. (verb) nippen (пригублять, попивать, потягивать)
+Definitions:
+1. Тянуть понемногу.
+
+ковровый (ru -> de)
+Translations:
+1. Teppich
+Definitions: (none)
+
+отбежать (ru -> de)
+Translations:
+1. weglaufen
+Definitions:
+1. Удалиться бегом от чего-н.
+
+рельеф (ru -> de)
+Translations:
+1. (noun; das) Relief (рельеф)
+Definitions:
+1. (noun) Выпуклое изображение на плоскости.
+2. (noun) Строение земной поверхности.
+
+лишаться (ru -> de)
+Translations:
+1. (verb) verlieren (терять, затерять, лишаться, утрачивать, проигрывать, обронить)
+2. (verb) einbüßen (терять, лишаться, утрачивать)
+3. (verb) verwirken (лишаться, терять)
+4. (verb) kommen um (лишаться)
+Definitions: (none)
+
+принюхиваться (ru -> de)
+Translations:
+1. (verb) beschnüffeln (обнюхивать, принюхиваться, шпионить)
+Definitions: (none)
+
+высморкаться (ru -> de)
+Translations:
+1. (verb) sich schnäuzen (сморкаться, высморкаться)
+2. (verb) sich die Nase putzen (высморкаться)
+Definitions: (none)
+
+никнуть (ru -> de)
+Translations:
+1. Nick
+Definitions:
+1. Опускаться, пригибаться.
+
+погреться (ru -> de)
+Translations:
+1. warm
+Definitions: (none)
+
+чихнуть (ru -> de)
+Translations:
+1. (verb) niesen (чихать)
+Definitions: (none)
+
+динамик (ru -> de)
+Translations:
+1. (noun; die) Lautsprecher (громкоговоритель, динамик, репродуктор)
+Definitions:
+1. (noun) То же, что громкоговоритель.
+
+исподволь (ru -> de)
+Translations:
+1. (adverb) allmählich (постепенно, мало-помалу, исподволь)
+2. (adverb) unmerklich (незаметно, исподволь)
+Definitions:
+1. (adverb) Постепенно, понемногу.
+
+рвотный (ru -> de)
+Translations:
+1. Brechmittel
+Definitions: (none)
+
+комментатор (ru -> de)
+Translations:
+1. (noun; der) Kommentator (комментатор, обозреватель, толкователь)
+Definitions:
+1. (noun) Лицо, к-рое комментирует что-н.
+
+достопримечательность (ru -> de)
+Translations:
+1. (noun; die) Sehenswürdigkeit (достопримечательность)
+2. (noun; die) Merkwürdigkeit (странность, причудливость, достопримечательность)
+Definitions:
+1. (noun) Место или предмет, заслуживающие особого внимания в силу каких-н. своих качеств.
+
+непредсказуемый (ru -> de)
+Translations:
+1. (adjective) unberechenbar (непредсказуемый, взбалмошный)
+Definitions:
+1. Такой, к-рый невозможно предсказать, предвидеть; неожиданный.
+
+шиповник (ru -> de)
+Translations:
+1. (noun; der) Heckenrose (шиповник)
+Definitions:
+1. (noun) Дикая роза с простыми, не махровыми цветками.
+
+всенародный (ru -> de)
+Translations:
+1. (adjective) allgemein (общий, вселенский, общего характера, всенародный, неспециализированный, всеобщий)
+2. (adjective) Volks- (всенародный)
+Definitions:
+1. Общий для всего народа, принадлежащий всему народу.
+
+опрокинуться (ru -> de)
+Translations:
+1. kentern
+Definitions:
+1. Перевернуться вверх дном или повалиться набок.
+
+юнга (ru -> de)
+Translations:
+1. (noun; das) Moses (боцман, юнга, Моисей)
+Definitions:
+1. (noun) Подросток на судне, обучающийся морскому делу.
+
+ювелирный (ru -> de)
+Translations:
+1. (adjective) Juwelier- (ювелирный)
+Definitions:
+1. Относящийся к изделиям из драгоценных металлов и камней.
+2. С тщательной, тонкой отделкой.
+
+древнейший (ru -> de)
+Translations:
+1. (adjective) uralt (древний, давнишний, древнейший)
+Definitions: (none)
+
+злокачественный (ru -> de)
+Translations:
+1. (adjective) bösartig (злой, злостный, коварный, ехидный, злокачественный)
+2. (adjective) böse (злой, злобный, сердитый, плохой, дурной, злокачественный)
+Definitions:
+1. Очень опасный, грозящий смертью.
+
+утопать (ru -> de)
+Translations:
+1. (verb) ertrinken (тонуть, утопать, утонуть, потонуть)
+2. (verb) versinken (тонуть, коснеть, затонуть, утонуть, утопать, погружаться)
+Definitions:
+1. То же, что утоптать.
+2. То же, что уйти (в 1 знач.).
+3. То же, что тонуть.
+
+дирекция (ru -> de)
+Translations:
+1. (noun; der) Direktion (дирекция, правление, управление)
+2. (noun; das) Direktorat (директорат, директорство, коллегия директоров, дирекция, директорский кабинет, директорская квартира)
+3. (noun; die) Betriebsleitung (дирекция)
+4. (noun; der) Intendantur (дирекция, интендантство)
+5. (noun; der) Dion (дирекция)
+Definitions:
+1. (noun) Руководящий орган какого-н. предприятия, учреждения, учебного заведения, во главе к-рого стоит директор.
+
+наемный (ru -> de)
+Translations:
+1. gemietet
+Definitions:
+1. Работающий, производимый по найму.
+2. Нанимаемый, не собственный.
+
+отъезжать (ru -> de)
+Translations:
+1. (verb) losfahren (отъезжать, трогаться в путь, стартовать)
+Definitions:
+1. Отправляться в путь, в поездку куда-н.
+
+зачитать (ru -> de)
+Translations:
+1. (verb) verlesen (зачитать, прочитать вслух, оглашать, сортировать, отбирать, перебирать)
+Definitions:
+1. Прочесть вслух для всеобщего сведения.
+2. Взяв (книгу) для прочтения, не возвратить.
+
+летательный (ru -> de)
+Translations:
+1. fliegen
+Definitions: (none)
+
+беспредельный (ru -> de)
+Translations:
+1. (adjective) unabsehbar (необозримый, беспредельный, огромный, неограниченный, серьезный, непредвиденный)
+2. (adjective) grenzenlos (не имеющий границ, безграничный, неограниченный, беспредельный, бескрайний, безмерный)
+3. (adjective) schrankenlos (безграничный, беспредельный, безмерный, беспрепятственный, безудержный)
+4. (adjective) unermesslich (неизмеримый, необъятный, беспредельный, безмерный)
+Definitions:
+1. То же, что безграничный.
+
+специализированный (ru -> de)
+Translations:
+1. (adjective) spezialisiert (специализированный)
+2. (adjective) fachbezogen (специализированный)
+Definitions: (none)
+
+прострелить (ru -> de)
+Translations:
+1. durchschießen
+Definitions:
+1. Стреляя, пробить насквозь.
+
+крыться (ru -> de)
+Translations:
+1. (verb) dahinter stecken (скрываться, крыться)
+Definitions:
+1. Заключаться, содержаться.
+
+проткнуть (ru -> de)
+Translations:
+1. durchbohren
+Definitions:
+1. Проколоть глубоко, насквозь.
+
+сумрачно (ru -> de)
+Translations:
+1. (adjective) düster (темный, сумрачный, мрачный, хмурый, угрюмый)
+2. (adjective) bewölkt (облачный, пасмурный, хмурый, сумрачный)
+3. (adjective) finster (темный, мрачный, сумрачный, подозрительный)
+4. (adjective) trübe (мутный, тусклый, замутненный, хмурый, мрачный, сумрачный)
+Definitions: (none)
+
+постамент (ru -> de)
+Translations:
+1. (noun; der) Sockel (цоколь, пьедестал, постамент, тумба)
+2. (noun; das) Postament (постамент, пьедестал)
+3. (noun; der) Piedestal (пьедестал, основание, подножие, постамент, подставка)
+Definitions:
+1. (noun) Основание памятника, колонны, статуи.
+
+кольнуть (ru -> de)
+Translations:
+1. (verb) gicksen (вскрикнуть, кольнуть, пустить петуха, толкнуть, взвизгнуть, сделать)
+Definitions: (none)
+
+цинк (ru -> de)
+Translations:
+1. (noun; das) Zink (цинк)
+Definitions:
+1. (noun) Химический элемент, ковкий металл синевато-белого цвета.
+
+сомкнуть (ru -> de)
+Translations:
+1. schließen
+Definitions:
+1. Соединить вплотную, сделать сплошным, цельным.
+2. О глазах: закрыть.
+
+синтез (ru -> de)
+Translations:
+1. (noun; die) Synthese (синтез)
+2. (noun; die) Aggregation (агрегация, агрегирование, композиция, объединение, синтез)
+Definitions:
+1. (noun) Метод исследования какого-н. явления в его единстве и взаимной связи частей, обобщение, свед´ение в единое целое данных, добытых анализом.
+2. (noun) Получение химических соединений из составных частей путём химической реакции.
+
+зуд (ru -> de)
+Translations:
+1. (noun; der) Juckreiz (зуд)
+2. (noun; der) Kitzel (щекотка, зуд, охота)
+3. (noun; das) Jucken (зуд)
+Definitions:
+1. (noun) Ощущение болезненно-щекочущего раздражения кожи, вызывающее потребность чесать раздражённое место.
+2. (noun) Непреодолимое стремление, желание.
+
+белобровый (ru -> de)
+Translations:
+1. weißbraun
+Definitions: (none)
+
+суеверие (ru -> de)
+Translations:
+1. (noun; der) Aberglaube (суеверие)
+Definitions:
+1. (noun) Предрассудок, в силу к-рого многое происходящее представляется проявлением сверхъестественных сил и предзнаменованием будущего.
+
+уместный (ru -> de)
+Translations:
+1. (adjective) angemessen (соразмерный, соответствующий, соответственный, подобающий, благовидный, уместный)
+2. (adjective) hingehörig (уместный, принадлежащий, относящийся к, родом из, приписанный)
+3. (adjective) angebracht (уместный, подходящий)
+4. (adjective) passend (подходящий, годный, подобающий, уместный, удобный)
+5. (adjective) relevant (уместный, значимый, существенный, релевантный)
+6. (adjective) zur Sache gehörig (уместный)
+7. (adjective) schicklich (приличный, пристойный, принятый, уместный)
+Definitions:
+1. Сделанный кстати, вовремя.
+
+пересказать (ru -> de)
+Translations:
+1. nacherzählen
+Definitions:
+1. Рассказать, изложить своими словами что-н.
+2. Рассказать последовательно, подробно о чём-н.
+
+ссуда (ru -> de)
+Translations:
+1. (noun; die) Leihe (прокатный пункт, прокат, ломбард, ссуда)
+2. (noun; der) Anleihe (заем, ссуда, облигация)
+3. (noun; die) Zuwendung (пособие, дотация, ассигнование, отчисление, ссуда)
+4. (noun; das) Darlehen (ссуда, заем)
+5. (noun; der) Kreditvorschuss (кредит, ссуда)
+6. (noun; der) Zuschuss (прибавка, субсидия, пособие, дотация, ссуда)
+Definitions:
+1. (noun) Заём, предоставляемый какой-н. организации или отдельному лицу.
+
+хроника (ru -> de)
+Translations:
+1. (noun; die) Chronik (хроника, летопись)
+2. (noun; die) Wochenschau (киножурнал, кинохроника, хроника, обзор за неделю)
+Definitions:
+1. (noun) Запись событий в хронологическом порядке.
+2. (noun) Литературное произведение, содержащее историю политических, общественных, семейных и т. п. событий.
+3. (noun) Отдел сообщений в газете, а также фильм, посвящённый текущей общественной жизни.
+
+посинеть (ru -> de)
+Translations:
+1. blau werden
+Definitions: (none)
+
+извращение (ru -> de)
+Translations:
+1. (noun; die) Verirrung (заблуждение, ошибка, промах, упущение, извращение)
+2. (noun; die) Entstellung (обезображивание, искажение, извращение, коверканье)
+3. (noun; die) Verdrehung (искривление, вывих, искажение, извращение, подтасовка, передержка)
+4. (noun; die) Inversion (инверсия, извращение, обращение)
+5. (noun; die) Perversion (извращение)
+6. (noun; der) Auswuchs (отросток, нарост, уродство, извращение)
+Definitions:
+1. (noun) Противоестественное поведение.
