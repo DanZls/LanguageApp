@@ -2997,7 +2997,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 3227,рубеж,"[""noun""]",Граница,die Grenze,[]
 3228,искренне,"[""adverb""]","От души, без притворства",aufrichtig,"[""ehrlich""]"
 3230,прибыль,"[""noun""]","Сумма, на которую доход превышает затраты",der Gewinn,"[""der Profit""]"
-3231,передо,"[""preposition""]","Напротив, спереди чего-нибудь",vor,[]
 3234,почта,"[""noun""]",Учреждение для пересылки писем и посылок,die Post,"[""das Postamt""]"
 3235,сдавать,"[""verb""]",Передавать что-нибудь в чьё-нибудь распоряжение,abgeben,"[""übergeben""]"
 3236,монастырь,"[""noun""]","Община монахов или монахинь и здания, где они живут",das Kloster,[]
@@ -5496,7 +5495,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 6000,опера,"[""noun""]","Музыкальный спектакль, где актёры поют",die Oper,[]
 6001,проститутка,"[""noun""]","Женщина, занимающаяся проституцией",die Prostituierte,[]
 6002,кавалер,"[""noun""]","Мужчина, танцующий с дамой",der Kavalier,[]
-6003,стражник,"[""noun""]",Низший полицейский чин в царской России,der Wachmann,[]
 6005,запрещать,"[""verb""]","Не разрешать, объявлять недопустимым",verbieten,"[""untersagen""]"
 6006,инфаркт,"[""noun""]",Омертвение участка сердечной мышцы из-за нарушения кровотока,der Infarkt,[]
 6007,пучок,"[""noun""]","Связка чего-нибудь, собранная вместе",das Bündel,"[""das Büschel""]"
@@ -5768,7 +5766,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 6300,бармен,"[""noun""]","Работник бара, готовящий напитки",der Barkeeper,"[""der Barmann""]"
 6301,восхищаться,"[""verb""]",Испытывать восторг от кого-чего-нибудь,bewundern,[]
 6302,муравей,"[""noun""]","Мелкое насекомое, живущее в большом сообществе",die Ameise,[]
-6303,никитина,"[""noun""]",Русская фамилия,Nikitina,[]
 6304,прикинуть,"[""verb""]",Приблизительно сосчитать,schätzen,"[""überschlagen""]"
 6305,осудить,"[""verb""]","Выразить неодобрение, признать дурным",verurteilen,[]
 6306,топтаться,"[""verb""]",Переступать с ноги на ногу на месте,trampeln,[]
@@ -7213,7 +7210,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 7950,рациональный,"[""adjective""]","Разумно обоснованный, целесообразный",rational,[]
 7951,гряда,"[""noun""]",Узкая полоса вскопанной земли в огороде,das Beet,[]
 7952,зеркальце,"[""noun""]",Маленькое зеркало,der Spiegel,[]
-7953,управа,"[""noun""]",Название некоторых местных учреждений в царской России,die Verwaltung,[]
 7954,террор,"[""noun""]",Насилие над политическими противниками для устрашения,der Terror,[]
 7955,покорный,"[""adjective""]","Послушный, уступчивый",fügsam,"[""unterwürfig""]"
 7956,скрутить,"[""verb""]","Свернуть, закрутить жгутом",zusammendrehen,[]
@@ -7821,7 +7817,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 8643,микроб,"[""noun""]","Мельчайший микроорганизм, бактерия",der Mikroorganismus,[]
 8644,ворох,"[""noun""]","Куча, груда",der Haufen,[]
 8645,кубок,"[""noun""]","Большой сосуд в виде чаши, награда за победу",der Pokal,[]
-8647,губерния,"[""noun""]",Административная единица России до 1929 года,das Gouvernement,[]
 8648,фильтр,"[""noun""]",Прибор для очистки жидкости процеживанием,der Filter,[]
 8649,пользование,"[""noun""]",Употребление чего-нибудь для своих нужд,die Benutzung,"[""die Nutzung""]"
 8650,шиворот,"[""noun""]",Воротник одежды,der Kragen,[]
@@ -8480,7 +8475,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 9398,половинка,"[""noun""]",Одна из двух равных частей,die Hälfte,[]
 9399,нечеловеческий,"[""adjective""]",Превышающий человеческие силы,übermenschlich,[]
 9400,грозиться,"[""verb""]",Говорить о намерении сделать неприятное,drohen,[]
-9401,виктория,"[""noun""]",Победа,der Sieg,[]
 9402,каменистый,"[""adjective""]",Покрытый камнями,steinig,[]
 9403,свиданье,"[""noun""]","Встреча, о которой договорились заранее",die Verabredung,"[""das Rendezvous""]"
 9404,тотальный,"[""adjective""]","Всеобщий, охватывающий всё",total,"[""umfassend""]"
@@ -8653,7 +8647,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 9598,вымереть,"[""verb""]",Полностью исчезнуть из-за гибели,aussterben,[]
 9600,еловый,"[""adjective""]",Относящийся к ели,Fichten-,[]
 9601,перечислить,"[""verb""]",Назвать всех по порядку,aufzählen,[]
-9602,горком,"[""noun""]",Городской комитет партии,das Stadtkomitee,[]
 9603,достояние,"[""noun""]","То, что безраздельно принадлежит кому-нибудь",das Eigentum,"[""der Besitz""]"
 9604,усеять,"[""verb""]",Покрыть множеством чего-нибудь,übersäen,"[""bestreuen""]"
 9605,институтский,"[""adjective""]",Относящийся к институту,Instituts-,[]
@@ -9493,7 +9486,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 10598,славиться,"[""verb""]",Пользоваться известностью чем-нибудь,berühmt sein,[]
 10599,маэстро,"[""noun""]",Почётное звание выдающегося музыканта,der Maestro,"[""der Meister""]"
 10600,современность,"[""noun""]","Эпоха, в которой мы живём",die Gegenwart,[]
-10601,федорова,"[""noun""]","Женская фамилия, образованная от имени Фёдор",Fjodorowa,[]
 10602,ослепить,"[""verb""]","Лишить зрения, ярким светом",blenden,[]
 10603,нотка,"[""noun""]",Короткий музыкальный звук,die Note,[]
 10604,гид,"[""noun""]",Проводник для туристов,der Fremdenführer,[]
@@ -10466,7 +10458,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 11748,потушить,"[""verb""]",Погасить огонь,löschen,"[""auslöschen""]"
 11749,отличиться,"[""verb""]",Выделиться среди других чем-нибудь,sich auszeichnen,[]
 11750,подписание,"[""noun""]",Постановка подписи под документом,die Unterzeichnung,[]
-11751,напросто,"[""adverb""]",Совсем просто,einfach,[]
 11752,закутать,"[""verb""]",Плотно завернуть в тёплое,einhüllen,"[""einwickeln""]"
 11754,азартный,"[""adjective""]","Страстно увлечённый, горячий в игре или деле",leidenschaftlich,[]
 11755,удостоить,"[""verb""]","Наградить, признав достойным",würdigen,[]
@@ -11408,7 +11399,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 12851,слипнуться,"[""verb""]","Соединиться, прилипнув друг к другу",zusammenkleben,[]
 12852,анемия,"[""noun""]",Недостаток гемоглобина в крови,die Anämie,"[""die Blutarmut""]"
 12853,расчетливый,"[""adjective""]","Бережливый, действующий с расчётом",sparsam,[]
-12854,подо,"[""preposition""]",Форма предлога «под» перед некоторыми сочетаниями согласных,unter,[]
 12855,пытливый,"[""adjective""]",Любознательный,wissbegierig,[]
 12856,гуща,"[""noun""]",Осадок в жидкости,der Bodensatz,[]
 12857,ненадежный,"[""adjective""]","Такой, на которого нельзя положиться",unzuverlässig,[]
@@ -12766,7 +12756,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 14435,вещевой,"[""adjective""]",Относящийся к одежде и снаряжению,Ausrüstungs-,[]
 14437,запугать,"[""verb""]",Постоянными угрозами сделать робким,einschüchtern,[]
 14438,задачка,"[""noun""]",Небольшое задание для решения,die Aufgabe,[]
-14439,джексон,"[""noun""]",Английская фамилия,Jackson,[]
 14441,беспамятство,"[""noun""]","Обморочное состояние, потеря памяти",die Bewusstlosigkeit,[]
 14443,веселость,"[""noun""]","Радостное, живое настроение",die Fröhlichkeit,[]
 14444,маслянистый,"[""adjective""]","Пропитанный маслом, жирный",ölig,[]
@@ -12794,7 +12783,6 @@ FrequencyRank,TermRussian,LinguisticTags,DefinitionRussian,TermGerman,Alternativ
 14468,всполошиться,"[""verb""]","Встревожиться, забеспокоиться",aufschrecken,[]
 14469,пониженный,"[""adjective""]",Сниженный по уровню,reduziert,[]
 14470,посвистывать,"[""verb""]",Негромко насвистывать,vor sich hin pfeifen,[]
-14471,губернский,"[""adjective""]",Относящийся к губернии,Gouvernements-,[]
 14472,отозвать,"[""verb""]",Позвать и увести в сторону,beiseitenehmen,[]
 14473,застежка,"[""noun""]",Приспособление для застёгивания одежды,der Verschluss,[]
 14474,охать,"[""verb""]","Восклицать «ох!», выражая чувства",stöhnen,"[""ächzen""]"
