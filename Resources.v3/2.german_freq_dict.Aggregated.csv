@@ -111,6 +111,7 @@ warten,162721
 weil,159743
 schön,158790
 heute,157344
+Freund,156306
 jeder,155720
 bleiben,154941
 sicher,153253
@@ -121,8 +122,8 @@ jemand,149053
 lang,148973
 kennen,148557
 ok,147191
+Gott,145041
 Jahr,144719
-Gott,143713
 nun,143552
 helfen,143297
 erst,142341
@@ -140,7 +141,6 @@ Junge,126231
 halten,125674
 zwei,123602
 alt,123233
-Freund,122834
 genau,122814
 Vater,120345
 sprechen,119760
@@ -182,11 +182,11 @@ recht,88546
 Nacht,88193
 her,87571
 holen,86905
+Herr,86149
 schnell,85795
 natürlich,85286
 beide,85224
 weiter,84693
-Herr,84588
 verdammt,84529
 tot,84503
 treffen,82600
@@ -356,8 +356,8 @@ Land,37087
 drin,36941
 umbringen,36727
 sogar,36650
+Teufel,36584
 Schuld,36572
-Teufel,36495
 je,36205
 woher,36061
 vertrauen,36008
@@ -375,6 +375,7 @@ Ruhe,34794
 freuen,34694
 reichen,34692
 erwarten,34584
+König,34478
 Schatz,34151
 oben,34115
 gestern,34095
@@ -385,7 +386,6 @@ bitten,33557
 anders,33554
 Chance,33518
 fünf,33488
-Freundin,33472
 klingen,33389
 bezahlen,33374
 süß,33242
@@ -427,8 +427,8 @@ kämpfen,29320
 solch,29195
 anfangen,29104
 bloß,29003
+Hund,28828
 ehrlich,28795
-Hund,28486
 Buch,28387
 aufhören,28275
 funktionieren,28077
@@ -445,6 +445,7 @@ Schiff,27198
 derselbe,27176
 Film,27114
 beginnen,27053
+Arzt,27036
 leicht,27021
 Blut,26884
 folgen,26833
@@ -467,13 +468,11 @@ irgendwie,25378
 Arsch,25210
 außer,25133
 kaum,25058
-König,24996
 irgendwas,24950
 singen,24790
 erfahren,24749
 sondern,24687
 Telefon,24673
-Arzt,24652
 jung,24648
 öffnen,24618
 verstecken,24581
@@ -518,9 +517,10 @@ Sekunde,22199
 zahlen,22163
 zweit,22015
 cool,21946
+Doktor,21910
 leider,21867
+Idiot,21848
 Bild,21847
-Doktor,21846
 Geschäft,21790
 Foto,21751
 herausfinden,21733
@@ -536,7 +536,6 @@ total,21467
 völlig,21368
 tja,21330
 fehlen,21309
-Idiot,21191
 überall,21161
 Himmel,21158
 Traum,21131
@@ -586,6 +585,7 @@ erreichen,18798
 Leiche,18662
 treten,18592
 kosten,18559
+Agent,18493
 Körper,18490
 wunderbar,18489
 damals,18434
@@ -610,15 +610,16 @@ drüben,17704
 merken,17698
 Schlüssel,17691
 Wohnung,17653
+Anwalt,17558
 stolz,17556
 eher,17537
 seltsam,17501
 Bein,17496
 rot,17479
-Agent,17448
 Regel,17404
 Team,17283
 Entscheidung,17250
+Mörder,17220
 fürchten,17214
 nachdenken,17209
 weiß,17192
@@ -641,12 +642,12 @@ verletzt,16683
 besuchen,16643
 klasse,16595
 Karte,16542
+Prinz,16522
 Gedanke,16482
 solange,16426
 wenigstens,16418
 Handy,16337
 still,16324
-Mörder,16287
 Boden,16201
 Mund,16199
 irgendein,16191
@@ -671,7 +672,6 @@ interessant,15894
 verzeihen,15873
 Stimme,15843
 Information,15825
-Anwalt,15819
 beschützen,15797
 Meinung,15787
 überlegen,15761
@@ -687,6 +687,7 @@ Ziel,15355
 Hotel,15335
 Tisch,15298
 plötzlich,15289
+Präsident,15276
 ähm,15268
 rennen,15228
 Verzeihung,15194
@@ -696,6 +697,7 @@ vorher,15005
 Anruf,14986
 zählen,14940
 wunderschön,14913
+Soldat,14877
 Schmerz,14874
 riechen,14874
 acht,14856
@@ -706,7 +708,6 @@ einig,14792
 schnappen,14787
 hauen,14784
 tatsächlich,14777
-Soldat,14763
 verheiratet,14762
 Liebling,14746
 besonder,14744
@@ -716,19 +717,21 @@ heraus,14613
 dunkel,14610
 spüren,14585
 Beziehung,14561
+Meister,14541
 erhalten,14471
 entfernen,14459
 Seele,14419
 Kampf,14409
 Nähe,14368
-Präsident,14315
 ständig,14299
+Feind,14292
 beenden,14270
-Meister,14243
+Chef,14252
 Leben,14235
+Partner,14210
+Polizist,14203
 springen,14170
 verfolgen,14163
-Feind,14156
 jemals,14154
 Punkt,14099
 küssen,14091
@@ -767,7 +770,6 @@ ewig,13285
 teilen,13283
 atmen,13190
 fort,13175
-Polizist,13117
 handeln,13101
 zwingen,13095
 Gefahr,13071
@@ -778,10 +780,9 @@ manch,13021
 rum,12996
 Verbindung,12989
 Anfang,12968
-Chef,12939
 Ehe,12897
 David,12879
-Partner,12831
+Patient,12789
 Unfall,12762
 schwierig,12754
 schneiden,12735
@@ -844,6 +845,7 @@ wofür,11771
 Kontrolle,11758
 planen,11740
 Kamera,11735
+Held,11733
 erwähnen,11729
 Beispiel,11699
 Kontakt,11680
@@ -874,6 +876,7 @@ Planet,11238
 Lage,11222
 gebären,11216
 sowieso,11215
+Zeuge,11194
 Ehre,11187
 Gericht,11170
 bieten,11162
@@ -886,7 +889,6 @@ gesund,11061
 trauen,11022
 Erinnerung,11020
 kaputt,11006
-Held,11001
 Geburtstag,10972
 Hoffnung,10972
 Wald,10968
@@ -905,6 +907,7 @@ Major,10816
 witzig,10807
 stopp,10805
 Wunder,10790
+Professor,10785
 leise,10777
 Majestät,10751
 derjenige,10723
@@ -917,9 +920,7 @@ Computer,10656
 klappen,10649
 wachsen,10610
 klingeln,10606
-Patient,10605
 links,10601
-Professor,10596
 entspannen,10558
 unschuldig,10552
 Haut,10521
@@ -949,6 +950,7 @@ Sonne,10157
 lächeln,10156
 nämlich,10147
 probieren,10122
+Richter,10113
 FBI,10108
 Gebäude,10096
 Gold,10083
@@ -961,6 +963,7 @@ naja,9996
 hinterlassen,9991
 Armee,9980
 Wein,9968
+Lehrer,9968
 Zeitung,9966
 Sheriff,9962
 Drink,9941
@@ -991,7 +994,6 @@ namens,9665
 ehren,9659
 Gespräch,9657
 bestellen,9651
-Zeuge,9648
 Amerika,9646
 auftauchen,9631
 unternehmen,9622
@@ -1000,11 +1002,10 @@ geheim,9608
 vergeben,9606
 schaden,9520
 rechts,9509
-Königin,9482
+Kollege,9496
 miteinander,9474
 Lied,9474
 indem,9458
-Richter,9453
 weder,9435
 Ehemann,9421
 Gesellschaft,9417
@@ -1023,6 +1024,7 @@ brennen,9323
 Loch,9309
 überrascht,9304
 Mädel,9301
+Kunde,9300
 erscheinen,9297
 grün,9291
 beten,9289
@@ -1093,7 +1095,6 @@ bemerken,8702
 herein,8674
 Rose,8673
 akzeptieren,8663
-Kunde,8657
 ungefähr,8654
 jawohl,8647
 Abendessen,8629
@@ -1126,7 +1127,6 @@ Unsinn,8340
 Martin,8339
 daraus,8337
 pro,8322
-Prinz,8308
 davor,8303
 ernsthaft,8280
 Richard,8271
@@ -1135,8 +1135,8 @@ reparieren,8255
 zufällig,8254
 zufrieden,8242
 herzlich,8234
+Nachbar,8232
 reiten,8215
-Prinzessin,8214
 heben,8197
 zuhören,8173
 zurückkehren,8163
@@ -1145,7 +1145,6 @@ System,8152
 Schloss,8143
 schließlich,8130
 verschieden,8123
-Kollege,8121
 Wind,8113
 Park,8108
 Tor,8087
@@ -1205,6 +1204,7 @@ schweigen,7642
 Fleisch,7627
 Energie,7624
 berühren,7620
+Dämon,7617
 seufzen,7616
 klären,7609
 malen,7597
@@ -1214,7 +1214,6 @@ gesamt,7567
 entlang,7566
 Brücke,7556
 verbieten,7547
-Dämon,7540
 See,7533
 Club,7533
 Gelegenheit,7529
@@ -1276,11 +1275,10 @@ au,7042
 Maul,7040
 freundlich,7029
 Zeitpunkt,7024
-Nachbar,7012
 Fahrt,7005
 Druck,7000
 Haufen,6986
-Lehrer,6967
+Amerikaner,6969
 Termin,6967
 Verantwortung,6961
 Fluss,6955
@@ -1318,6 +1316,7 @@ heilen,6731
 Folge,6711
 achten,6711
 ertragen,6707
+Direktor,6706
 Video,6697
 Szene,6689
 Sommer,6688
@@ -1327,6 +1326,7 @@ vermuten,6681
 offiziell,6678
 Kurs,6663
 beschissen,6660
+Bürgermeister,6657
 Reihe,6652
 stammen,6651
 Urlaub,6635
@@ -1340,10 +1340,12 @@ Nachmittag,6570
 vorwärts,6562
 Gewissen,6544
 vollkommen,6537
+Schüler,6535
 anscheinend,6532
 abschließen,6531
 Garten,6525
 verteidigen,6507
+Schauspieler,6503
 begehen,6498
 umgehen,6497
 aufmachen,6495
@@ -1362,7 +1364,6 @@ prima,6417
 anfassen,6413
 Mami,6408
 Gewalt,6401
-Amerikaner,6394
 Nerv,6394
 Krankheit,6394
 Umstand,6387
@@ -1373,6 +1374,7 @@ betrachten,6374
 erfinden,6371
 Tat,6365
 absehen,6349
+Dieb,6348
 Frankreich,6347
 Einsatz,6344
 weitermachen,6339
@@ -1395,7 +1397,6 @@ Natur,6219
 Kiste,6218
 hundert,6212
 Anzug,6209
-Bürgermeister,6208
 Erklärung,6200
 trennen,6199
 längst,6189
@@ -1414,7 +1415,6 @@ schieben,6111
 peinlich,6100
 ruhen,6096
 morgens,6094
-Direktor,6086
 versagen,6076
 stürzen,6075
 Lager,6074
@@ -1433,6 +1433,7 @@ Kuchen,6004
 zugeben,5999
 Wunsch,5993
 Rom,5983
+Wolf,5982
 Wesen,5979
 Wichser,5976
 Hure,5949
@@ -1445,10 +1446,9 @@ verurteilen,5928
 Emma,5927
 Radio,5917
 Sieg,5901
-Dieb,5890
 leihen,5888
 schick,5883
-Wolf,5865
+Lügner,5879
 Jahrhundert,5862
 Toilette,5850
 durchmachen,5845
@@ -1530,13 +1530,13 @@ geil,5472
 lauter,5471
 unbekannt,5471
 dicht,5469
+Jude,5468
 weshalb,5463
 identifizieren,5460
 Ergebnis,5458
 Kapitän,5455
 opfern,5453
 woanders,5450
-Schüler,5443
 eifersüchtig,5441
 ignorieren,5440
 doppelt,5438
@@ -1558,10 +1558,12 @@ ablehnen,5323
 heulen,5323
 Flughafen,5318
 bereuen,5317
+Fahrer,5311
 ungewöhnlich,5310
 aufgeregt,5304
 Gefangener,5302
 Ratte,5302
+Graf,5300
 Aufmerksamkeit,5297
 Form,5293
 Wunde,5291
@@ -1578,6 +1580,7 @@ bewusst,5249
 inner,5240
 Gnade,5236
 Schande,5235
+Bauer,5232
 satt,5229
 Blödsinn,5227
 Adam,5226
@@ -1597,7 +1600,6 @@ hell,5154
 schmutzig,5152
 Truppe,5150
 Freitag,5148
-Fahrer,5136
 Größe,5130
 enttäuscht,5125
 knapp,5124
@@ -1618,15 +1620,15 @@ versichern,5082
 Regen,5076
 dennoch,5072
 Talent,5065
+Narr,5065
 anschauen,5061
 trotz,5054
 testen,5053
-Bauer,5052
+Priester,5043
 aufbauen,5038
 erwachsen,5037
 Selbstmord,5034
 Aufnahme,5033
-Jude,5031
 Ton,5030
 dreckig,5028
 Hof,5027
@@ -1641,6 +1643,8 @@ Leo,4999
 Theorie,4995
 erheben,4982
 Sünde,4973
+Verräter,4964
+Killer,4962
 Panik,4961
 Oliver,4957
 voraus,4953
@@ -1674,8 +1678,6 @@ Hemd,4867
 benötigen,4866
 Vincent,4864
 Magie,4855
-Killer,4848
-Priester,4848
 Flucht,4844
 wenden,4841
 aussuchen,4841
@@ -1694,7 +1696,6 @@ Verlust,4796
 Affe,4789
 zuletzt,4780
 Gebiet,4774
-Narr,4761
 vögeln,4759
 Prozent,4748
 rausfinden,4743
@@ -1725,6 +1726,7 @@ jederzeit,4662
 albern,4661
 nähern,4656
 Weg,4654
+Kaiser,4650
 räumen,4650
 rollen,4648
 Mittel,4640
@@ -1735,11 +1737,11 @@ segnen,4626
 erschaffen,4623
 Hoheit,4622
 Spitze,4621
+Anführer,4617
 Station,4610
 Bühne,4609
 binden,4605
 vorn,4601
-Verräter,4600
 Universum,4600
 Bauch,4597
 versetzen,4593
@@ -1748,8 +1750,8 @@ Eindruck,4592
 USA,4589
 Jacke,4588
 Beruf,4587
-Lügner,4586
 Beerdigung,4585
+Künstler,4584
 Marie,4572
 Notfall,4564
 tausend,4563
@@ -1761,6 +1763,7 @@ beleidigen,4553
 Presse,4548
 Gift,4545
 Mexiko,4543
+Sklave,4539
 wagen,4539
 Geduld,4537
 unheimlich,4528
@@ -1788,6 +1791,7 @@ betreten,4433
 Brot,4426
 verwandt,4425
 gegenseitig,4419
+Minister,4415
 bedrohen,4411
 extra,4409
 Bär,4406
@@ -1806,6 +1810,7 @@ Zunge,4375
 Genie,4374
 Victor,4370
 Montag,4364
+Täter,4364
 Explosion,4363
 verwirrt,4362
 Schlafzimmer,4353
@@ -1827,22 +1832,23 @@ Prost,4302
 decken,4301
 vorbeikommen,4300
 aktivieren,4299
+Assistent,4295
 Westen,4293
-Täter,4291
 Scheck,4290
 positiv,4289
 aufwachsen,4288
 Werk,4284
 mitmachen,4284
+Krieger,4275
 reizend,4274
 Wetter,4273
 Kilometer,4271
-Anführer,4269
 loslassen,4269
 umdrehen,4261
 spazieren,4260
 filmen,4257
 Zweck,4252
+Spion,4249
 Champagner,4246
 erstaunlich,4246
 eingehen,4240
@@ -1856,6 +1862,7 @@ Uniform,4223
 Pille,4223
 Cent,4221
 Ermittlung,4221
+Student,4221
 zurückbringen,4220
 Mitte,4219
 bedauern,4214
@@ -1867,7 +1874,6 @@ Mittagessen,4195
 neugierig,4195
 Maske,4192
 fesseln,4192
-Minister,4190
 tapfer,4190
 Chicago,4189
 Abteilung,4189
@@ -1879,6 +1885,7 @@ täglich,4183
 Krebs,4173
 ausschalten,4173
 Spiegel,4172
+Bürger,4171
 clever,4163
 tödlich,4163
 Hütte,4160
@@ -1910,21 +1917,24 @@ herrschen,4120
 Geisel,4117
 zustimmen,4113
 hinterher,4110
+Pilot,4109
 empfehlen,4107
 bewaffnet,4106
 Sendung,4103
 Kette,4102
 reinlegen,4101
-Krieger,4094
+Russe,4095
 Winter,4091
-Kaiser,4084
+Senator,4087
 dahinter,4083
 spanisch,4082
+Jäger,4081
 bewundern,4079
 Publikum,4071
 Gas,4067
 bestens,4065
 speziell,4064
+Leiter,4062
 erhöhen,4059
 Unrecht,4053
 verderben,4053
@@ -1933,7 +1943,6 @@ Unterhaltung,4051
 Geschmack,4049
 Süden,4049
 nachsehen,4048
-Schauspieler,4035
 ahnen,4030
 äußerst,4027
 dämlich,4022
@@ -1944,8 +1953,6 @@ Virus,4011
 Fernseher,4008
 organisieren,4008
 heutig,4005
-Bürger,4004
-Pilot,3988
 sanft,3984
 wundern,3981
 aussteigen,3973
@@ -1961,17 +1968,19 @@ Inspektor,3943
 wiederkommen,3942
 bedenken,3942
 abhalten,3942
+Klient,3931
 Träne,3924
 weich,3920
 belügen,3918
 null,3912
+Kommandant,3905
 herstellen,3903
 hervorragend,3897
 Ereignis,3897
 CIA,3896
 entstehen,3896
 Tasse,3890
-Russe,3889
+Staatsanwalt,3890
 gleichzeitig,3886
 Fingerabdruck,3881
 umziehen,3880
@@ -1991,12 +2000,12 @@ Wut,3846
 mitteilen,3842
 herrlich,3841
 Urteil,3840
+Verbrecher,3833
 Lippe,3832
 Anteil,3829
 Beeilung,3818
 Mittag,3808
 anlegen,3807
-Kommandant,3806
 modern,3805
 Dunkelheit,3799
 grausam,3794
@@ -2006,28 +2015,31 @@ Klinik,3788
 mischen,3784
 wieviel,3782
 verschaffen,3781
+Besitzer,3780
 Linie,3779
+Franzose,3777
 km,3775
 putzen,3771
+Löwe,3770
 genial,3766
+Mitarbeiter,3763
 verhandeln,3753
 füttern,3749
 auseinander,3748
 beschuldigen,3748
 brüllen,3745
-Künstler,3739
 fähig,3738
 Truck,3738
 dramatisch,3737
 eilig,3729
 Besitz,3728
+Terrorist,3727
 welch,3725
-Spion,3719
 vergiften,3719
 mhm,3717
+Führer,3717
 nieder,3715
 Störung,3715
-Sklave,3715
 Oberst,3712
 Brille,3711
 gestehen,3711
@@ -2037,11 +2049,11 @@ Kreis,3702
 China,3696
 momentan,3692
 Ewigkeit,3691
+Koch,3691
 Puppe,3690
 nützlich,3686
 vorgehen,3682
 unterrichten,3675
-Verbrecher,3673
 ober,3669
 per,3668
 Stefan,3665
@@ -2049,19 +2061,16 @@ abmachen,3665
 ablenken,3664
 zerbrechen,3663
 gewöhnen,3659
-Leiter,3656
 Fortschritt,3655
 Stärke,3654
 starren,3652
 Scheidung,3649
 heil,3646
 aussprechen,3642
-Führer,3641
 festnehmen,3640
 Schrei,3636
 Abenteuer,3635
 Albert,3632
-Graf,3630
 Mitternacht,3627
 Klo,3626
 Schwäche,3624
@@ -2069,6 +2078,7 @@ auslösen,3624
 vorhaben,3623
 zurücklassen,3621
 Nutte,3619
+Diener,3618
 bescheuert,3617
 vermasseln,3616
 Experiment,3615
@@ -2077,20 +2087,22 @@ Sara,3614
 Reaktion,3610
 korrekt,3606
 verlegen,3602
+Gouverneur,3601
 Fleck,3601
 Bart,3600
 bedanken,3600
 Fluch,3597
 Fakt,3595
 trocken,3595
-Löwe,3595
 überfallen,3593
 Hammer,3590
+Reporter,3590
 begeistert,3589
 Internet,3586
 rächen,3583
 Christus,3581
 Politik,3580
+Wissenschaftler,3576
 flehen,3576
 zurecht,3574
 vertreten,3571
@@ -2103,7 +2115,6 @@ Text,3562
 Schnee,3557
 Antrag,3549
 Krone,3547
-Terrorist,3546
 Block,3542
 heftig,3539
 soviel,3538
@@ -2112,6 +2123,7 @@ hierbleiben,3523
 weiblich,3520
 blond,3519
 Heimat,3517
+Enkel,3515
 husten,3509
 Schlacht,3507
 gewohnt,3507
@@ -2124,7 +2136,6 @@ einkaufen,3491
 widerlich,3488
 Tausend,3487
 heutzutage,3486
-Gouverneur,3486
 Rakete,3482
 braun,3481
 Holz,3477
@@ -2134,7 +2145,6 @@ Kreuz,3470
 Auftritt,3469
 vermeiden,3466
 Veränderung,3466
-Senator,3465
 Drache,3465
 Methode,3459
 genügen,3458
@@ -2148,8 +2158,8 @@ bezweifeln,3447
 beeindruckt,3443
 aufgrund,3440
 Realität,3440
+Gegner,3440
 meistens,3437
-Besitzer,3437
 Satz,3437
 Stress,3436
 Vision,3436
@@ -2159,19 +2169,19 @@ knurren,3430
 Identität,3429
 ordentlich,3427
 international,3425
-Staatsanwalt,3424
 Hass,3422
 stattdessen,3421
 treu,3419
 bergen,3418
+Experte,3418
 ergreifen,3417
 unangenehm,3416
+Indianer,3414
 regnen,3412
 Verdacht,3406
 großzügig,3404
 Chip,3404
 grau,3401
-Mitarbeiter,3397
 überraschen,3396
 Verletzung,3394
 Seil,3393
@@ -2192,7 +2202,6 @@ Serie,3368
 einziehen,3366
 zurückgeben,3365
 Farm,3362
-Gegner,3362
 losgehen,3361
 piepen,3361
 bequem,3360
@@ -2215,7 +2224,6 @@ Schreibtisch,3335
 attraktiv,3330
 emotional,3329
 national,3329
-Klient,3326
 Osten,3325
 Reifen,3322
 aussetzen,3322
@@ -2233,11 +2241,9 @@ umlegen,3305
 Verstärkung,3303
 zeichnen,3303
 verlaufen,3302
-Indianer,3301
 Keks,3301
 Tipp,3300
 lehnen,3297
-Franzose,3294
 belästigen,3293
 pinkeln,3291
 fließen,3290
@@ -2245,6 +2251,7 @@ ciao,3287
 ausruhen,3286
 verprügeln,3285
 elend,3282
+Sekretär,3281
 friedlich,3279
 vergleichen,3273
 intelligent,3268
@@ -2260,7 +2267,6 @@ Bedrohung,3254
 überreden,3253
 Flügel,3249
 Eva,3248
-Student,3246
 magisch,3244
 verschieben,3242
 gnädig,3242
@@ -2269,8 +2275,8 @@ Wüste,3240
 vorschlagen,3239
 Training,3238
 Klamotte,3235
+Spieler,3234
 operieren,3234
-Wissenschaftler,3231
 beliebt,3231
 drum,3228
 gestatten,3226
@@ -2289,7 +2295,6 @@ beschweren,3198
 erweisen,3191
 ehemalig,3190
 elf,3186
-Jäger,3186
 Dummkopf,3181
 Posten,3176
 Ticket,3176
@@ -2311,8 +2316,6 @@ Suppe,3157
 meinetwegen,3156
 schleichen,3155
 Verhandlung,3154
-Diener,3151
-Spieler,3150
 wehren,3150
 Hirn,3147
 durchgehen,3147
@@ -2339,11 +2342,13 @@ quälen,3109
 Schwachsinn,3106
 Miete,3106
 italienisch,3104
+Tiger,3103
 daneben,3101
 Klaus,3099
 backen,3099
 Sophie,3096
 Gabe,3095
+Manager,3091
 ertrinken,3091
 Unglück,3090
 Milliarde,3088
@@ -2358,6 +2363,7 @@ erneut,3073
 köstlich,3070
 Überfall,3070
 Raumschiff,3070
+Autor,3069
 ausschließen,3068
 Sitz,3066
 Geruch,3063
@@ -2380,7 +2386,6 @@ Deck,3033
 Sandwich,3032
 Penner,3030
 einnehmen,3030
-Tiger,3026
 beteiligen,3026
 locken,3026
 verhungern,3022
@@ -2395,7 +2400,6 @@ Ehefrau,3013
 Dusche,3011
 Texas,3002
 Fieber,3001
-Lehrerin,3001
 Gen,3000
 Donnerstag,2998
 Kühlschrank,2998
@@ -2428,6 +2432,7 @@ Abmachung,2961
 britisch,2959
 Übung,2952
 Hitler,2950
+Kellner,2948
 Militär,2947
 herbringen,2947
 ermitteln,2947
@@ -2440,7 +2445,6 @@ Miststück,2938
 knallen,2938
 Organisation,2933
 servieren,2928
-Experte,2926
 zweifeln,2926
 beeinflussen,2925
 flott,2924
@@ -2461,6 +2465,7 @@ Technologie,2903
 Sand,2898
 Gemeinde,2898
 plus,2897
+Baron,2897
 kürzlich,2896
 Konzert,2896
 summen,2891
@@ -2479,7 +2484,6 @@ befreundet,2869
 zurückziehen,2869
 Kindheit,2866
 unverständlich,2865
-Manager,2863
 spucken,2862
 bestimmen,2861
 zustoßen,2860
@@ -2508,6 +2512,7 @@ bezeichnen,2829
 Blatt,2828
 Italien,2826
 befolgen,2825
+Kommissar,2824
 breit,2819
 unsichtbar,2819
 gottverdammt,2819
@@ -2517,11 +2522,13 @@ Roboter,2811
 auswählen,2808
 versehen,2804
 Katastrophe,2801
+Botschafter,2801
 hinsetzen,2799
 Gewicht,2799
 Lieferung,2798
 gehorchen,2798
 Schaf,2794
+Mandant,2793
 ausdenken,2792
 Apfel,2792
 Schokolade,2791
@@ -2531,7 +2538,6 @@ ex,2783
 besetzen,2783
 Garage,2778
 geschäftlich,2778
-Koch,2776
 abschneiden,2776
 hacken,2774
 baden,2773
@@ -2560,12 +2566,14 @@ Symbol,2734
 Teller,2733
 Verrat,2733
 Einstellung,2730
+Besucher,2729
 Ausdruck,2729
+Herzog,2728
 auslöschen,2727
+Schütze,2724
 Anzeige,2720
 Revolution,2720
 Bibel,2720
-Reporter,2719
 Zwilling,2719
 Hans,2718
 Wolke,2717
@@ -2600,12 +2608,11 @@ Ware,2685
 orten,2683
 Paket,2683
 scheißegal,2681
+Zauberer,2681
 Flur,2681
 krass,2676
 zittern,2675
-Autor,2674
 aufräumen,2672
-Kommissar,2671
 Welle,2670
 Exzellenz,2668
 übernachten,2667
@@ -2621,8 +2628,6 @@ Safe,2658
 Führung,2657
 Stift,2657
 Note,2657
-Besucher,2656
-Schütze,2655
 Hubschrauber,2652
 Unterlage,2651
 Verlobte,2651
@@ -2647,11 +2652,14 @@ Glocke,2616
 Prinzip,2616
 gewähren,2616
 Stiefel,2613
+Journalist,2613
 korrigieren,2612
+Fürst,2612
 Spruch,2610
 Kultur,2608
 Bibliothek,2607
 Barbara,2604
+Kandidat,2603
 beunruhigen,2602
 Spielzeug,2601
 Sender,2599
@@ -2681,7 +2689,6 @@ Café,2568
 Haken,2566
 Munition,2566
 taub,2566
-Sekretärin,2564
 scheitern,2564
 Anzeichen,2563
 Lunge,2560
@@ -2719,7 +2726,6 @@ Hollywood,2522
 Narbe,2522
 entgehen,2521
 Boston,2519
-Botschafter,2518
 Ausnahme,2518
 verschlossen,2518
 Erwachsener,2517
@@ -2731,6 +2737,7 @@ Kleinigkeit,2509
 Medium,2509
 Tempel,2508
 kleben,2508
+Kämpfer,2505
 wiegen,2505
 zögern,2502
 Tagebuch,2501
@@ -2749,12 +2756,10 @@ dreimal,2491
 zweitens,2490
 erschöpft,2487
 auftreten,2486
-Enkel,2485
 feige,2483
 live,2482
 Version,2481
 hopp,2480
-Baron,2480
 Vergleich,2479
 Option,2479
 düster,2476
@@ -2764,8 +2769,8 @@ ablegen,2472
 außerirdisch,2472
 zurückrufen,2471
 Personal,2468
-Schauspielerin,2468
 Therapie,2466
+Liebhaber,2466
 eklig,2466
 anschießen,2464
 Zone,2464
@@ -2786,7 +2791,6 @@ checken,2446
 Socke,2445
 glatt,2442
 Symptom,2441
-Assistent,2441
 Abstand,2440
 erleichtern,2440
 Passagier,2440
@@ -2809,7 +2813,6 @@ foltern,2420
 Kurt,2419
 Apartment,2418
 Konsequenz,2418
-Zauberer,2417
 Kanal,2417
 Umgebung,2416
 Leutnant,2416
@@ -2839,7 +2842,6 @@ Marke,2393
 aufbrechen,2392
 Leistung,2391
 Rita,2387
-Ärztin,2384
 Kamerad,2383
 ausprobieren,2381
 Sprung,2380
@@ -2851,10 +2853,11 @@ Kopfschmerz,2376
 Entführung,2376
 Verhältnis,2376
 beschädigen,2376
-Liebhaber,2374
+Betrüger,2374
 Knarre,2373
 flüchten,2373
 Handschelle,2371
+Engländer,2369
 höflich,2366
 verlobt,2365
 Witwe,2365
@@ -2863,9 +2866,9 @@ Christian,2358
 fällen,2357
 verloren,2357
 Wirkung,2355
+Gewinner,2354
 entschlossen,2353
 stabil,2352
-Mandant,2351
 Friedhof,2350
 gruselig,2349
 Ansicht,2348
@@ -2879,7 +2882,6 @@ Charakter,2340
 durchdrehen,2340
 Jennifer,2339
 Treffer,2336
-Fürst,2336
 Zelt,2333
 kichern,2333
 Zwerg,2333
@@ -2891,7 +2893,9 @@ absetzen,2329
 rasieren,2329
 Ausrüstung,2327
 Segen,2327
+Erbe,2325
 pervers,2323
+Trainer,2321
 Motel,2320
 Pirat,2316
 befördern,2315
@@ -2911,6 +2915,7 @@ schütteln,2304
 sicherstellen,2303
 verweigern,2301
 Irrtum,2300
+Chinese,2300
 Zuschauer,2300
 lecken,2300
 Vorwurf,2298
@@ -2935,12 +2940,10 @@ hupen,2282
 kräftig,2282
 rauswerfen,2281
 auflösen,2279
-Kämpfer,2277
 Pfeil,2271
 Ausweg,2268
 hinweg,2268
 Schmuck,2268
-Kandidat,2268
 Nadel,2264
 Ferien,2261
 Ausflug,2261
@@ -2985,6 +2988,7 @@ einlassen,2223
 erziehen,2222
 durchaus,2221
 Drehbuch,2220
+Wächter,2220
 apropos,2219
 Anspruch,2219
 ansonsten,2218
@@ -2998,6 +3002,7 @@ Hase,2207
 fies,2207
 Paradies,2205
 jenseits,2204
+Teenager,2203
 Diebstahl,2203
 Instinkt,2203
 erzeugen,2203
@@ -3018,11 +3023,10 @@ aufhängen,2188
 aufmerksam,2187
 zuschlagen,2187
 Anblick,2185
-Patientin,2184
+Regisseur,2185
 einrichten,2182
 Abschied,2180
 unnötig,2180
-Trainer,2176
 anwesend,2176
 Diskussion,2173
 Tragödie,2172
@@ -3030,13 +3034,14 @@ Tablette,2171
 verschweigen,2171
 verstoßen,2170
 Aktivität,2169
+Psychiater,2168
 hindern,2168
 verschonen,2167
 produzieren,2165
+Tänzer,2164
 verhören,2163
 Sebastian,2160
 Verkehr,2159
-Engländer,2159
 siegen,2157
 soeben,2155
 schwingen,2155
@@ -3050,21 +3055,19 @@ sozial,2145
 beziehen,2144
 Produkt,2142
 aua,2140
-Gewinner,2139
 Verständnis,2139
 messen,2139
 Otto,2138
+Detektiv,2138
 Toast,2134
 Frosch,2133
 Magazin,2133
 vorlesen,2132
 verwechseln,2132
-Teenager,2129
 umgeben,2129
 Coach,2127
 Wert,2127
 frech,2127
-Wächter,2125
 allgemein,2125
 unendlich,2124
 Zirkus,2122
@@ -3072,8 +3075,8 @@ zurzeit,2121
 spritzen,2120
 Geschwindigkeit,2119
 Apparat,2119
-Betrüger,2118
 Krise,2118
+Verlierer,2118
 aufziehen,2118
 Märchen,2116
 Single,2116
@@ -3083,7 +3086,6 @@ Mannschaft,2111
 unterschiedlich,2111
 Dennis,2110
 Ziege,2109
-Chinese,2107
 aufregen,2107
 Ruth,2106
 riskant,2106
@@ -3145,7 +3147,6 @@ Batterie,2056
 Anlass,2054
 Gangster,2053
 wissenschaftlich,2053
-Regisseur,2052
 bezaubernd,2051
 Etage,2050
 Koma,2049
@@ -3167,7 +3168,6 @@ Kutsche,2037
 Kartoffel,2037
 Clara,2036
 Vorhaben,2035
-Verlierer,2035
 Einrichtung,2035
 Wurm,2035
 schweben,2035
@@ -3177,9 +3177,11 @@ Akzent,2031
 Existenz,2030
 Football,2029
 ohnmächtig,2028
+Chirurg,2028
 bremsen,2025
 fernhalten,2024
 erwachen,2023
+Politiker,2019
 Eimer,2018
 Salz,2017
 unfair,2017
@@ -3189,8 +3191,10 @@ Esel,2016
 Angeklagte,2016
 stopfen,2016
 Lohn,2015
+Informant,2013
 wegfahren,2012
 Unterwäsche,2011
+Spinner,2011
 Krawatte,2011
 Entfernung,2010
 rauben,2009
@@ -3206,6 +3210,7 @@ September,1998
 anbringen,1996
 Louise,1995
 Noah,1995
+Schriftsteller,1995
 beruflich,1995
 Info,1994
 Heilmittel,1993
@@ -3220,13 +3225,12 @@ Entwicklung,1987
 segeln,1986
 vereinbaren,1986
 Drama,1985
-Journalist,1985
 Indien,1984
 geistig,1981
 Brieftasche,1980
 schleppen,1979
 abfahren,1978
-Erbe,1976
+Versager,1975
 Papi,1974
 ursprünglich,1974
 Wettbewerb,1973
@@ -3239,7 +3243,6 @@ Whiskey,1967
 Mars,1967
 Dose,1967
 blutig,1967
-Detektiv,1966
 Thron,1964
 Mia,1964
 Christine,1964
@@ -3255,7 +3258,6 @@ Benjamin,1955
 Kredit,1955
 vornehmen,1955
 Dankeschön,1954
-Politiker,1953
 Blödmann,1952
 letztendlich,1950
 eventuell,1950
@@ -3274,12 +3276,11 @@ Frucht,1939
 Summe,1937
 Salat,1937
 schräg,1936
-Spinner,1935
+Christ,1935
 Shuttle,1934
 Juni,1933
 Beschreibung,1930
 Koordinate,1929
-Herzog,1926
 anpassen,1926
 Nahrung,1925
 Ofen,1925
@@ -3290,11 +3291,13 @@ anvertrauen,1921
 Zwischenzeit,1917
 Anton,1916
 Zugriff,1912
+Sieger,1911
 krachen,1911
 Scheibe,1910
 Blutdruck,1909
 Mona,1909
 Geschäftsmann,1909
+Berater,1908
 Horn,1908
 sehnen,1908
 Hühnchen,1907
@@ -3308,6 +3311,7 @@ Schnaps,1900
 Biene,1900
 Fußball,1899
 Moskau,1898
+Premierminister,1897
 Beamter,1896
 Blutung,1896
 religiös,1896
@@ -3315,11 +3319,11 @@ Meldung,1895
 trauern,1895
 moralisch,1895
 Praxis,1894
-Psychiater,1894
 Vanessa,1893
 überfahren,1893
 Priorität,1893
 umwerfend,1892
+Schwager,1892
 adoptieren,1892
 Kummer,1891
 Temperatur,1891
@@ -3331,7 +3335,6 @@ stumm,1889
 Saft,1888
 Kardinal,1888
 Getränk,1886
-Informant,1886
 Tattoo,1885
 Heroin,1884
 vielmals,1880
@@ -3340,8 +3343,10 @@ Dschungel,1878
 Strategie,1877
 Kabel,1876
 fischen,1876
+Zivilist,1876
 strahlen,1876
 Werkstatt,1874
+Japaner,1874
 Schläger,1873
 belasten,1873
 Frisur,1872
@@ -3364,7 +3369,6 @@ verkleiden,1859
 Kissen,1858
 Hanna,1857
 Trost,1855
-Assistentin,1854
 umsehen,1854
 Vergebung,1853
 Vieh,1853
@@ -3374,11 +3378,13 @@ früher,1850
 Nonne,1850
 beachten,1850
 schwitzen,1849
+Genosse,1848
 vorübergehend,1848
 jubeln,1848
 nirgendwohin,1845
 Gitarre,1845
 besoffen,1845
+Sänger,1844
 gespannt,1843
 Ratschlag,1843
 Vernunft,1842
@@ -3395,7 +3401,6 @@ klagen,1835
 Beschwerde,1835
 Marcel,1834
 Wodka,1833
-Versager,1830
 Kenntnis,1830
 bedrohlich,1830
 zuviel,1829
@@ -3408,8 +3413,10 @@ Alpha,1824
 Eigentum,1824
 austauschen,1824
 Zettel,1822
+Therapeut,1822
 aggressiv,1821
 hurra,1820
+Komplize,1819
 abstellen,1819
 unterschätzen,1819
 jüdisch,1819
@@ -3419,10 +3426,12 @@ Frühling,1817
 widerstehen,1817
 quatschen,1816
 Samantha,1815
+Reiter,1815
 Verhaftung,1815
 entwerfen,1814
 durchkommen,1812
 regelmäßig,1811
+Mitbewohner,1810
 Schwachkopf,1808
 Trennung,1807
 Klinge,1806
@@ -3454,14 +3463,11 @@ ausleihen,1786
 Oberfläche,1785
 Gemüse,1784
 Zoo,1784
-Zivilist,1784
 Gegenstand,1783
 Jugendlicher,1783
-Sieger,1781
 Verfassung,1780
 wegkommen,1779
 Master,1778
-Premierminister,1778
 Zeh,1778
 Gürtel,1777
 Vereinbarung,1776
@@ -3482,6 +3488,7 @@ Sauerstoff,1767
 buchen,1767
 nö,1766
 angesichts,1766
+Musiker,1766
 trösten,1766
 Element,1766
 deinetwegen,1765
@@ -3504,7 +3511,6 @@ Atmosphäre,1756
 Alptraum,1756
 fürchterlich,1755
 finanzieren,1755
-Japaner,1753
 Nuss,1752
 Leber,1751
 anzünden,1749
@@ -3512,7 +3518,6 @@ Tarnung,1748
 Stall,1748
 drucken,1748
 Kanada,1747
-Reiter,1747
 Faden,1747
 Klage,1743
 Galaxie,1743
@@ -3521,7 +3526,6 @@ Jonas,1742
 durchhalten,1741
 Akt,1740
 überschreiten,1740
-Anwältin,1739
 beauftragen,1739
 Sau,1738
 Moral,1737
@@ -3544,13 +3548,11 @@ Argument,1731
 naiv,1730
 Ausland,1727
 Erfindung,1727
-Christ,1727
 altmodisch,1727
 geradeaus,1722
 Champion,1722
 Bote,1721
 genehmigen,1721
-Chirurg,1721
 Iris,1720
 Klang,1720
 Jan,1717
@@ -3575,12 +3577,13 @@ Vorname,1704
 herunter,1703
 Quartier,1703
 Porno,1703
-Schriftsteller,1702
+Produzent,1703
 Korb,1702
 beschaffen,1702
 Zeichnung,1702
 andererseits,1700
 Verschwörung,1700
+Babysitter,1700
 verkünden,1699
 verkehren,1698
 Illusion,1698
@@ -3595,7 +3598,6 @@ platzieren,1693
 ermöglichen,1693
 kostenlos,1693
 Bewährung,1692
-Berater,1692
 andauernd,1692
 Bezirk,1692
 widersprechen,1692
@@ -3606,9 +3608,11 @@ melancholisch,1689
 unsicher,1689
 Tank,1689
 aufbewahren,1689
+Fotograf,1688
 Zigarre,1687
 fügen,1687
 Baseball,1686
+Ingenieur,1684
 Tonne,1681
 Kanzlei,1680
 zufolge,1680
@@ -3628,14 +3632,12 @@ Emotion,1673
 Kokain,1672
 Helm,1672
 vergangen,1672
-Gräfin,1670
 Häuptling,1669
 automatisch,1669
 belegen,1668
 Qual,1667
 Bruno,1666
 Pardon,1666
-Genosse,1665
 strecken,1665
 Route,1664
 Forderung,1664
@@ -3658,11 +3660,11 @@ sodass,1652
 Golf,1651
 Organ,1651
 Gerät,1650
+Gatte,1649
 aufgehen,1649
 büßen,1648
 reif,1648
 Trip,1647
-Musiker,1646
 hoffnungslos,1646
 überqueren,1646
 göttlich,1646
@@ -3671,6 +3673,7 @@ Manhattan,1644
 Adrian,1643
 Agentur,1641
 paranoid,1641
+Tourist,1639
 klarkommen,1639
 begehren,1638
 verstärken,1636
@@ -3708,7 +3711,6 @@ Ritual,1617
 antik,1617
 Telegramm,1616
 arabisch,1616
-Ingenieur,1615
 zart,1615
 Notaufnahme,1613
 eiskalt,1612
@@ -3753,6 +3755,7 @@ zwanzig,1587
 Busch,1587
 stolpern,1587
 November,1586
+Italiener,1586
 beugen,1586
 Sonnenuntergang,1585
 Schlag,1584
@@ -3768,7 +3771,6 @@ gebrochen,1577
 Süßigkeit,1575
 Schrift,1573
 einholen,1573
-Kellner,1572
 Zahnarzt,1572
 andermal,1571
 Lkw,1570
@@ -3785,13 +3787,13 @@ kriminell,1565
 Ausrede,1564
 verfügen,1564
 einfangen,1562
-Herrin,1561
 saugen,1561
 lila,1560
 weltweit,1560
 Dezember,1558
 Transport,1558
 Flagge,1558
+Herrscher,1558
 prächtig,1558
 Anhänger,1556
 zukommen,1555
@@ -3806,13 +3808,10 @@ Pablo,1549
 Muschi,1548
 Ersatz,1547
 biologisch,1547
-Zeugin,1546
 Nest,1546
-Komplize,1546
 Wiederhören,1544
 schnarchen,1544
 Wurzel,1542
-Produzent,1542
 fit,1540
 komplex,1540
 Zeitverschwendung,1539
@@ -3822,8 +3821,10 @@ Studium,1536
 Tankstelle,1534
 regen,1533
 besagen,1531
+Schneider,1530
 kommunizieren,1530
 stur,1530
+Kommunist,1530
 sowohl,1529
 rumlaufen,1529
 Geste,1527
@@ -3849,7 +3850,6 @@ Gabriel,1518
 Satellit,1518
 Romeo,1517
 Burg,1517
-Tourist,1517
 Schach,1516
 Kater,1515
 Bewohner,1514
@@ -3872,6 +3872,7 @@ Intelligenz,1506
 Mutti,1506
 Rückzug,1506
 Rucksack,1506
+Sultan,1506
 Wal,1506
 Häftling,1506
 kreativ,1506
@@ -3933,6 +3934,7 @@ Republik,1474
 Silber,1474
 durchgeknallt,1474
 vorwerfen,1474
+Wirt,1473
 Hinsicht,1472
 ansetzen,1472
 Zeitschrift,1472
@@ -3961,7 +3963,6 @@ erwecken,1463
 verdoppeln,1462
 Eid,1461
 Kabine,1461
-Babysitter,1460
 Aktie,1460
 Mafia,1459
 rauslassen,1459
@@ -3984,7 +3985,6 @@ Konferenz,1445
 Kongress,1444
 bewerben,1443
 Überlebender,1441
-Fotograf,1441
 U-Bahn,1440
 Status,1440
 zweifellos,1440
@@ -4001,13 +4001,14 @@ Autorität,1435
 Dealer,1435
 Zutritt,1434
 verbannen,1434
+Vizepräsident,1433
 Banane,1433
 Versammlung,1432
-Kommunist,1432
 hinzufügen,1432
 Sternenflotte,1431
 Vortrag,1431
 übermorgen,1430
+Vertreter,1430
 allmächtig,1429
 Bingo,1428
 Schweiz,1428
@@ -4020,7 +4021,6 @@ Herbst,1427
 Auswahl,1427
 mitgehen,1427
 abfeuern,1426
-Italiener,1425
 hingehören,1425
 heiter,1425
 verehrt,1424
@@ -4071,6 +4071,8 @@ Anzahl,1398
 Anschuldigung,1398
 bestechen,1398
 schmelzen,1398
+Brite,1397
+Verkäufer,1397
 Standort,1395
 zurücktreten,1395
 entwischen,1395
@@ -4087,7 +4089,6 @@ beiseite,1390
 beamen,1389
 bitter,1388
 Carla,1387
-Schneider,1385
 Sprengstoff,1383
 bumm,1382
 überwältigen,1382
@@ -4096,7 +4097,6 @@ Butler,1380
 taugen,1380
 Saison,1379
 Andrea,1379
-Partnerin,1379
 Haltung,1379
 minus,1379
 trocknen,1379
@@ -4104,9 +4104,7 @@ Ruhestand,1378
 Gewohnheit,1378
 Kai,1377
 großziehen,1377
-Kellnerin,1376
 Vera,1375
-Kollegin,1375
 schlachten,1375
 Schurke,1374
 Drohne,1374
@@ -4125,7 +4123,6 @@ Sandra,1368
 Geschrei,1368
 Ruder,1367
 Kaninchen,1367
-Herrscher,1367
 betroffen,1367
 deaktivieren,1367
 berechnen,1367
@@ -4164,7 +4161,7 @@ Austausch,1343
 Annahme,1343
 auspacken,1343
 veranlassen,1343
-Vertreter,1342
+Psychopath,1341
 Genick,1340
 Schinken,1340
 Wien,1340
@@ -4190,11 +4187,9 @@ Kürze,1331
 hüpfen,1331
 Polen,1330
 U-Boot,1330
-Brite,1330
 Empfehlung,1330
 mitbekommen,1329
 erlangen,1329
-Göttin,1328
 Tuch,1328
 Echo,1327
 Geschlecht,1327
@@ -4225,9 +4220,9 @@ Frost,1314
 Hawaii,1314
 spontan,1314
 schmieren,1314
-Chefin,1313
 Lebensmittel,1313
 schmuggeln,1312
+Stadtrat,1310
 blamieren,1308
 Bunker,1307
 Löffel,1307
@@ -4259,7 +4254,6 @@ Zorro,1294
 reichlich,1294
 stehenbleiben,1294
 rausbringen,1294
-Lügnerin,1293
 Mode,1293
 Folter,1292
 Speck,1292
@@ -4321,6 +4315,7 @@ Becher,1268
 unerträglich,1268
 Gebot,1268
 sterblich,1268
+Alkoholiker,1267
 Privatleben,1266
 Insekt,1266
 Zusammenarbeit,1265
@@ -4340,13 +4335,11 @@ Sumpf,1260
 Aufenthalt,1259
 fünfte,1259
 Landung,1258
-Tänzerin,1258
 Truthahn,1257
 verflixt,1257
 Begleitung,1256
 faszinieren,1256
 Casino,1256
-Therapeut,1256
 kreuzen,1256
 anordnen,1255
 vorgeben,1255
@@ -4354,6 +4347,7 @@ Lars,1254
 Lokal,1254
 Honig,1254
 Überrest,1254
+Ausländer,1253
 belohnen,1253
 Knöchel,1252
 reduzieren,1251
@@ -4372,7 +4366,6 @@ Dimension,1244
 Knoten,1243
 herumlaufen,1242
 ausfüllen,1242
-Psychopath,1241
 durchbrechen,1241
 stundenlang,1240
 Maß,1240
@@ -4414,8 +4407,6 @@ Verlobter,1225
 Afghanistan,1225
 Stab,1225
 eilen,1225
-Schwager,1224
-Wirt,1224
 Region,1224
 zuverlässig,1224
 hetzen,1224
@@ -4427,7 +4418,6 @@ ermutigen,1223
 Wärme,1222
 Klemme,1222
 Funktion,1222
-Nachbarin,1220
 igitt,1220
 äußern,1220
 wiederherstellen,1220
@@ -4451,7 +4441,6 @@ Gestalt,1214
 Liter,1214
 installieren,1214
 Shirt,1213
-Vizepräsident,1213
 Samuel,1212
 Haft,1212
 Umarmung,1212
@@ -4469,10 +4458,13 @@ Kasten,1208
 Regal,1208
 Schottland,1207
 Picknick,1206
+Maler,1206
 Entführer,1206
 überein,1205
 kassieren,1205
+Insasse,1204
 Schaden,1203
+Anfänger,1203
 pink,1203
 Hindernis,1203
 Lebensform,1202
@@ -4507,6 +4499,7 @@ abheben,1191
 Messe,1190
 klirren,1190
 Übertragung,1189
+Mexikaner,1189
 gestalten,1189
 klatschen,1189
 Pommes,1188
@@ -4542,6 +4535,7 @@ Luzifer,1176
 anerkennen,1176
 rücken,1175
 Wurmloch,1174
+Trauzeuge,1174
 widersetzen,1174
 aufeinander,1173
 Institut,1173
@@ -4556,9 +4550,9 @@ Zustimmung,1170
 Flut,1170
 zurückverfolgen,1170
 finster,1170
-Stadtrat,1169
 abhören,1169
 Hülle,1168
+Stripper,1168
 jedermann,1167
 einjagen,1167
 erstklassig,1167
@@ -4593,6 +4587,7 @@ verspäten,1156
 rechtmäßig,1156
 pusten,1155
 beitreten,1155
+Psychologe,1155
 Rekord,1154
 ordnen,1154
 rasch,1153
@@ -4610,6 +4605,7 @@ tagsüber,1149
 Jeans,1149
 Formular,1149
 Ausschau,1148
+Barkeeper,1148
 siebte,1148
 Heinrich,1147
 abgehen,1147
@@ -4626,12 +4622,13 @@ Demokratie,1143
 Ranger,1143
 Nudel,1143
 stellvertretend,1143
-Ausländer,1142
 zurückzahlen,1142
+Spezialist,1142
 geduldig,1140
 Taschentuch,1140
 Halluzination,1140
 wiehern,1140
+Ermittler,1139
 eingreifen,1136
 Freundchen,1134
 Unterkunft,1134
@@ -4664,6 +4661,7 @@ Grundlage,1128
 einleiten,1128
 Ex-Frau,1127
 Durchbruch,1126
+Nachfolger,1126
 anweisen,1125
 nervig,1125
 Sophia,1124
@@ -4691,6 +4689,8 @@ Bruch,1116
 verschreiben,1116
 uralt,1116
 Elisabeth,1115
+Friseur,1115
+Buchhalter,1115
 Perücke,1115
 drunter,1114
 Vagina,1114
@@ -4743,6 +4743,7 @@ dastehen,1100
 kauen,1100
 davonlaufen,1100
 Feuerwerk,1099
+Sprecher,1099
 murmeln,1099
 bestreiten,1099
 Abwechslung,1098
@@ -4752,22 +4753,22 @@ Herzschlag,1097
 glücklicherweise,1097
 Attentat,1097
 zuschauen,1097
+Architekt,1097
 enthüllen,1097
 Heilung,1096
 blühen,1096
 verbluten,1096
+Tierarzt,1095
 offenbaren,1095
 Pressekonferenz,1094
 Entlassung,1094
 Regie,1093
 heikel,1093
 primitiv,1093
-Schülerin,1092
 Olive,1092
 anführen,1092
 Schweizer,1091
 Verdächtige,1091
-Mexikaner,1091
 abweisen,1091
 Radar,1090
 zaubern,1090
@@ -4776,13 +4777,11 @@ Lippenstift,1088
 Apotheke,1088
 Quittung,1088
 Substanz,1088
-Maler,1087
 Boxer,1087
 Ausstellung,1087
 unauffällig,1087
 Kuba,1087
 versenken,1087
-Polizistin,1086
 Detroit,1086
 Arizona,1086
 Einkaufszentrum,1086
@@ -4810,7 +4809,6 @@ beabsichtigen,1079
 undankbar,1079
 Reinigung,1078
 Ideal,1078
-Sultan,1078
 Roland,1077
 Farmer,1077
 sichtbar,1077
@@ -4826,13 +4824,13 @@ Nickerchen,1074
 juhu,1074
 überflüssig,1073
 hierbei,1072
-Anfänger,1071
 ungerecht,1071
 Reue,1071
 Rhythmus,1071
 Stipendium,1071
 Struktur,1071
 Überwachungskamera,1071
+Ire,1071
 erwidern,1071
 Siegel,1070
 Käfer,1070
@@ -4857,14 +4855,12 @@ Vulkan,1064
 verschlucken,1064
 lähmen,1064
 verdecken,1064
-Mitbewohner,1063
 Verlobung,1063
 gleichfalls,1062
 Trauma,1062
 einbauen,1062
 Prügel,1061
 Balkon,1061
-Spezialist,1061
 Angreifer,1060
 überweisen,1060
 Oskar,1059
@@ -4899,14 +4895,12 @@ irgendwelche,1049
 ausgraben,1049
 aufdecken,1049
 minderjährig,1049
-Barkeeper,1048
 Fritz,1048
 Amigo,1048
 Umgang,1047
 Medaille,1047
 simpel,1047
 Erziehung,1046
-Agentin,1045
 repräsentieren,1045
 intim,1045
 spionieren,1045
@@ -4927,7 +4921,6 @@ Wrack,1040
 Maulwurf,1040
 Wettkampf,1040
 Vorsprung,1039
-Verkäufer,1038
 realistisch,1038
 unbewaffnet,1038
 Impuls,1038
@@ -4940,9 +4933,9 @@ Anordnung,1036
 Elsa,1035
 spirituell,1035
 Pest,1034
-Ermittler,1034
 fortgehen,1034
 unglücklicherweise,1033
+Geschäftsführer,1033
 Zwischenfall,1033
 gierig,1033
 spendieren,1033
@@ -4951,7 +4944,6 @@ hinkommen,1032
 zuliebe,1031
 Gipfel,1031
 Jammer,1031
-Enkelin,1030
 Tinte,1030
 nötigen,1030
 ausweichen,1030
@@ -4963,11 +4955,11 @@ effektiv,1029
 Aspirin,1028
 obdachlos,1028
 verfickt,1028
+Retter,1027
 fördern,1027
 Festnahme,1026
 Falke,1026
 preisen,1026
-Architekt,1025
 beitragen,1025
 Schwindel,1024
 Araber,1024
@@ -4978,14 +4970,15 @@ homosexuell,1024
 Fahrkarte,1023
 Philadelphia,1022
 Abgrund,1022
+Gastgeber,1022
 Kalender,1021
 Ärmel,1021
 Überstunde,1020
+Sünder,1020
 beschränken,1020
 zerquetschen,1020
 wackeln,1020
 töricht,1019
-Friseur,1018
 Autobahn,1018
 umzingeln,1018
 Effekt,1018
@@ -4999,7 +4992,6 @@ Techniker,1015
 Budget,1015
 Seemann,1015
 lästig,1015
-Gatte,1015
 Hotelzimmer,1014
 Delta,1014
 Diät,1013
@@ -5011,6 +5003,8 @@ defekt,1012
 suspendieren,1011
 Komitee,1011
 andeuten,1011
+Superheld,1011
+Zigeuner,1010
 Geier,1009
 Philosophie,1009
 Raubüberfall,1009
@@ -5026,16 +5020,13 @@ aufladen,1005
 Gegenzug,1004
 unruhig,1004
 Auszeichnung,1004
-Ire,1004
 Parade,1003
 ausüben,1003
 Altar,1002
-Alkoholiker,1002
 präzise,1002
 kritisieren,1002
 Drogendealer,1001
 rumsitzen,1001
-Nachfolger,1000
 Chauffeur,1000
 Absatz,1000
 vergießen,1000
@@ -5070,6 +5061,7 @@ Verbündeter,993
 Kinn,992
 widerfahren,992
 Körperverletzung,991
+Mechaniker,991
 Chemikalie,991
 befriedigen,991
 anfahren,990
@@ -5115,15 +5107,15 @@ identisch,978
 bezeugen,978
 absuchen,978
 konkret,978
-Buchhalter,977
 Computerlogbuch,977
 Perspektive,977
 plündern,977
 Bildung,976
 Bildschirm,976
 Frankenstein,975
-Studentin,975
 Josef,974
+Gerichtsmediziner,974
+Spanier,974
 Volltreffer,973
 unverzüglich,973
 Bösewicht,973
@@ -5131,7 +5123,6 @@ entfernt,973
 durchsetzen,973
 Distanz,972
 indisch,972
-Tierarzt,971
 Abkommen,971
 Kreuzung,971
 punkten,971
@@ -5159,14 +5150,13 @@ Maschinenraum,963
 Inspiration,963
 Ohio,963
 Same,963
-Stripperin,963
 improvisieren,963
 Hinterhalt,962
 Gewahrsam,962
 Eingriff,962
 sinnvoll,962
 Parfüm,961
-Präsidentin,961
+Erzähler,961
 einfrieren,961
 ausländisch,961
 Todesstrafe,960
@@ -5180,6 +5170,7 @@ verriegeln,957
 zerren,957
 Limousine,956
 Irland,955
+Beamte,955
 schneien,955
 austricksen,955
 berauben,954
@@ -5194,8 +5185,8 @@ Anstand,952
 Zitrone,952
 anstecken,952
 Vati,951
+Begleiter,951
 Blüte,951
-Sprecher,950
 Chemie,950
 speichern,950
 geradezu,948
@@ -5214,6 +5205,8 @@ Laken,946
 Buddha,946
 Lastwagen,945
 sofern,945
+Privatdetektiv,945
+Pfadfinder,945
 Hausarrest,944
 Lebewesen,944
 Lösegeld,944
@@ -5235,7 +5228,6 @@ silbern,941
 ehrenwert,941
 Treibstoff,940
 hoppla,940
-Trauzeuge,940
 selig,940
 digital,940
 Babylon,939
@@ -5243,6 +5235,8 @@ Waisenhaus,939
 Brasilien,939
 bitteschön,939
 Alter,939
+Kanzler,939
+Neger,939
 Gabel,939
 Gleis,939
 türkisch,939
@@ -5258,12 +5252,10 @@ konfrontieren,936
 Mais,935
 mindest,935
 abliefern,935
-Sänger,934
 Elias,934
 Rathaus,934
 Semester,934
 sonderbar,934
-Mörderin,933
 Edith,933
 Wanne,933
 Taschenlampe,933
@@ -5282,11 +5274,10 @@ Valentinstag,929
 anstelle,929
 Ehrenwort,928
 Hauptrolle,928
-Superheld,928
 Schlamm,927
 Klassiker,926
 Gaby,926
-Mechaniker,926
+Eigentümer,926
 Archiv,926
 Begräbnis,925
 meinerseits,925
@@ -5321,10 +5312,8 @@ renovieren,918
 durchschneiden,917
 versinken,917
 Tageslicht,916
-Sünder,916
 erbitten,916
 Daphne,915
-Köchin,915
 Willi,915
 Beichte,915
 Massage,915
@@ -5351,7 +5340,6 @@ Krüppel,911
 Bestrafung,911
 eintragen,911
 Hummer,910
-Sängerin,910
 Stier,910
 Drittel,909
 Lieferwagen,909
@@ -5364,8 +5352,8 @@ zudem,907
 Sturz,907
 untertauchen,907
 bunt,907
-Tänzer,906
 Zins,906
+Gemahl,906
 lauschen,906
 Lukas,905
 verschicken,905
@@ -5392,6 +5380,7 @@ taktisch,902
 flüssig,902
 Rückseite,901
 Schimmer,901
+Attentäter,901
 weiterhelfen,901
 einreden,901
 gestresst,900
@@ -5409,7 +5398,6 @@ lauern,897
 Heer,896
 Rockmusik,895
 Marian,895
-Jägerin,895
 zurückbleiben,895
 polieren,895
 Tennis,894
@@ -5433,7 +5421,6 @@ Kakerlake,890
 steigern,890
 schwänzen,890
 Geschirr,889
-Spanier,889
 fix,889
 übermitteln,889
 bekloppt,889
@@ -5457,14 +5444,16 @@ Mühle,884
 Höschen,883
 Sonja,883
 Anpassung,883
+Schwindler,883
 unzählig,883
 Thea,882
 Anbetracht,882
+Vermieter,882
 Hamburg,881
 Abreise,881
+Ex-Freund,881
 farbig,881
 Mittagspause,880
-Insasse,880
 Limo,879
 abbiegen,879
 brummen,879
@@ -5497,17 +5486,14 @@ Initiative,873
 anfordern,873
 beunruhigend,873
 pflücken,873
-Geschäftsführer,872
 Strafzettel,872
 Pulver,872
-Gerichtsmediziner,872
 ansteckend,872
 Macht,872
 verabreichen,872
 protestieren,872
 nachmittags,871
 Lebewohl,871
-Reporterin,871
 Filmstar,871
 züchten,871
 einschätzen,871
@@ -5529,7 +5515,6 @@ krumm,868
 Dachboden,867
 keinesfalls,867
 bislang,867
-Retter,867
 Bund,867
 verwöhnen,866
 wegziehen,866
@@ -5541,7 +5526,6 @@ Spitzel,864
 Anschluss,864
 Parasit,864
 erhängen,864
-Beamte,863
 Jedi,863
 Duell,863
 munter,863
@@ -5556,18 +5540,14 @@ autsch,861
 Pflege,861
 Kermit,861
 Ampel,861
-Kanzler,860
 Sahne,860
-Privatdetektiv,860
 Pulli,860
-Pfadfinder,860
 Zauberspruch,860
 radikal,860
 Schlitten,859
 kühlen,859
 Erbarmen,858
 vorgestern,858
-Neger,858
 Eisenbahn,858
 Muschel,858
 Porträt,858
@@ -5604,13 +5584,13 @@ Aufsatz,852
 höllisch,852
 jährlich,852
 Holland,851
-Eigentümer,851
 Damm,851
 entschärfen,851
 Kindergarten,850
 bedrücken,850
 betrinken,850
 entsorgen,850
+Zar,850
 Imperium,849
 Anomalie,849
 aufessen,849
@@ -5627,7 +5607,6 @@ Ursprung,846
 Sicherung,846
 Snack,846
 innerlich,845
-Künstlerin,845
 Madrid,845
 Erleichterung,845
 Ausmaß,845
@@ -5635,6 +5614,7 @@ Ausmaß,845
 niesen,845
 unbedeutend,845
 Auktion,844
+Helfer,844
 Partie,844
 betonen,844
 neutral,844
@@ -5642,6 +5622,7 @@ Niveau,843
 Fahndung,843
 Friede,843
 Mathematik,843
+Forscher,843
 verdrängen,843
 NASA,842
 Mordwaffe,842
@@ -5681,7 +5662,6 @@ Händchen,833
 versehentlich,833
 Phänomen,833
 Nummernschild,833
-Psychologe,833
 Recherche,833
 Software,832
 tätig,831
@@ -5709,12 +5689,11 @@ führend,826
 Flora,825
 Stiefvater,825
 begrenzen,825
+Favorit,825
 Artefakt,825
 Käpt'n,824
 Alarmstufe,824
 Thor,824
-Sklavin,824
-Attentäter,823
 Kindermädchen,823
 Phantasie,823
 Kontinent,823
@@ -5751,6 +5730,7 @@ Sattel,817
 intakt,817
 Isabella,817
 Poesie,817
+Rektor,817
 vernachlässigen,817
 Yen,816
 Sperma,816
@@ -5780,6 +5760,7 @@ Leichnam,811
 Caesar,811
 Prototyp,811
 Marionette,810
+Gefährte,810
 Erfüllung,809
 Verbündete,809
 bekennen,809
@@ -5813,11 +5794,11 @@ Regiment,803
 Sektion,803
 herschicken,803
 Großteil,802
-Herzogin,802
 Ronald,802
 hocken,802
 Gegenmittel,801
 Teilnehmer,801
+Pate,801
 aussterben,801
 zeugen,801
 Potenzial,800
@@ -5834,10 +5815,11 @@ Ausschuss,799
 Metapher,799
 Heizung,798
 Magnus,798
-Erzähler,798
 GPS,798
 Gerichtssaal,798
 Donnerwetter,798
+Geschäftspartner,798
+Beschützer,798
 berufen,798
 Vase,798
 Auskunft,798
@@ -5846,6 +5828,7 @@ Greta,797
 Boom,797
 Miriam,797
 Erdbeere,797
+Augenzeuge,797
 eintauschen,797
 versohlen,797
 Marquis,796
@@ -5870,11 +5853,13 @@ Broadway,791
 zunehmen,791
 Abschlussball,790
 Vorurteil,790
+Pfleger,790
 auserwählt,790
 vielmehr,789
 rudern,789
 nahen,788
 rührend,788
+Hellseher,788
 Kunstwerk,788
 Telefonat,788
 berücksichtigen,788
@@ -5897,7 +5882,6 @@ missachten,783
 derartig,783
 Gegenleistung,782
 Jaffa,782
-Helfer,782
 Aufstieg,782
 Täuschung,782
 Zitat,782
@@ -5911,6 +5895,7 @@ jetzig,781
 inszenieren,781
 Jens,780
 Taxifahrer,780
+Heuchler,780
 Karma,779
 Ninja,779
 auffressen,779
@@ -5955,7 +5940,6 @@ Luder,773
 Gerald,773
 zivil,773
 Verfolgung,772
-Forscher,772
 Pakt,771
 Laser,771
 Gustav,771
@@ -5978,15 +5962,16 @@ labern,769
 brandneu,769
 Besen,768
 Jazz,768
+Mieter,768
 erfrieren,768
 grunzen,768
 Neuanfang,767
+Säufer,767
 verboten,767
 intellektuell,767
 Patricia,766
 Orchester,766
 Senf,766
-Zigeuner,766
 erneuern,766
 aufschneiden,766
 Verwaltung,765
@@ -6038,7 +6023,6 @@ zurücknehmen,759
 nachlassen,759
 tagelang,758
 Oswald,758
-Begleiter,758
 Margot,758
 Ober,758
 Angabe,758
@@ -6046,11 +6030,10 @@ Meisterwerk,758
 lachend,758
 Einnahme,758
 Apokalypse,757
-Schwindler,757
 Romantik,757
 Terror,757
 stottern,757
-Haushälterin,756
+Haushälter,756
 Bürgerkrieg,756
 nachweisen,756
 Heft,756
@@ -6074,6 +6057,7 @@ Unterbrechung,753
 Dialog,753
 Klugscheißer,752
 plagen,752
+Makler,751
 Waffel,751
 eingeben,751
 absitzen,751
@@ -6087,10 +6071,9 @@ Mayday,748
 Venus,748
 bange,748
 jep,748
-Gastgeber,748
+Mentor,748
 lebhaft,748
 Innenstadt,747
-Mitbewohnerin,747
 schwindelig,747
 Scham,747
 ausstatten,747
@@ -6165,7 +6148,6 @@ grauenhaft,739
 Häschen,738
 Seide,738
 Schwur,738
-Favorit,738
 entlasten,738
 glänzen,738
 Leinwand,737
@@ -6195,7 +6177,7 @@ Garde,733
 Roosevelt,733
 Instrumentalmusik,733
 Abgeordnete,733
-Heldin,732
+Katholik,733
 Madonna,732
 Pudding,732
 Mikrofon,732
@@ -6266,7 +6248,6 @@ entzücken,721
 Beule,721
 daraufhin,720
 Nico,720
-Geschäftspartner,720
 Psychologie,720
 Triumph,720
 demonstrieren,720
@@ -6286,7 +6267,6 @@ Abtreibung,718
 hinnehmen,718
 dürr,718
 schlüpfen,718
-Sekretär,717
 Peitsche,717
 Rebellion,717
 Karin,717
@@ -6297,6 +6277,7 @@ Vögelchen,715
 Kavallerie,715
 allerseits,715
 Territorium,715
+Praktikant,715
 schmal,715
 Beifall,714
 Krug,714
@@ -6304,14 +6285,13 @@ vernehmen,714
 Pennsylvania,713
 zurückfahren,713
 rüberkommen,713
-Pate,713
 befestigen,713
 Vorschuss,712
-Beschützer,712
 wahrlich,712
 Truhe,712
 Korridor,712
 altern,712
+Außenseiter,711
 Dracula,711
 Schlucht,711
 verwöhnt,711
@@ -6373,6 +6353,7 @@ Fallschirm,703
 Glied,703
 tätigen,703
 dreißig,702
+Angeber,702
 Bordell,702
 Augenbraue,702
 abwerfen,702
@@ -6392,6 +6373,7 @@ Eintrag,700
 Hotdog,700
 Unfug,699
 Weibchen,699
+Cheerleader,699
 stumpf,699
 Jahrestag,698
 verüben,698
@@ -6456,10 +6438,7 @@ glorreich,690
 Kopenhagen,689
 Zicke,689
 Bleistift,689
-Zar,689
-Säufer,688
 weise,688
-Mieter,688
 Mikro,688
 vornehm,688
 Montana,687
@@ -6508,7 +6487,6 @@ Spartacus,681
 unversehrt,681
 verwundet,681
 verabscheuen,681
-Rektor,680
 Mops,680
 interviewen,680
 allererst,680
@@ -6528,7 +6506,7 @@ juristisch,678
 Pascha,677
 Evakuierung,677
 Vernichtung,677
-Augenzeuge,676
+Rivale,677
 Allergie,676
 Misstrauen,675
 spätestens,675
@@ -6544,6 +6522,7 @@ Serum,673
 Bedienung,673
 Elise,673
 Newton,673
+Märtyrer,673
 Maschinengewehr,673
 vereinigen,673
 Spurensicherung,672
@@ -6566,7 +6545,6 @@ wegsperren,670
 unterirdisch,670
 Schreibmaschine,669
 Schwarm,669
-Schwägerin,668
 Edmund,668
 Sauerei,668
 inoffiziell,668
@@ -6588,9 +6566,12 @@ weihen,666
 Bankkonto,666
 Mehl,665
 Stau,665
+Hüter,665
 abtreten,665
+FBI-Agent,665
 Umfeld,664
 Michigan,664
+Bettler,664
 schwängern,664
 bescheren,664
 Schwiegermutter,663
@@ -6612,7 +6593,6 @@ Anschein,661
 zwitschern,661
 nachfragen,661
 gefällig,660
-Richterin,660
 Kelch,660
 Reservierung,660
 bewerten,660
@@ -6629,7 +6609,6 @@ gewissermaßen,658
 sinnen,658
 Bremse,658
 Aufruf,658
-Idiotin,657
 gleichgültig,657
 Gefangenschaft,657
 Elfe,657
@@ -6683,6 +6662,7 @@ Kappe,650
 Iran,650
 Hebel,650
 Urin,650
+Gründer,650
 Lachs,650
 Vatikan,650
 gefrieren,650
@@ -6696,13 +6676,13 @@ praktizieren,649
 einsammeln,649
 Dänemark,648
 shh,648
+Bewährungshelfer,648
 Grausamkeit,648
 runterholen,648
 Waffenstillstand,647
 Kreislauf,647
 Lebensunterhalt,646
 hintereinander,646
-Außenseiter,645
 Steuerbord,645
 bizarr,645
 Cafeteria,644
@@ -6718,7 +6698,6 @@ Rutsch,643
 Blutbad,643
 bankrott,643
 zerbrechlich,643
-Kundin,643
 Schenkel,643
 weiterziehen,643
 Kopfgeld,642
@@ -6730,7 +6709,6 @@ Nils,641
 Groll,641
 Ketchup,641
 behüten,641
-Angeber,640
 Zielscheibe,640
 Rabe,640
 grundlos,639
@@ -6740,7 +6718,6 @@ Simulation,639
 beistehen,639
 fromm,639
 höchstwahrscheinlich,638
-Vermieter,638
 ausrutschen,638
 verringern,638
 Markierung,638
@@ -6761,7 +6738,6 @@ Witzbold,635
 verstreuen,635
 Ochse,635
 schwindlig,634
-Gattin,634
 Labyrinth,634
 währenddessen,634
 lautlos,634
@@ -6771,7 +6747,6 @@ Emil,633
 Polizeichef,632
 Psychiatrie,632
 überschnappen,632
-Heuchler,632
 Jerusalem,632
 immun,632
 Temperament,632
@@ -6799,7 +6774,6 @@ schöpfen,629
 undicht,629
 Bestechung,628
 Verlauf,628
-Journalistin,628
 Kraftfeld,628
 austragen,628
 Adrenalin,627
@@ -6831,7 +6805,6 @@ Sonnenlicht,623
 Darlehen,623
 gezielt,623
 Erbse,623
-Senatorin,622
 Vormittag,622
 Johanna,622
 Sushi,622
@@ -6846,11 +6819,9 @@ Faktor,621
 weggeben,621
 Beschluss,620
 Lappen,620
-Direktorin,620
 Horde,620
 Cookie,620
 Vorgang,620
-Katholik,620
 Annika,618
 hallöchen,618
 einliefern,618
@@ -6884,7 +6855,6 @@ erotisch,614
 Stiefmutter,613
 Yakuza,613
 starr,613
-Hellseher,613
 Stromausfall,613
 Schnur,613
 Delphin,613
@@ -6893,6 +6863,7 @@ nähren,613
 Wohlstand,612
 Beatrice,612
 Kritiker,611
+Stalker,611
 verwüsten,611
 Köpfchen,610
 Horror,609
@@ -6904,7 +6875,6 @@ Memo,609
 Referenz,609
 erniedrigen,609
 mechanisch,609
-Mentor,608
 Blues,608
 Lucie,608
 Behauptung,608
@@ -6929,7 +6899,6 @@ Tapferkeit,606
 Samstagabend,606
 Rückstand,606
 Komet,606
-Klientin,605
 einigen,605
 Einfall,605
 eingestehen,605
@@ -6942,6 +6911,7 @@ Zünder,603
 Haarschnitt,603
 Schneewittchen,603
 Pariser,603
+Doppelgänger,603
 Szenario,603
 Takt,603
 Widerspruch,603
@@ -6957,6 +6927,7 @@ zerfetzen,602
 anfertigen,602
 verstopft,601
 spitz,601
+Vegetarier,601
 bügeln,601
 rasten,601
 Hupe,600
@@ -6964,11 +6935,11 @@ Festland,600
 Rückgrat,600
 Knoblauch,600
 Countdown,600
+Aufseher,600
 Slip,600
 erklingen,600
 Superkraft,600
 kreieren,600
-Bettler,599
 Salut,599
 Freud,599
 Bakterie,599
@@ -7007,6 +6978,7 @@ aufgewühlt,595
 Luftwaffe,595
 Intensivstation,595
 Schlinge,595
+Gebieter,595
 zustehen,595
 objektiv,595
 Zebra,595
@@ -7034,7 +7006,6 @@ Western,592
 Buße,592
 Streitkraft,592
 verbittert,592
-Rivale,592
 stiften,592
 freisetzen,592
 buh,591
@@ -7069,18 +7040,17 @@ Pol,588
 Harmonie,588
 Alexandra,588
 Jacqueline,588
-Hüter,588
 Leiste,588
 Außenministerium,588
 Viper,588
 schmücken,588
+Rassist,588
 häuslich,588
 Adios,587
 Arrest,587
 Oxford,587
 Besetzung,587
 Praktikum,587
-Märtyrer,587
 Wahnvorstellung,587
 Laterne,587
 zurückschlagen,587
@@ -7151,7 +7121,6 @@ aufmuntern,578
 abwaschen,578
 Initiale,577
 unangebracht,577
-Bewährungshelfer,577
 Spieß,577
 scheppern,577
 Mutant,577
@@ -7171,9 +7140,7 @@ prominent,576
 Dolores,575
 Lenkrad,575
 Engagement,575
-Amerikanerin,575
 Harlem,575
-Gründer,575
 Hassan,575
 Industrie,575
 Frühjahr,575
@@ -7245,9 +7212,7 @@ Fotografie,567
 heimsuchen,567
 Gemach,567
 geloben,567
-Kaiserin,566
 Lucrezia,566
-Therapeutin,566
 Komma,566
 Kopfhörer,566
 Kaufmann,566
@@ -7269,6 +7234,7 @@ Prostitution,565
 Ferrari,565
 geschlossen,565
 ausweisen,565
+Assistenzarzt,565
 leiblich,565
 Flugplatz,564
 erkältet,564
@@ -7344,6 +7310,7 @@ prägen,558
 mörderisch,558
 Beat,557
 Romulaner,557
+Betreuer,557
 Gebühr,557
 zugehen,557
 dazugehören,557
@@ -7374,7 +7341,6 @@ Verschluss,553
 guttun,553
 wegschaffen,553
 vorzeitig,553
-FBI-Agent,553
 Herzchen,552
 eineinhalb,552
 Igor,552
@@ -7421,7 +7387,6 @@ Abendbrot,547
 Putz,547
 Spielplatz,547
 Gutachten,547
-Pfleger,547
 dermaßen,547
 Öffnung,547
 steil,547
@@ -7465,6 +7430,7 @@ Belgien,541
 Rouge,541
 Hypnose,541
 Alltag,541
+Darsteller,541
 Demo,541
 unerlaubt,541
 schauspielern,540
@@ -7494,9 +7460,9 @@ Telefonbuch,538
 Vorführung,538
 Darstellung,538
 Anleitung,538
+Streber,538
 unterwerfen,538
 hierlassen,538
-Gefährte,538
 schrumpfen,538
 Heinz,537
 Hexerei,537
@@ -7508,7 +7474,6 @@ Pfirsich,537
 Unterbewusstsein,536
 Kundschaft,536
 lau,536
-Makler,535
 Wendung,535
 hohl,535
 schwärmen,535
@@ -7549,7 +7514,6 @@ rumstehen,531
 versperren,531
 Eiscreme,530
 Heimweh,530
-Spionin,530
 wiedergeboren,530
 Bürde,530
 aufkommen,530
@@ -7579,10 +7543,10 @@ einschränken,528
 einwilligen,528
 Periode,527
 Gehirnwäsche,527
-Stalker,527
 Erdnussbutter,527
 Kapuze,527
 Mumie,527
+Abt,527
 kollabieren,527
 Ostküste,526
 werben,526
@@ -7591,7 +7555,6 @@ ausspielen,526
 Stecker,525
 Gottesdienst,525
 Türkei,525
-Gebieter,525
 Soda,525
 einsatzbereit,525
 Pfennig,525
@@ -7619,6 +7582,7 @@ Herzanfall,523
 Wirbelsäule,523
 auffüllen,523
 Diplomat,523
+Sozialarbeiter,523
 aushändigen,523
 Genuss,522
 Flyer,522
@@ -7664,6 +7628,7 @@ ungefährlich,516
 Versorgung,516
 freisprechen,516
 Prämie,516
+Redakteur,516
 vortragen,516
 Leila,515
 Bagdad,515
@@ -7744,8 +7709,10 @@ posten,508
 nicken,508
 Flugticket,508
 Todesurteil,507
+Pole,507
 Vorzug,507
 grollen,507
+Regent,507
 Fährte,506
 breiten,506
 Muse,506
@@ -7823,10 +7790,8 @@ verspielt,499
 befallen,499
 aufrechterhalten,499
 bemitleiden,499
-Aufseher,498
 Jugendamt,498
 Darwin,498
-Doppelgänger,498
 Treff,498
 Kinderzimmer,498
 Tötung,498
@@ -7871,18 +7836,15 @@ jaulen,494
 Asteroid,494
 brauchbar,494
 Wiener,493
-Gemahl,493
 Appartement,493
 Sekt,493
 Entschädigung,493
 Superstar,493
 wiedergeben,493
-Rassist,493
 Protein,493
 entfachen,493
 chirurgisch,493
 abtrünnig,493
-Expertin,492
 via,492
 uhm,492
 d.h.,492
@@ -7954,6 +7916,7 @@ Gehaltserhöhung,485
 Ferdinand,485
 Kreuzfahrt,485
 servus,485
+Trinker,485
 autorisieren,485
 überschätzen,485
 Begierde,485
@@ -7969,7 +7932,6 @@ Zufriedenheit,483
 Bowling,483
 Ekel,483
 Roller,483
-Französin,483
 Sympathie,483
 Stunt,483
 krümmen,483
@@ -8050,7 +8012,6 @@ fehl,476
 Solomon,476
 Nippel,476
 Balken,476
-Cheerleader,476
 dranbleiben,476
 Acker,476
 zusammenreißen,476
@@ -8084,6 +8045,7 @@ Kolumbien,473
 Mandel,473
 handhaben,473
 fruchtbar,473
+Wahrsager,473
 koreanisch,473
 initiieren,473
 zelten,472
@@ -8145,7 +8107,6 @@ Südafrika,467
 Brigitte,467
 Widerrede,467
 Übernahme,467
-Dienerin,467
 Quadrant,467
 interpretieren,467
 fortführen,467
@@ -8154,7 +8115,6 @@ Ernährung,466
 Popmusik,466
 Hoden,466
 aufdringlich,466
-Staatsanwältin,466
 abstoßend,466
 Bataillon,466
 japp,466
@@ -8177,7 +8137,6 @@ Präsenz,464
 Wahrnehmung,464
 gepflegt,464
 Hautfarbe,464
-Ex-Freundin,464
 Diplom,464
 Drogenhandel,464
 festsitzen,464
@@ -8193,7 +8152,6 @@ Uber,463
 Cover,463
 durchlaufen,463
 engagiert,463
-Assistenzarzt,463
 Strumpfhose,463
 Arbeitszeit,463
 Durchreise,462
@@ -8214,6 +8172,7 @@ Pazifik,461
 ledig,461
 Mysterium,461
 sagenhaft,461
+Exfreund,461
 anlocken,461
 Vordertür,460
 Denkmal,460
@@ -8237,7 +8196,6 @@ Herzstillstand,458
 artig,458
 Publicity,458
 IQ,458
-Diebin,458
 Reinheit,458
 Erlöser,458
 oll,458
@@ -8259,7 +8217,6 @@ Stewardess,456
 verunsichern,456
 allerletzt,456
 rausschneiden,456
-Darsteller,455
 Proviant,455
 Ferkel,455
 Orakel,455
@@ -8338,7 +8295,6 @@ Fußstapfe,449
 Toaster,449
 nacheinander,449
 Brandstiftung,449
-Bürgermeisterin,449
 Magd,449
 erläutern,449
 belehren,449
@@ -8354,6 +8310,7 @@ Durchfall,448
 Gefreiter,448
 Praline,448
 Sonnensystem,448
+Kassierer,448
 mithören,448
 Erholung,447
 Kontrollraum,447
@@ -8370,7 +8327,6 @@ Naturtalent,446
 untergraben,446
 bisherig,446
 Schimpanse,446
-Streber,445
 René,445
 brüsten,445
 Espresso,445
@@ -8403,7 +8359,6 @@ konstruieren,443
 begnadigen,443
 Kriegsschiff,443
 durchkämmen,443
-Mandantin,442
 Darm,442
 Identifizierung,442
 schonmal,442
@@ -8411,7 +8366,6 @@ Barbecue,442
 Banker,442
 Imbiss,442
 Anspielung,442
-Praktikant,442
 tappen,442
 akut,442
 Arroganz,441
@@ -8420,6 +8374,7 @@ verletzlich,441
 Gregor,441
 Pegasus,441
 Port,441
+Moderator,441
 Eroberung,441
 zehntausend,441
 totschlagen,441
@@ -8448,7 +8403,6 @@ Liebesleben,438
 stehend,437
 oh-oh,437
 Vanille,437
-Jüdin,437
 Stroh,437
 Winnetou,437
 Vollmacht,437
@@ -8494,7 +8448,6 @@ ehrbar,434
 Audienz,433
 zehnmal,433
 Zerstörer,433
-Vegetarier,433
 Epidemie,433
 Barriere,433
 diagnostizieren,433
@@ -8507,6 +8460,8 @@ einstweilig,432
 Kairo,432
 Cappuccino,432
 Zärtlichkeit,432
+Hochstapler,432
+Dolmetscher,432
 ausgleichen,432
 streuen,432
 Bewunderung,431
@@ -8533,7 +8488,6 @@ Alzheimer,430
 Umsatz,430
 einschleusen,430
 ununterbrochen,429
-Abt,429
 ermordet,429
 Dämmerung,429
 Trump,429
@@ -8546,7 +8500,6 @@ Lasagne,428
 Dino,428
 Lumpen,428
 Heck,428
-Sultanin,428
 Fluchtweg,428
 assistieren,428
 flattern,428
@@ -8571,6 +8524,7 @@ Tanzfläche,427
 Widerling,427
 hineingehen,427
 Nichtsnutz,427
+Designer,427
 wichsen,427
 enttarnen,427
 katastrophal,427
@@ -8682,11 +8636,9 @@ Schlumpf,418
 scheuen,418
 Gegengift,417
 Strauß,417
-Ex-Freund,417
 Beere,417
 Rückzieher,417
 unfreundlich,417
-Baronin,417
 schamlos,417
 abführen,417
 Vorort,417
@@ -8700,7 +8652,6 @@ Minimum,416
 Denker,416
 AG,416
 Tantchen,416
-Trinker,416
 ungeachtet,416
 Ambition,416
 einteilen,416
@@ -8732,12 +8683,10 @@ kompromittieren,414
 olympisch,414
 rational,414
 Stachel,414
-Regent,414
 Wimper,414
 Durchgang,413
 Angehörige,413
 Todeszeitpunkt,413
-Gemahlin,413
 verschleppen,413
 Hilfssheriff,413
 Arrangement,413
@@ -8803,7 +8752,6 @@ Singapur,408
 Kommode,408
 Terminal,408
 Endstation,408
-Betreuer,408
 Alarmbereitschaft,408
 Buchmacher,408
 Sicherheitschef,408
@@ -8823,7 +8771,6 @@ Vorahnung,407
 Schusswaffe,407
 heizen,407
 verdorben,407
-Leiterin,406
 Rumpf,406
 Wanderer,406
 unbezahlbar,406
@@ -8924,7 +8871,6 @@ Maßstab,399
 fatal,399
 legitim,399
 norwegisch,399
-Pole,398
 Clarissa,398
 Nana,398
 Apotheker,398
@@ -8967,7 +8913,6 @@ Goldstück,396
 abbeißen,396
 eisig,396
 selbstständig,395
-Autorin,395
 Bezeichnung,395
 Leuchtturm,395
 Kabinett,395
@@ -9039,7 +8984,6 @@ Brise,390
 Krishna,390
 husch,390
 unverantwortlich,390
-Redakteur,390
 Luigi,390
 Landkarte,390
 fertigen,390
@@ -9092,6 +9036,7 @@ Holodeck,386
 Genugtuung,386
 impulsiv,386
 Maultier,386
+Kläger,386
 Henne,386
 Symbiont,386
 ängstigen,386
@@ -9158,6 +9103,7 @@ Hinterzimmer,381
 Einführung,381
 Henry,381
 Skala,381
+Schwede,381
 melken,381
 gescheit,381
 rekonstruieren,381
@@ -9314,6 +9260,7 @@ verhängen,371
 Blutspur,371
 Minderheit,371
 vertiefen,371
+Zimmergenosse,371
 Kaff,370
 gleichmäßig,370
 Aura,370
@@ -9372,10 +9319,10 @@ primär,367
 ungarisch,367
 Tatwaffe,366
 Offensive,366
-Mitarbeiterin,366
 Hacke,366
 Präsidium,366
 Bewerber,366
+Herausgeber,366
 Patent,366
 Meinungsverschiedenheit,366
 halluzinieren,366
@@ -9398,7 +9345,6 @@ hingeben,365
 Tampon,365
 Maskottchen,364
 Auschwitz,364
-Verräterin,364
 Farce,364
 Micky,364
 Mixer,364
@@ -9460,6 +9406,7 @@ gestreift,361
 terrorisieren,361
 Hausbesuch,361
 ahnungslos,361
+Pianist,361
 hochrangig,361
 Pippi,360
 bäh,360
@@ -9479,7 +9426,6 @@ Columbus,359
 Wucht,359
 Abi,359
 Tobi,359
-Verkäuferin,359
 Eistee,359
 Bilanz,359
 Schätzung,359
@@ -9592,6 +9538,7 @@ Genitale,353
 binnen,353
 stranden,353
 verschlüsselt,353
+Hauptdarsteller,353
 Panikattacke,353
 Falk,352
 Pudel,352
@@ -9648,7 +9595,6 @@ hinterlegen,350
 häuten,350
 freitags,349
 Havanna,349
-Erbin,349
 Brandt,349
 denkbar,349
 Lilith,349
@@ -9665,7 +9611,6 @@ Fonds,348
 aufgeschlossen,348
 hastig,348
 Pi,348
-Anführerin,348
 Vorschein,348
 Trockner,348
 Kommandozentrale,348
@@ -9714,9 +9659,7 @@ abkratzen,346
 widerrufen,345
 Warschau,345
 vergewissern,345
-Moderator,345
 Kommunismus,345
-Wissenschaftlerin,345
 Absender,345
 abkommen,345
 Polizeiwache,345
@@ -9742,7 +9685,6 @@ verkrampft,344
 Theaterstück,344
 Budapest,344
 Belagerung,344
-Hochstapler,344
 Abschlussfeier,344
 Isolation,344
 Schmiere,344
@@ -9760,7 +9702,6 @@ unbefugt,344
 sankt,343
 Disney,343
 Nachtigall,343
-Besitzerin,343
 Äffchen,343
 Dreieck,343
 Dünger,343
@@ -9782,7 +9723,6 @@ Schaukel,342
 Anmarsch,342
 Melbourne,342
 rücksichtsvoll,342
-Hündin,342
 unterlegen,342
 eifrig,342
 Fehlschlag,342
@@ -9844,6 +9784,7 @@ Portugal,338
 Sizilien,338
 Edison,338
 Statement,338
+Heiler,338
 abstechen,338
 anwerben,338
 verschissen,338
@@ -9898,7 +9839,6 @@ tschau,335
 Magdalena,335
 herüber,335
 diesbezüglich,335
-Kandidatin,335
 abräumen,335
 eskalieren,335
 Reform,335
@@ -9957,13 +9897,13 @@ Dieter,331
 grenzen,331
 telefonisch,331
 Algerien,331
-Dolmetscher,331
 Sichtweise,331
 Kurzschluss,331
 Ehebruch,331
 Berkeley,331
 glaubhaft,331
 reinschauen,331
+Chefredakteur,331
 Waffensystem,331
 anschalten,331
 vorbildlich,331
@@ -9985,6 +9925,7 @@ Rettungsboot,330
 Krankenakte,330
 unterkommen,330
 Hyäne,330
+Doppelagent,330
 moin,329
 Staatsbürger,329
 Währung,329
@@ -10020,7 +9961,6 @@ plastisch,328
 unvorsichtig,327
 Marius,327
 viva,327
-Designer,327
 Goliath,327
 Nervensystem,327
 Versöhnung,327
@@ -10070,7 +10010,6 @@ Simpsons,324
 Besteck,324
 parat,324
 Prärie,324
-Insassin,324
 unrein,324
 schlaflos,324
 eindämmen,324
@@ -10101,7 +10040,6 @@ Geländer,322
 Courage,322
 Bahnsteig,322
 Raul,322
-Psychologin,322
 Rückfall,322
 Schluckauf,322
 blättern,322
@@ -10290,6 +10228,7 @@ Nick,312
 aufspießen,312
 Schranke,312
 anfallen,312
+Bibliothekar,312
 anstehen,312
 erstgeboren,312
 Spielraum,311
@@ -10382,7 +10321,6 @@ ungültig,307
 verklingen,307
 Hilda,307
 Inge,307
-Chirurgin,307
 Geleit,307
 zusammenpassen,307
 outen,307
@@ -10432,7 +10370,6 @@ Vernehmung,304
 Porthos,304
 aufwärts,304
 Karo,304
-Närrin,304
 Umfang,304
 Sportsfreund,304
 Feldmarschall,304
@@ -10451,7 +10388,6 @@ Aufkleber,303
 Kontext,303
 Versuchskaninchen,303
 Vinci,303
-Herausgeber,303
 Einzelkind,303
 Flohmarkt,303
 Bauchgefühl,303
@@ -10537,7 +10473,6 @@ formell,299
 Kondition,299
 Athena,298
 Steinbruch,298
-Meisterin,298
 Kult,298
 Rentner,298
 dabeihaben,298
@@ -10553,6 +10488,7 @@ unbewusst,298
 hämisch,298
 Kriegsheld,298
 Mistvieh,298
+Seher,298
 Tulpe,298
 Crewmitglied,298
 hauptverdächtig,298
@@ -10642,10 +10578,8 @@ schänden,294
 Qualle,294
 Ballast,293
 Anziehungskraft,293
-Schwede,293
 Rudolf,293
 Chantal,293
-Schriftstellerin,293
 Gianni,293
 unvorbereitet,293
 Steuermann,293
@@ -10831,6 +10765,7 @@ Blähung,285
 Prise,285
 Mikael,285
 Historiker,285
+Ausreißer,285
 optimal,285
 Nashorn,285
 erhitzen,285
@@ -10868,7 +10803,6 @@ Vorsehung,283
 Beil,283
 versessen,283
 Antonia,283
-Botschafterin,283
 kleinlich,283
 Abteilungsleiter,283
 folglich,283
@@ -11048,16 +10982,13 @@ Tibet,276
 achtzehn,276
 Fabian,276
 Swimmingpool,276
-Fürstin,276
 Schaufenster,276
 bedingen,276
 veraltet,276
 Wolfram,276
 Albuquerque,276
-Kläger,276
 Ethik,276
 Genüge,276
-Pianist,276
 VIP,276
 neurologisch,276
 beliefern,276
@@ -11094,10 +11025,8 @@ Biopsie,274
 Henrietta,274
 allerhand,274
 verladen,274
-Psychiaterin,274
 Infrastruktur,274
 Pseudonym,274
-Gastgeberin,274
 Kongo,274
 kompensieren,274
 austeilen,274
@@ -11110,8 +11039,6 @@ Lehm,273
 Insulin,273
 Zeugenschutzprogramm,273
 woandershin,273
-Komplizin,273
-Praktikantin,273
 Schmach,273
 Schneemann,273
 Spezialgebiet,273
@@ -11127,7 +11054,6 @@ nagelneu,273
 Mittelsmann,272
 Michelangelo,272
 Bronze,272
-Gefährtin,272
 Opposition,272
 Brünette,272
 Rainer,272
@@ -11292,7 +11218,6 @@ Bauarbeiter,265
 Valeria,265
 Schlüpfer,265
 Betäubungsmittel,265
-Exfreund,265
 Teilhaber,265
 Auslieferung,265
 Inhaber,265
@@ -11301,7 +11226,6 @@ Aushilfe,265
 Detonation,265
 Fiasko,265
 Glockenläuten,265
-Alkoholikerin,265
 Liverpool,265
 Hochhaus,265
 alleinerziehend,265
@@ -11323,7 +11247,6 @@ Katarina,264
 Mitarbeit,264
 Miene,264
 Zofe,264
-Zauberin,264
 lasten,264
 Rasenmäher,264
 Moloch,264
@@ -11343,7 +11266,6 @@ konstant,263
 Plutonium,263
 Tratsch,263
 Shrek,263
-Kassierer,263
 Zepter,263
 mühsam,263
 Habgier,263
@@ -11367,7 +11289,6 @@ Terrain,262
 Bubi,262
 ausschwärmen,262
 Kleber,262
-Sozialarbeiterin,262
 rege,262
 Kampfgeist,262
 knusprig,262
@@ -11378,12 +11299,12 @@ Clemens,262
 Schnelligkeit,262
 Parole,262
 zahllos,262
+Schulfreund,262
 montags,261
 Hauser,261
 Polizeistation,261
 PR,261
 Rhein,261
-Sozialarbeiter,261
 brr,261
 Stromschlag,261
 Reisebüro,261
@@ -11479,7 +11400,6 @@ Betreuung,258
 innerst,258
 Yorkshire,258
 Kugelschreiber,258
-Wahrsager,258
 Beschuldigung,258
 zustellen,258
 gesetzlos,258
@@ -11516,7 +11436,6 @@ koscher,256
 Todestag,256
 Schäfer,256
 Einzug,256
-Betrügerin,256
 zugucken,256
 skifahren,256
 Herrchen,256
@@ -11620,7 +11539,6 @@ Heuschrecke,252
 peitschen,252
 Moskito,252
 Höhlenmensch,252
-Zimmergenosse,252
 zerbrochen,252
 tilgen,252
 Schramme,252
@@ -11672,7 +11590,6 @@ Mafioso,250
 Investment,250
 lukrativ,250
 episch,250
-Wirtin,249
 Gogh,249
 Harem,249
 Quadrat,249
@@ -11729,7 +11646,6 @@ Abenteurer,247
 Eins,247
 Reportage,247
 Glotze,247
-Fotografin,247
 Umkleide,247
 runterlassen,247
 Denkweise,247
@@ -11812,7 +11728,6 @@ Depot,244
 zurückdrehen,244
 windig,244
 Lieblingsfilm,244
-Zigeunerin,244
 Vergaser,244
 Gewerbe,244
 beschämend,244
@@ -11820,7 +11735,6 @@ Wunderkind,244
 rupfen,244
 reingeraten,244
 präsent,244
-Vermieterin,244
 NATO,244
 Erbschaft,244
 Rauschgift,244
@@ -11848,7 +11762,6 @@ Wertschätzung,243
 Bezirksstaatsanwalt,243
 Kati,243
 Gelaber,243
-Pflegerin,243
 Gelehrter,243
 Vandalismus,243
 andersherum,243
@@ -11881,7 +11794,7 @@ fasten,242
 Zuchthaus,242
 Strafverfolgung,242
 wälzen,242
-Doppelagent,242
+Schulleiter,242
 besudeln,242
 Gynäkologe,242
 ranmachen,242
@@ -11903,7 +11816,6 @@ Weihnachtsfeier,241
 Banküberfall,241
 entstellen,241
 IP-Adresse,241
-Chefredakteur,241
 Wettrennen,241
 Klingelton,241
 unschädlich,241
@@ -11932,7 +11844,6 @@ pah,240
 Bildfläche,240
 Lieblingslied,240
 Vertrauen,240
-Babysitterin,240
 Wohlbefinden,240
 Ensemble,240
 Bewerbungsgespräch,240
@@ -12033,7 +11944,6 @@ Web,237
 Direktion,237
 Buche,237
 Bierchen,237
-Heiler,237
 brandmarken,237
 nachprüfen,237
 amtlich,237
@@ -12090,6 +12000,7 @@ Pförtner,235
 KI,235
 Modul,235
 Lichtgeschwindigkeit,235
+Masseur,235
 Schikane,235
 Walnuss,235
 Schamane,235
@@ -12105,7 +12016,6 @@ Heulsuse,234
 Mossad,234
 Anrecht,234
 Dickkopf,234
-Trauzeugin,234
 zweihundert,234
 Stickstoff,234
 Stube,234
@@ -12206,6 +12116,7 @@ ekelig,231
 Kolumbus,231
 abgehackt,231
 Rennpferd,231
+Immobilienmakler,231
 Delikatesse,231
 verarzten,231
 Slum,231
@@ -12261,10 +12172,8 @@ posieren,229
 Diele,229
 daten,229
 fantasieren,229
-Managerin,228
 Schlaflosigkeit,228
 Außenteam,228
-Kämpferin,228
 Zimmernummer,228
 Castor,228
 Chefarzt,228
@@ -12341,7 +12250,6 @@ stocken,226
 Macker,225
 Violine,225
 gutheißen,225
-Ministerin,225
 Eroberer,225
 Verführung,225
 Oberkommando,225
@@ -12363,6 +12271,7 @@ vermiesen,225
 andrehen,225
 islamisch,225
 munkeln,225
+Asiate,225
 Schmarotzer,224
 Frida,224
 massenhaft,224
@@ -12405,7 +12314,6 @@ Verbreitung,223
 Vertuschung,223
 schädlich,223
 jeher,223
-Cheerleaderin,223
 Straftäter,223
 Amazonas,223
 Gerichtsdiener,223
@@ -12439,7 +12347,6 @@ Untersuchungshaft,222
 Klapse,222
 Totenwache,222
 Feger,222
-Hauptdarsteller,222
 Ungeduld,222
 Eilmeldung,222
 Menschenrecht,222
@@ -12492,7 +12399,6 @@ Jemen,220
 Propeller,220
 empor,220
 Lebensmittelvergiftung,220
-Vizepräsidentin,220
 hierbehalten,220
 unterbesetzt,220
 ehemals,220
@@ -12601,9 +12507,7 @@ abrupt,216
 Radioaktivität,216
 Waldemar,216
 Südwesten,216
-Beraterin,216
 Münztelefon,216
-Maklerin,216
 ketten,216
 Inkompetenz,216
 Bern,216
@@ -12637,14 +12541,12 @@ Wettstreit,215
 Deadline,215
 Cornelia,215
 Verlegung,215
-Wahrsagerin,215
 unartig,215
 Geburtsort,215
 Schwätzer,215
 Alleingang,215
 phänomenal,215
 rätseln,215
-Gewinnerin,215
 Schmiede,215
 systematisch,215
 Absteige,215
@@ -12786,7 +12688,6 @@ Zehntel,211
 Emilia,211
 Geldwäsche,211
 Wertsache,211
-Ausreißer,211
 Staatsgefängnis,211
 Casablanca,211
 Übeltäter,211
@@ -12812,7 +12713,6 @@ Valencia,210
 Absicherung,210
 oftmals,210
 Pfiff,210
-Engländerin,210
 Dingsbums,210
 Juliana,210
 Reifenspur,210
@@ -12867,7 +12767,6 @@ Freiheitsstatue,208
 Trinkspruch,208
 Totenschein,208
 Sperrgebiet,208
-Christin,208
 Leichtigkeit,208
 Delaware,208
 Juri,208
@@ -12928,7 +12827,6 @@ Gitarrist,207
 reaktivieren,207
 Augenbinde,206
 Osaka,206
-Russin,206
 Krippe,206
 Pia,206
 Sparta,206
@@ -12975,7 +12873,6 @@ Magnum,205
 bewaffnen,205
 Pfeifer,205
 Absolution,205
-Stripper,205
 Typhus,205
 Calais,205
 Doktorarbeit,205
@@ -13090,6 +12987,7 @@ Commodore,202
 tunneln,202
 beisteuern,202
 hänseln,202
+Hausherr,202
 vergreifen,202
 stalken,202
 hecheln,202
@@ -13130,7 +13028,6 @@ raussuchen,201
 verräterisch,201
 vergraulen,201
 indirekt,200
-Seher,200
 hold,200
 Scheidungspapier,200
 vorlaut,200
@@ -13275,7 +13172,6 @@ Lügendetektortest,196
 auferlegen,196
 Homosexualität,196
 Treffen,196
-Exfreundin,196
 Damaskus,196
 Gerichtsverhandlung,196
 Huber,196
@@ -13300,7 +13196,6 @@ bestücken,195
 Widmung,195
 Spiritus,195
 Delhi,195
-Priesterin,195
 Zwangsjacke,195
 Staatspolizei,195
 Epoche,195
@@ -13383,7 +13278,6 @@ Nahrungskette,193
 vollzählig,193
 bah,193
 Schulglocke,193
-Begleiterin,193
 Babette,193
 Ausflucht,193
 Edinburgh,193
@@ -13391,7 +13285,6 @@ bergauf,193
 inständig,193
 Mündel,193
 Kiffer,193
-Chinesin,193
 Sense,193
 Schönheitssalon,193
 Kollision,193
@@ -13403,6 +13296,7 @@ Salomon,193
 Sicherheitsstufe,193
 Raster,193
 urinieren,193
+Veganer,193
 misstrauen,193
 Einschussloch,193
 Schneeflocke,193
@@ -13430,7 +13324,6 @@ entzwei,192
 Paparazzo,192
 erdulden,192
 unscharf,192
-Schulfreund,192
 Blutfleck,192
 herausnehmen,192
 kurzschließen,192
@@ -13471,7 +13364,6 @@ Alexa,191
 Schröder,191
 Violetta,191
 Dildo,191
-Herrscherin,191
 Layla,191
 Tollpatsch,191
 Hausschuh,191
@@ -13524,7 +13416,6 @@ Nassau,189
 Graben,189
 Patriotismus,189
 Herzversagen,189
-Professorin,189
 Report,189
 Chrissie,189
 Refrain,189
@@ -13692,7 +13583,6 @@ Vorhut,185
 wohlbehalten,185
 Fußfessel,185
 Presley,185
-Kassiererin,185
 Militärpolizei,185
 Raketenwerfer,185
 Dirne,185
@@ -13707,6 +13597,7 @@ zurückkriegen,185
 Bleichgesicht,185
 verhökern,185
 anbrechen,185
+Verführer,185
 Doppelschicht,185
 durcheinanderbringen,185
 bekanntgeben,185
@@ -13752,6 +13643,7 @@ rausstellen,184
 Glockenschlag,184
 ausschütten,184
 Rotznase,184
+Erzieher,184
 immens,184
 würzen,184
 Einzahlung,184
@@ -13781,7 +13673,6 @@ Gudrun,183
 Sindbad,183
 pssst,183
 Kubrick,183
-Genossin,183
 Ballade,183
 aufdrehen,183
 Opfergabe,183
@@ -13838,7 +13729,6 @@ heraufbeschwören,182
 chill,181
 untertreiben,181
 Asphalt,181
-Kriegerin,181
 Libanon,181
 neunzehn,181
 Freispruch,181
@@ -13859,7 +13749,6 @@ Außendienst,181
 konsequent,181
 Fresno,181
 Frischling,181
-Terroristin,181
 Balthasar,181
 achtern,181
 Freimaurer,181
@@ -13917,7 +13806,6 @@ Pflichtverteidiger,180
 Buchhandlung,180
 angehören,180
 Junggesellenparty,180
-Bäuerin,180
 Transportmittel,180
 halbe-halbe,180
 Chat,180
@@ -14014,7 +13902,7 @@ Schönling,177
 Avalon,177
 Geldproblem,177
 Formwandler,177
-Ballkönigin,177
+Ballkönig,177
 Medusa,177
 Ivo,177
 ausgelaugt,177
@@ -14093,12 +13981,10 @@ aufspringen,176
 ausschreiben,176
 Zellengenosse,176
 Kinderbuch,176
-Hellseherin,175
 Glock,175
 Leuchtfeuer,175
 Alkoholproblem,175
 Galle,175
-Fahrerin,175
 Vize,175
 johlen,175
 schwarz-weiß,175
@@ -14110,7 +13996,6 @@ Minibar,175
 trübe,175
 Fehlanzeige,175
 todernst,175
-Löwin,175
 Schlachthof,175
 hörgeschädigt,175
 Präzedenzfall,175
@@ -14256,7 +14141,6 @@ Krause,172
 Schwerpunkt,172
 Flussufer,172
 Überläufer,172
-Detektivin,172
 diszipliniert,172
 Promenade,172
 IBM,172
@@ -14282,7 +14166,7 @@ Weihnachtslied,172
 zurechtmachen,172
 bekanntlich,171
 Scherzkeks,171
-Telefonistin,171
+Telefonist,171
 Befruchtung,171
 hinzukriegen,171
 Blumenladen,171
@@ -14345,7 +14229,6 @@ Haferflocke,170
 Abschlussklasse,170
 Albanien,170
 Sweatshirt,170
-Masseur,170
 insofern,170
 KZ,170
 Poseidon,170
@@ -14424,7 +14307,6 @@ Besserwisser,168
 Entstehung,168
 ranfahren,168
 Gerüst,168
-Vegetarierin,168
 aushecken,168
 Emitter,168
 Wohnhaus,168
@@ -14486,7 +14368,6 @@ Adonis,167
 nunmal,167
 aufwischen,167
 Sicherheitsfirma,167
-Bürgerin,167
 Gerichtsvollzieher,167
 Kameradschaft,167
 Himmelreich,167
@@ -14642,7 +14523,6 @@ Fink,164
 brabbeln,164
 Algebra,164
 Hotline,164
-Immobilienmakler,164
 galant,164
 Zugführer,164
 Annonce,164
@@ -14657,14 +14537,12 @@ Rollschuh,164
 Deflektor,164
 Optimist,163
 Alfons,163
-Bibliothekarin,163
 Verschwiegenheit,163
 Todestrakt,163
 Corvette,163
 Moskauer,163
 glätten,163
 Extra,163
-Erzählerin,163
 Amnestie,163
 tröstlich,163
 verkrüppelt,163
@@ -14760,21 +14638,17 @@ abweisend,161
 4-mal,161
 Morphin,161
 Schnauzer,161
-Zarin,161
 Kriegserklärung,161
 Absprung,161
 Hunne,161
 Klavierspiel,161
 Mausoleum,161
 organisiert,161
-Produzentin,161
 Kontrollpunkt,161
-Italienerin,161
 Walhalla,161
 Schlüsselkarte,161
 Fernsteuerung,161
 Erneuerung,161
-Geschäftsführerin,161
 Fernsehsender,161
 Diva,161
 Bismarck,161
@@ -14803,7 +14677,6 @@ Sonderbehandlung,160
 Nigeria,160
 Einigkeit,160
 Boxershorts,160
-Retterin,160
 Vogelzwitschern,160
 schmackhaft,160
 Flosse,160
@@ -14819,7 +14692,6 @@ Nektar,160
 Krankenpfleger,160
 Hindi,160
 verschießen,160
-Verbrecherin,160
 Zauberwort,160
 Beerdigungsinstitut,160
 Bitterkeit,160
@@ -14852,7 +14724,6 @@ stemmen,159
 Janus,159
 Bauteil,159
 Mitzi,159
-Schulleiter,159
 losmachen,159
 flennen,159
 Superhirn,159
@@ -15126,7 +14997,6 @@ Extremist,153
 Gelee,153
 Kartoffelsalat,153
 passiv,153
-Kommissarin,153
 Morgenmantel,153
 Schanghai,153
 Schulbehörde,153
@@ -15328,6 +15198,7 @@ Britt,150
 recyceln,150
 Pistazie,150
 uneingeschränkt,150
+Dichter,150
 Fiedler,149
 umsichtig,149
 UdSSR,149
@@ -15342,7 +15213,6 @@ Familienunternehmen,149
 rosig,149
 Übertreibung,149
 30er,149
-Betreuerin,149
 Wirtschaftskrise,149
 Waffenschein,149
 Kunstgeschichte,149
@@ -15351,13 +15221,11 @@ Laufpass,149
 Versteigerung,149
 Arktis,149
 Hühnersuppe,149
-Bibliothekar,149
 Blackbox,149
 gastfreundlich,149
 Sonntagabend,149
 Shalom,149
 Physiotherapie,149
-Sprecherin,149
 Kennedy,149
 Abholung,149
 Kathi,149
@@ -15403,7 +15271,6 @@ Dominik,148
 seinesgleichen,148
 Nostradamus,148
 Soufflé,148
-Heuchlerin,148
 Heidenangst,148
 Verdeck,148
 verankern,148
@@ -15566,7 +15433,6 @@ gesundheitlich,146
 rumsprechen,146
 Prolet,146
 ulkig,145
-Versagerin,145
 Spaßbremse,145
 Spaten,145
 Kredithai,145
@@ -15592,10 +15458,8 @@ Werkzeugkasten,145
 vorbestimmen,145
 bewerkstelligen,145
 Stromnetz,145
-Trainerin,145
 unverbesserlich,145
 Erhalt,145
-Schneiderin,145
 Serbien,145
 Feuerleiter,145
 Ringer,145
@@ -15829,7 +15693,6 @@ Rappen,141
 Deko,141
 Göteborg,141
 zurückgreifen,141
-Stadträtin,141
 wohnhaft,141
 wirkungsvoll,141
 Weltordnung,141
@@ -15854,7 +15717,6 @@ Frachtschiff,141
 leidend,141
 umprogrammieren,141
 destabilisieren,141
-Mentorin,140
 mustern,140
 Brüderlichkeit,140
 Tupfer,140
@@ -15969,7 +15831,6 @@ aufwühlen,139
 Timo,138
 Vokabular,138
 glamourös,138
-Buchhalterin,138
 Somalia,138
 Armageddon,138
 MTV,138
@@ -16020,7 +15881,6 @@ Kartei,137
 Gagarin,137
 Steuerhinterziehung,137
 Affenlaut,137
-Rektorin,137
 besonnen,137
 Stimmungsschwankung,137
 Treuhandfonds,137
@@ -16074,7 +15934,6 @@ Steppe,136
 Zumutung,136
 Günter,136
 Tennisplatz,136
-Feindin,136
 Dunkelkammer,136
 rüberbringen,136
 Libido,136
@@ -16109,6 +15968,7 @@ Bader,136
 Doughnut,136
 Menschenfreund,136
 Fetisch,136
+Flugbegleiter,136
 pulsieren,136
 verprassen,136
 raffen,136
@@ -16255,7 +16115,6 @@ Genetik,133
 bequemen,133
 Vorstandssitzung,133
 ihretwillen,133
-Regisseurin,133
 Dressing,133
 nachempfinden,133
 Rosenkohl,133
@@ -16284,7 +16143,6 @@ rumalbern,133
 aussätzig,133
 Kühnheit,132
 Enzyklopädie,132
-Anfängerin,132
 Spielautomat,132
 Jackentasche,132
 Autismus,132
@@ -16366,7 +16224,6 @@ Banknote,131
 Zuschlag,131
 unsympathisch,131
 Wollust,131
-Hauptdarstellerin,131
 Hausbesitzer,131
 Baht,131
 Ausrottung,131
@@ -16390,7 +16247,6 @@ Hochsicherheitsgefängnis,130
 Pergament,130
 Traumwelt,130
 Faible,130
-Siegerin,130
 Glitzer,130
 Scheideweg,130
 Vorfreude,130
@@ -16597,7 +16453,6 @@ Empathie,127
 Beliebtheit,127
 besinnen,127
 Kognak,127
-Informantin,127
 Tanger,127
 Pressemitteilung,127
 Satzung,127
@@ -16635,13 +16490,10 @@ Verdächtigung,127
 Indianapolis,127
 Lebensqualität,127
 Kastanie,127
-Hausherr,127
 massenweise,127
 herkömmlich,127
 auserkoren,126
 Polka,126
-Nachfolgerin,126
-Redakteurin,126
 Anfängerglück,126
 Rettungskapsel,126
 Lindbergh,126
@@ -16654,7 +16506,6 @@ lachhaft,126
 Mörser,126
 Dreikäsehoch,126
 Ramme,126
-Schwindlerin,126
 drinstehen,126
 Aufhebung,126
 Mitspracherecht,126
@@ -16798,13 +16649,11 @@ Backstage,124
 Unterhändler,124
 Titelblatt,124
 Manila,124
-Tierärztin,124
 Grog,124
 ungebildet,124
 Parkuhr,124
 Penizillin,124
 Sockel,124
-Veganer,124
 intravenös,124
 Ballen,124
 Kegel,124
@@ -16847,7 +16696,6 @@ Déjà-vu,123
 Innenhof,123
 Hohlkopf,123
 Kennwort,123
-Asiate,123
 Flamingo,123
 ansagen,123
 unbarmherzig,123
@@ -16955,7 +16803,6 @@ Plazenta,122
 woraufhin,122
 Wade,122
 Vaterschaftstest,122
-Touristin,122
 Geburtstagskuchen,122
 Spinnwebe,122
 Vampirblut,122
@@ -16967,7 +16814,6 @@ Elli,121
 Individualität,121
 Navigationssystem,121
 Gebein,121
-Augenzeugin,121
 behaart,121
 Studentenwohnheim,121
 Hodscha,121
@@ -17004,7 +16850,6 @@ hinzukommen,121
 Palästinenser,121
 anschneiden,121
 diesseits,121
-Japanerin,121
 Popel,121
 hinterrücks,121
 Echtzeit,121
@@ -17017,7 +16862,6 @@ feinfühlig,121
 Sybille,121
 Videoband,121
 vortrefflich,121
-Pilotin,121
 herrufen,121
 Volldampf,121
 Tentakel,121
@@ -17079,7 +16923,6 @@ netterweise,120
 Prozessor,120
 dazulernen,120
 Download,120
-Musikerin,120
 Sterbeurkunde,120
 groovy,120
 Fön,120
@@ -17126,7 +16969,6 @@ Pornostar,119
 Nationalpark,119
 Maya,119
 Widerstandskämpfer,119
-Malerin,119
 Yogi,119
 Murmel,119
 mäh,119
@@ -17154,12 +16996,10 @@ Bücherwurm,119
 Spieglein,119
 rausreden,119
 zertrampeln,119
-Zimmergenossin,119
 schonend,119
 Arschficker,119
 Durchschuss,119
 Desinfektionsmittel,119
-Premierministerin,119
 Rockband,119
 Hartmann,119
 Schoßhündchen,119
@@ -17274,7 +17114,6 @@ Aufopferung,117
 ungestüm,117
 sprunghaft,117
 Sixpack,117
-Wölfin,117
 Briefpapier,117
 Atropin,117
 Künstlername,117
@@ -17415,12 +17254,11 @@ Medikation,115
 Hospiz,115
 Türsummer,115
 durchschaubar,115
-Nymphomanin,115
+Nymphomane,115
 Gewalttätigkeit,115
 Himmelherrgott,115
 wegspülen,115
 sehnsüchtig,115
-Gouverneurin,115
 Stecher,115
 Neuron,115
 gurren,115
@@ -17496,7 +17334,6 @@ Thymian,114
 Regelung,114
 Auftakt,114
 Notbremse,114
-Killerin,114
 Trommelfell,114
 hinzugeben,114
 manövrieren,114
@@ -17504,7 +17341,6 @@ ehelich,114
 Kanzel,114
 Pfandhaus,114
 Sportplatz,114
-Soldatin,114
 Weibsbild,114
 Lexus,114
 Höllenschlund,114
@@ -17613,10 +17449,8 @@ Höllenloch,113
 trampen,113
 Ecuador,113
 Anbruch,113
-Indianerin,113
 gesinnt,113
 Normanne,113
-Katholikin,113
 Irisblende,113
 unangekündigt,113
 entsagen,113
@@ -17638,7 +17472,6 @@ Fragebogen,112
 Jux,112
 Geldsorge,112
 Tagesablauf,112
-FBI-Agentin,112
 siamesisch,112
 Apfelmus,112
 Wortlaut,112
@@ -17704,7 +17537,6 @@ Früchtchen,111
 Nomade,111
 Personalausweis,111
 Inhaftierung,111
-Ausländerin,111
 schwatzen,111
 Devise,111
 Selbsthass,111
@@ -17816,7 +17648,6 @@ Perlenkette,110
 Brennstoff,110
 Insolvenz,110
 Schrot,110
-Klägerin,110
 Zulassungsstelle,110
 Erdrutsch,110
 Standby,110
@@ -17906,7 +17737,6 @@ unorthodox,109
 fortwährend,109
 Kranich,109
 Familiensache,109
-Polin,109
 Schuhkarton,109
 Formaldehyd,109
 Kohldampf,109
@@ -17932,7 +17762,6 @@ Pontius,109
 Katapult,109
 Boulogne,109
 famos,109
-Erzieher,109
 Boshaftigkeit,109
 Erschütterung,109
 Starterlaubnis,109
@@ -18086,7 +17915,6 @@ Kamikaze,107
 starrköpfig,107
 Rolltreppe,107
 Breitengrad,107
-Verführer,107
 uh-uh,107
 vs.,107
 Sechs,107
@@ -18271,7 +18099,6 @@ herlocken,105
 Staatssicherheit,105
 öh,105
 Leberwurst,105
-Ermittlerin,105
 Backpulver,105
 Körperflüssigkeit,105
 zuspielen,105
@@ -18281,7 +18108,6 @@ strengstens,105
 stutzig,105
 Forschungsabteilung,105
 Halbblut,105
-Doppelgängerin,105
 Mondlandung,105
 Mittwochabend,105
 Bodentruppe,105
@@ -18295,7 +18121,6 @@ heilbar,105
 Fluchtwagen,105
 Betreff,105
 niederstrecken,105
-Sünderin,104
 Aufwartung,104
 Lichtblick,104
 Knorpel,104
@@ -18325,7 +18150,7 @@ behelligen,104
 Sorbonne,104
 Projektil,104
 Krypta,104
-Infantin,104
+Infant,104
 Dietz,104
 herrisch,104
 Beeinflussung,104
@@ -18484,7 +18309,6 @@ feilen,102
 Dekret,102
 Guam,102
 Detektivarbeit,102
-Gerichtsmedizinerin,102
 büffeln,102
 Morduntersuchung,102
 TB,102
@@ -18500,7 +18324,6 @@ Cardassianer,102
 Zuspruch,102
 Startkapital,102
 Rückhand,102
-Assistenzärztin,102
 Cocktailparty,102
 Chlamydie,102
 Zehennagel,102
@@ -18520,7 +18343,6 @@ unnachgiebig,102
 Abhörung,102
 Zauberbuch,102
 Sternensystem,102
-Aufseherin,102
 herausputzen,102
 unbehelligt,102
 Umgangsform,102
@@ -18528,7 +18350,6 @@ reinsehen,102
 Pisa,102
 Larve,102
 Radiosendung,102
-Asiatin,102
 notwendigerweise,102
 unbekümmert,102
 Ode,102
@@ -18604,10 +18425,8 @@ Chronik,101
 unpersönlich,101
 Tramp,101
 Lehrmeister,101
-Dolmetscherin,101
 wievielte,101
 Justizvollzugsanstalt,101
-Heilerin,101
 Falschaussage,101
 Neubeginn,101
 Nürnberg,101
@@ -18661,7 +18480,6 @@ sechseinhalb,100
 Geschichtslehrer,100
 Abfalleimer,100
 Spam,100
-Psychopathin,100
 Schorsch,100
 kicken,100
 Ehrerbietung,100
@@ -18716,7 +18534,6 @@ Verfallsdatum,100
 Hohepriester,100
 Pilgerfahrt,100
 grimmig,100
-Barkeeperin,100
 Alpaka,100
 Thriller,100
 unachtsam,100
@@ -18734,8 +18551,7 @@ Untersuchungsausschuss,100
 Matador,100
 Orwell,100
 Belvedere,100
-Feministin,100
-Designerin,100
+Feminist,100
 Pollux,100
 hochgradig,100
 Kaufvertrag,100
@@ -18791,7 +18607,6 @@ Mamba,99
 NBA,99
 Jeannette,99
 Opus,99
-Kommandantin,99
 Einsatzwagen,99
 Curie,99
 Kunststoff,99
@@ -18869,14 +18684,12 @@ unkonzentriert,98
 Alois,98
 Stundenkilometer,98
 Kapitalist,98
-Kommunistin,98
 abkassieren,98
 Vicomte,98
 Eiter,98
 leiben,98
 Freizeitpark,98
 Snape,98
-Mexikanerin,98
 nichtsnutzig,98
 Urs,98
 Stromkreis,98
@@ -18888,7 +18701,6 @@ Präparat,98
 Furie,98
 transparent,98
 Vorzimmer,98
-Äbtissin,98
 hereinbitten,98
 freikaufen,98
 Schweinebraten,98
@@ -18930,7 +18742,6 @@ Gruppentherapie,98
 fünfeinhalb,98
 avanti,98
 Aufschluss,98
-Seherin,98
 Heldentum,98
 schweißen,98
 unerledigt,98
@@ -18955,7 +18766,6 @@ Schwitzkasten,97
 Rothschild,97
 Spirituose,97
 Amoklauf,97
-Friseurin,97
 Beschaffenheit,97
 Kitsch,97
 Veranlassung,97
@@ -18999,7 +18809,7 @@ Hummus,97
 tragend,97
 superb,97
 Weihnachtsmorgen,97
-Näherin,97
+Näher,97
 Präfektur,97
 Hauptrechner,97
 Wettbüro,97
@@ -19121,7 +18931,6 @@ Nebenstraße,96
 Reykjavik,96
 Oberschicht,96
 Gemisch,96
-Moderatorin,96
 vorsorgen,96
 Ramsch,96
 Kontaktdaten,96
@@ -19166,10 +18975,8 @@ Bison,95
 weiteratmen,95
 unbeobachtet,95
 Videomaterial,95
-Rassistin,95
 Rauswurf,95
 Zungenkuss,95
-Wächterin,95
 Rufnummer,95
 Stierkampf,95
 Ronja,95
@@ -19410,14 +19217,12 @@ streitig,93
 Körperbau,93
 Nissan,93
 zwängen,93
-Streberin,93
 fixen,93
 Glockenturm,93
 Ontario,93
 klamm,93
 Versicherungsbetrug,93
 Phi,93
-Regentin,93
 Frankfurter,93
 Schlussverkauf,93
 Südkalifornien,93
@@ -19471,7 +19276,6 @@ Prada,92
 surreal,92
 Legierung,92
 Ajax,92
-Zivilistin,92
 Luftschiff,92
 Blutgefäß,92
 Anwaltskammer,92
@@ -19482,7 +19286,6 @@ Steinchen,92
 gehemmt,92
 Großwesir,92
 beatmen,92
-Beamtin,92
 Leonidas,92
 begreiflich,92
 Kroko,92
@@ -19505,7 +19308,6 @@ bevormunden,92
 Familienoberhaupt,92
 Gefahrenzone,92
 Reflexion,92
-Liebhaberin,92
 Gastwirt,92
 Hieronymus,92
 bimsen,92
@@ -19654,7 +19456,7 @@ Amtshandlung,91
 Session,91
 Umweltschützer,90
 Boudoir,90
-Schneekönigin,90
+Schneekönig,90
 Kunstschule,90
 Lektor,90
 erstaunlicherweise,90
@@ -19711,7 +19513,6 @@ Aussichtspunkt,90
 Bolzenschneider,90
 Magnesium,90
 bewohnbar,90
-Chefredakteurin,90
 passé,90
 Gerüchteküche,90
 Eck,90
@@ -19784,7 +19585,6 @@ Ausschreitung,89
 Notdienst,89
 hallihallo,89
 Reinhardt,89
-Teufelin,89
 Unabhängigkeitserklärung,89
 Zöllner,89
 Haitianer,89
@@ -19878,7 +19678,6 @@ wunderlich,89
 knietief,89
 Sonderagent,89
 Lieblingsort,89
-Vertreterin,88
 Schmerzensgeld,88
 Konditorei,88
 Zusammenschluss,88
@@ -19945,7 +19744,6 @@ Stunk,88
 Regentropfen,88
 Förderer,88
 Medizinschrank,88
-Doppelagentin,88
 Scheißteil,88
 Panzerfaust,88
 Argentinier,88
@@ -19978,16 +19776,13 @@ Botanik,88
 Raffinesse,88
 schlagfertig,88
 Geschworenengericht,88
-Hochstaplerin,88
 Gaza,88
 Ibuprofen,88
 Seepferdchen,88
 vollends,88
-Patin,88
 Presseausweis,88
 krallen,88
 Fratz,88
-Schwedin,88
 abrichten,88
 drollig,88
 hinzusetzen,88
@@ -20023,7 +19818,6 @@ Wichtel,87
 Enthaltsamkeit,87
 Kugelhagel,87
 Unterholz,87
-Favoritin,87
 Lineal,87
 Schulausflug,87
 Ute,87
@@ -20113,7 +19907,7 @@ athletisch,87
 dürsten,87
 bespritzen,87
 Spendengala,87
-Kosmetikerin,87
+Kosmetiker,87
 Missetat,87
 Grabmal,87
 hierin,87
@@ -20157,7 +19951,6 @@ Autowäsche,86
 heuer,86
 Neurochirurg,86
 fristlos,86
-Beschützerin,86
 konfus,86
 geschwätzig,86
 Aprikose,86
@@ -20207,7 +20000,6 @@ Wiederaufnahme,86
 hermetisch,86
 Beatrix,86
 prasseln,86
-Darstellerin,86
 Sachverhalt,86
 Bergarbeiter,86
 Sinnlichkeit,86
@@ -20223,7 +20015,6 @@ Sukkubus,86
 Top,86
 eintönig,86
 Alarmsignal,86
-Märtyrerin,86
 Frauengefängnis,86
 irreparabel,86
 Promotion,86
@@ -20309,16 +20100,12 @@ niedermetzeln,85
 Bewaffnung,85
 hineinversetzen,85
 sticken,85
-Spanierin,85
 Schlachtbank,85
 Freiwild,85
 freilegen,85
-Pianistin,85
 Musikbox,85
-Rivalin,85
 Bäumchen,85
 Taktgefühl,85
-Pfadfinderin,85
 Drill,85
 Beinchen,85
 steinhart,85
@@ -20342,7 +20129,6 @@ Einäscherung,85
 chatten,85
 verschwenderisch,85
 faxen,85
-Privatdetektivin,85
 Neon,85
 aufwendig,85
 Mime,85
@@ -20469,12 +20255,10 @@ Freibeuter,84
 Sachbeschädigung,84
 rumgehen,84
 Badewasser,84
-Stalkerin,84
 Ebola,84
 Bumerang,84
 Informationsquelle,84
 Grisham,84
-Spielerin,84
 Wimbledon,84
 Darmspiegelung,84
 Advokat,84
@@ -20506,7 +20290,6 @@ Stauffenberg,84
 Krapfen,84
 Freigeist,84
 Prosa,83
-Verliererin,83
 Sinai,83
 Essensrest,83
 Sydney,83
@@ -20586,7 +20369,6 @@ Lhasa,83
 Wasserpistole,83
 Spielzeugladen,83
 Musikant,83
-Superheldin,83
 Lustmolch,83
 Erhabenheit,83
 Spurensuche,83
@@ -20617,7 +20399,6 @@ Eisprung,83
 widerstreben,83
 anhäufen,83
 Gegenspieler,83
-Schulleiterin,83
 nordöstlich,83
 kack,83
 unaufmerksam,83
@@ -20750,7 +20531,6 @@ Lolly,81
 Wissenschaftsoffizier,81
 Schachbrett,81
 galaktisch,81
-Spezialistin,81
 dezimieren,81
 Geheiminformation,81
 Schulgelände,81
@@ -20794,7 +20574,6 @@ Onkologie,81
 Weinprobe,81
 Versorger,81
 mädchenhaft,81
-Negerin,81
 Tonart,81
 umrühren,81
 Thorin,81
@@ -20924,7 +20703,6 @@ Invasor,80
 zurückschauen,80
 Fußmatte,80
 darauffolgend,80
-Mieterin,80
 Tutu,80
 paarweise,80
 Grünkohl,80
@@ -21049,7 +20827,7 @@ Kampfstil,79
 Hänger,79
 Zitronensaft,79
 Graceland,79
-Lebensgefährtin,79
+Lebensgefährte,79
 Karikatur,79
 verfilmen,79
 Dreyfus,79
@@ -21058,7 +20836,6 @@ symmetrisch,79
 Hartmut,79
 revidieren,79
 jup,79
-Säuferin,79
 Schlafentzug,79
 Schnapsidee,79
 Fahrzeugschein,79
@@ -21095,7 +20872,6 @@ Nasenloch,79
 Elfmeter,79
 Arno,79
 schier,79
-Kanzlerin,79
 Beweisaufnahme,79
 Schriftstück,79
 Data,79
@@ -21184,7 +20960,6 @@ Menstruation,78
 Gros,78
 anschieben,78
 Authentizität,78
-Verführerin,78
 zerrinnen,78
 genieren,78
 abstumpfen,78
@@ -21200,7 +20975,6 @@ Brutstätte,78
 Körperwärme,78
 Gehenlassen,78
 Rumäne,78
-Gegnerin,78
 Reality-Show,78
 Ex-Ehemann,78
 Meinungsfreiheit,78
@@ -21244,7 +21018,6 @@ Rarität,78
 Armreif,78
 Kindersitz,78
 Heidelberg,78
-Geschäftspartnerin,78
 Combo,78
 vergasen,78
 Angstlaut,78
@@ -21259,7 +21032,6 @@ Stromstoß,78
 umsorgen,78
 Mahagoni,78
 Lenker,78
-Attentäterin,78
 Jefferson,78
 Schuhcreme,78
 Mucke,78
@@ -21323,7 +21095,6 @@ Transformator,77
 ausfallend,77
 LKA,77
 Blütezeit,77
-Hüterin,77
 Strolchi,77
 Spielball,77
 Koriander,77
@@ -21375,7 +21146,6 @@ Testfahrt,77
 Verlockung,77
 Kampfmaschine,77
 Privatflugzeug,77
-Dämonin,77
 mikroskopisch,77
 Kloake,77
 unfreiwillig,77
@@ -21402,7 +21172,6 @@ Tapferkeitsmedaille,77
 Cowboyhut,77
 Operationsbasis,77
 wildfremd,77
-Tigerin,77
 Ansichtssache,77
 dadrin,77
 Fußnote,77
@@ -21444,7 +21213,6 @@ Affekt,76
 Transportschiff,76
 suggerieren,76
 herumkommen,76
-Führerin,76
 Fernfahrer,76
 Sommerlager,76
 Glassplitter,76
@@ -21525,7 +21293,7 @@ Boxenstopp,76
 Oberfeldwebel,76
 Notstrom,76
 Todeskampf,76
-Eiskönigin,76
+Eiskönig,76
 nackig,76
 uneins,76
 ungehörig,76
@@ -21556,7 +21324,6 @@ Rallye,76
 Weichteil,76
 Zwieback,76
 austauschbar,76
-Spinnerin,76
 Lastenaufzug,76
 würzig,76
 Zukunftsplan,76
@@ -21564,7 +21331,6 @@ Frikadelle,76
 Ladefläche,76
 Trog,76
 boykottieren,76
-Dichter,76
 Vertragsbruch,76
 Handelsabkommen,76
 Sozialstunde,76
@@ -21627,7 +21393,6 @@ Entschlüsselung,75
 AK-47,75
 Tobruk,75
 Franklin,75
-Eigentümerin,75
 hecken,75
 Narbengewebe,75
 ersteigern,75
@@ -21666,10 +21431,8 @@ presto,75
 Beobachtungsposten,75
 Präsentierteller,75
 durchsprechen,75
-Erzieherin,75
 Bogotá,75
 Kürbiskuchen,75
-Gründerin,75
 Insektenspray,75
 mundtot,75
 Geldschein,75
@@ -21692,7 +21455,7 @@ Befangenheit,75
 Kreditwürdigkeit,75
 Streichermusik,75
 DNA-Spur,75
-Schönheitskönigin,75
+Schönheitskönig,75
 zerzaust,75
 Beiboot,75
 Entourage,75
@@ -21744,7 +21507,6 @@ Geheimcode,75
 Abschleppdienst,75
 Unterhaltszahlung,75
 Firmenpolitik,75
-Hausherrin,75
 inschallah,75
 erproben,75
 ersaufen,75
@@ -21806,7 +21568,6 @@ Cowgirl,74
 höchstbietend,74
 Plauderei,74
 Erschießung,74
-Ausreißerin,74
 Brautstrauß,74
 Perimeter,74
 Monroe,74
@@ -21839,7 +21600,6 @@ unaufrichtig,74
 beigeben,74
 einrahmen,74
 Matterhorn,74
-Teenagerin,74
 Barometer,74
 modisch,74
 Lille,74
@@ -21888,7 +21648,6 @@ türken,74
 Wolga,74
 Hauptteil,74
 Struensee,74
-Dichterin,74
 Schlappohr,74
 Umkehrung,74
 Tiefschlag,74
@@ -21929,11 +21688,9 @@ Osmane,74
 Anjou,73
 Hautkrebs,73
 Leibarzt,73
-Flugbegleiterin,73
 Macchiato,73
 hinarbeiten,73
 elterlich,73
-Besucherin,73
 Vorreiter,73
 Menschenkind,73
 Vulva,73
@@ -21976,7 +21733,6 @@ Hirnstamm,73
 Implosion,73
 lasch,73
 quirlen,73
-Täterin,73
 Indizienbeweis,73
 Waliser,73
 Konfiguration,73
@@ -22203,7 +21959,6 @@ Geburtstagskarte,72
 Fentanyl,72
 Selbstlosigkeit,72
 übervorsichtig,72
-Architektin,72
 beschönigen,72
 Aktienmarkt,72
 Arrhythmie,72
@@ -22277,7 +22032,6 @@ Windows,71
 steckenbleiben,71
 Schauspielschule,71
 undurchdringlich,71
-Bewährungshelferin,71
 Strip-Club,71
 Mofa,71
 Stallone,71
@@ -22334,7 +22088,6 @@ kraulen,71
 Unsichtbarkeit,71
 Looping,71
 wiederkriegen,71
-Forscherin,71
 Eierpunsch,71
 unvorhergesehen,71
 Schockwelle,71
@@ -22473,7 +22226,6 @@ ambitioniert,70
 Getuschel,70
 Weinstock,70
 Maggi,70
-Gebieterin,70
 unzivilisiert,70
 ostwärts,70
 unverblümt,70
@@ -22551,7 +22303,6 @@ umgarnen,70
 abweichend,70
 Bewegungsfreiheit,70
 Anette,70
-Schulfreundin,70
 zurückschreiben,70
 ausversehen,70
 Überraschungseffekt,70
@@ -22581,7 +22332,6 @@ harmonieren,69
 Lieblingsstück,69
 Raubzug,69
 Systemfehler,69
-Ingenieurin,69
 Seilbahn,69
 unverwüstlich,69
 Volksmusik,69
@@ -22640,7 +22390,6 @@ verwahrlosen,69
 supi,69
 Ethyl,69
 vs,69
-Veganerin,69
 Betty,69
 Ostdeutschland,69
 Abschiedsfeier,69
@@ -22706,8 +22455,6 @@ Breitseite,69
 Besuchsrecht,69
 Reiseplan,69
 Wildfang,69
-Schützin,69
-Trinkerin,69
 potthässlich,69
 ankotzen,69
 Exklusivinterview,69
@@ -22813,9 +22560,8 @@ Jogginghose,68
 abstammen,68
 Anrede,68
 Ratatouille,68
-Reiterin,68
 Kostümfest,68
-Großfürstin,68
+Großfürst,68
 Zacharias,68
 Kalinka,68
 Kommandoschiff,68
@@ -22964,7 +22710,6 @@ ersäufen,67
 Mikado,67
 Muskelkater,67
 Boost,67
-Irin,67
 Gouda,67
 Leihwagen,67
 Alarmsirene,67
@@ -23072,7 +22817,6 @@ unkooperativ,67
 umrennen,67
 Parcours,67
 Staatsoberhaupt,67
-Immobilienmaklerin,67
 Franse,67
 Segment,67
 Schleudertrauma,67
@@ -23097,7 +22841,6 @@ Dijon,67
 Wunschtraum,67
 njet,67
 Unklarheit,67
-Britin,67
 Brandbeschleuniger,67
 Sause,67
 unausgeglichen,67
@@ -23153,7 +22896,6 @@ Ausnüchterungszelle,66
 rausschlagen,66
 Rekordzeit,66
 Suchmaschine,66
-Politikerin,66
 Wirksamkeit,66
 mhh,66
 Schleicher,66
@@ -23332,7 +23074,6 @@ Vroni,66
 Schweinekotelett,66
 Cayenne,66
 bitterkalt,66
-Außenseiterin,66
 Sklavenarbeit,66
 bestrebt,66
 Zickzack,66
@@ -23417,7 +23158,6 @@ Tennisschläger,65
 Hightech,65
 herauskriegen,65
 Zunder,65
-Masseurin,65
 Lebenswille,65
 Mailänder,65
 Denkfabrik,65
@@ -23507,18 +23247,16 @@ Berner,65
 Seebarsch,65
 Druckverband,65
 Bigamie,65
-Bettlerin,65
 hereinplatzen,65
 Abbé,65
 Magma,65
 ramponieren,65
-Anthropologin,65
+Anthropologe,65
 Tabasco,65
 Weihnachtsgeschichte,65
 verschwimmen,65
 Hortensie,65
 ehrenhalber,65
-Mechanikerin,65
 unpünktlich,65
 Hedda,65
 Kimchi,65
@@ -23595,7 +23333,6 @@ Gräte,64
 wetteifern,64
 stechend,64
 belesen,64
-Doktorin,64
 Giftschlange,64
 Viertelmeile,64
 Sommerzeit,64
@@ -23833,7 +23570,6 @@ Eckpfeiler,63
 unidentifiziert,63
 Seraphim,63
 verbürgen,63
-Herausgeberin,63
 verzollen,63
 bejubeln,63
 Schulfest,63
@@ -23885,7 +23621,6 @@ Holzmann,63
 Dominikaner,63
 Prätor,63
 Überleben,63
-Flugbegleiter,63
 Zuckung,63
 Hessen,63
 Nikolas,63
@@ -23962,10 +23697,8 @@ ausnützen,62
 schuldigung,62
 Hundekuchen,62
 schwimmend,62
-Angeberin,62
 Treter,62
 zugegebenermaßen,62
-Helferin,62
 zurechtlegen,62
 bipolar,62
 Prednison,62

@@ -27,23 +27,5 @@ However, do not copy the translations blindly, instead follow these instructions
 After every 1000 rows, run a separate subagent without access to [early generated Google API translations] to review your work independently
 
 
-# Process frequency list
-Help to prepare a dictionary for target [German] language learning app
-Process file [D:\git\LanguageApp\Resources.v3\german_freq_dict_50k.txt] ("source file")
-Save results to [D:\git\LanguageApp\Resources.v3\german_freq_dict_processed.csv] ("results file")
-For each line in the source file, put the word in the default non-conjugated form and write it to the results file with its frequency
-Do it for every word, even if duplicates start to appear
 
-However, filter out:
-- random words without sense
-- words from other languages slipped into the list and not widely used in the target language
-Put the filtered out words into file [D:\git\LanguageApp\Resources.v3\filtered_out.txt]
-
-Work in small batches of 1000 lines with subagents
-After processing each batch, run another subagent to review the results for mistakes
-
-Aggregate duplicate words with an automatic script
-Each word must appear once with the frequency as the sum of frequencies across its duplicates
-Sort the aggregated words in descending frequency order
-Save results to [D:\git\LanguageApp\Resources.v3\3.german_freq_dict.Aggregated.csv]
 
