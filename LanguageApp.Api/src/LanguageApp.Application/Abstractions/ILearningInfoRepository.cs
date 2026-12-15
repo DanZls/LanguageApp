@@ -11,8 +11,6 @@ public interface ILearningInfoRepository {
 
 	/// <summary>Tracked entity, or null when the id/translation pair does not exist.</summary>
 	Task<TranslationLearningInfo?> FindAsync(int learningInfoId, int translationId, CancellationToken cancellationToken = default);
-
-	void AddRange(IEnumerable<TranslationLearningInfo> learningInfos);
 }
 
 public sealed record DueLearningQuery(

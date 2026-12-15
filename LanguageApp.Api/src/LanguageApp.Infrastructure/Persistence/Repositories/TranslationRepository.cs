@@ -5,13 +5,6 @@ using Microsoft.EntityFrameworkCore;
 namespace LanguageApp.Infrastructure.Persistence.Repositories;
 
 internal sealed class TranslationRepository(AppDbContext db) : ITranslationRepository {
-	public Task<List<int>> GetIdsByLanguagePairAsync(string language1Tag, string language2Tag, CancellationToken cancellationToken = default) =>
-		db.Translations
-			.AsNoTracking()
-			.Where(translation => translation.Language1Tag == language1Tag && translation.Language2Tag == language2Tag)
-			.Select(translation => translation.Id)
-			.ToListAsync(cancellationToken);
-
 	public void SetFlags(int translationId, bool? isFlagged, bool? isSkipped) {
 		if (isFlagged == null && isSkipped == null)
 			return;

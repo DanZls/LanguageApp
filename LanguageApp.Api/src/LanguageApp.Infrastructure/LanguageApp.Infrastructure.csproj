@@ -13,11 +13,6 @@
   <ItemGroup>
     <!-- Provider-agnostic EF Core; database providers live in LanguageApp.Infrastructure.<Provider> -->
     <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.13" />
-    <PackageReference Include="Microsoft.CognitiveServices.Speech" Version="1.52.0" />
-    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.0" />
-    <PackageReference Include="NAudio" Version="2.3.0" />
-    <PackageReference Include="NAudio.Lame" Version="2.1.0" />
-    <PackageReference Include="SoundTouch.Net" Version="2.3.2" />
   </ItemGroup>
 
 </Project>

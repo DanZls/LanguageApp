@@ -46,6 +46,5 @@ if (app.Environment.IsDevelopment()) {
 app.MapHealthChecks("/health");
 app.MapTranslationEndpoints();
 app.MapUserEndpoints();
-app.MapTechEndpoints();
 
 app.Run();

@@ -5,13 +5,6 @@ using Microsoft.EntityFrameworkCore;
 namespace LanguageApp.Infrastructure.Persistence.Repositories;
 
 internal sealed class UserRepository(AppDbContext db) : IUserRepository {
-	public Task<int> GetIdByEmailAsync(string email, CancellationToken cancellationToken = default) =>
-		db.Users
-			.AsNoTracking()
-			.Where(user => user.Email == email)
-			.Select(user => user.Id)
-			.FirstAsync(cancellationToken);
-
 	public Task<User?> GetByEmailWithSettingsAsync(string email, CancellationToken cancellationToken = default) =>
 		db.Users
 			.Include(user => user.Settings)

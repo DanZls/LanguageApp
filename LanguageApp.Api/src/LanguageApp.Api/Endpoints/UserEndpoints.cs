@@ -27,17 +27,6 @@ internal static class UserEndpoints {
 			}
 		});
 
-		app.MapGet("/api/add-user", async (IUserService users, CancellationToken cancellationToken) => {
-			try {
-				await users.AddUserAsync("dan.zloschastiev@gmail.com", cancellationToken);
-				await users.AddLearningInfosAsync("dan.zloschastiev@gmail.com", "ru", "de", cancellationToken);
-				return Results.Ok();
-			}
-			catch (Exception ex) {
-				return Results.BadRequest(ExceptionDetailsFormatter.Format(ex));
-			}
-		});
-
 		return app;
 	}
 }

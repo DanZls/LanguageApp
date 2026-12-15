@@ -1,10 +1,6 @@
 using LanguageApp.Application.Abstractions;
-using LanguageApp.Application.Tools;
-using LanguageApp.Infrastructure.Dictionaries;
 using LanguageApp.Infrastructure.Persistence;
 using LanguageApp.Infrastructure.Persistence.Repositories;
-using LanguageApp.Infrastructure.Speech;
-using LanguageApp.Infrastructure.Tools;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -20,13 +16,6 @@ public static class DependencyInjection {
 		services.AddScoped<IUserRepository, UserRepository>();
 		services.AddScoped<ITranslationRepository, TranslationRepository>();
 		services.AddScoped<ILearningInfoRepository, LearningInfoRepository>();
-
-		services.Configure<AzureSpeechOptions>(configuration.GetSection(AzureSpeechOptions.SectionName));
-		services.AddSingleton<ITextToSpeechService, AzureTextToSpeechService>();
-
-		services.AddScoped<IDictionaryImporter, DictionaryImporter>();
-		services.AddSingleton<IPronunciationGenerator, PronunciationGenerator>();
-		services.AddSingleton<IDictionaryCombiner, DictionaryCombiner>();
 		return services;
 	}
 }

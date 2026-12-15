@@ -8,7 +8,6 @@ public static class DependencyInjection {
 	public static IServiceCollection AddApplication(this IServiceCollection services) {
 		services.AddSingleton(TimeProvider.System);
 		services.AddScoped<ITranslationService, TranslationService>();
-		services.AddScoped<IUserService, UserService>();
 		services.AddScoped<IUserSettingsService, UserSettingsService>();
 		return services;
 	}

@@ -54,7 +54,4 @@ internal sealed class LearningInfoRepository(AppDbContext db) : ILearningInfoRep
 		db.TranslationLearningInfos
 			.Where(info => info.Id == learningInfoId && info.TranslationId == translationId)
 			.FirstOrDefaultAsync(cancellationToken);
-
-	public void AddRange(IEnumerable<TranslationLearningInfo> learningInfos) =>
-		db.TranslationLearningInfos.AddRange(learningInfos);
 }
