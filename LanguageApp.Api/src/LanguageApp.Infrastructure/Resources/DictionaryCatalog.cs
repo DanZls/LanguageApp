@@ -1,5 +1,4 @@
 using System.Globalization;
-using System.Text.RegularExpressions;
 using LanguageApp.Application.Abstractions;
 using LanguageApp.Domain.Entities;
 using Microsoft.Extensions.Configuration;
@@ -8,9 +7,9 @@ namespace LanguageApp.Infrastructure.Resources;
 
 /// <summary>
 /// Reads dictionaries from Resources/Dictionaries/&lt;name&gt;.csv and audio from
-/// Resources/Pronunciations/&lt;name&gt;/&lt;TranslationId&gt;#&lt;word&gt;.mp3. The files are loaded once, on first use.
+/// Resources/Pronunciations/&lt;name&gt;/&lt;TranslationId&gt;#&lt;translation&gt;.mp3. The files are loaded once, on first use.
 /// </summary>
-internal sealed partial class DictionaryCatalog : IDictionaryCatalog {
+internal sealed class DictionaryCatalog : IDictionaryCatalog {
 	private readonly Lazy<Loaded> loaded;
 
 	public DictionaryCatalog(IConfiguration configuration) {
@@ -39,13 +38,11 @@ internal sealed partial class DictionaryCatalog : IDictionaryCatalog {
 			names.Add(name);
 			entries[name] = ReadEntries(file);
 
-			// The audio is of the German word: a dictionary without its own folder (e.g. RussianGerman.X)
-			// uses the folder of the mirrored dictionary (GermanRussian.X)
-			string? folder = new[] { name, Mirror(name) }
-				.Select(n => Path.Combine(pronunciationsPath, n))
-				.FirstOrDefault(Directory.Exists);
-			if (folder != null)
-				audio[name] = IndexAudio(folder);
+			// Audio only comes from the folder named like the dictionary, and only for files named after the
+			// translation term; no folder or no matching file means no audio
+			string folder = Path.Combine(pronunciationsPath, name);
+			if (Directory.Exists(folder))
+				audio[name] = IndexAudio(folder, entries[name]);
 		}
 		return new Loaded(names, entries.ToDictionary(e => e.Key, e => (IReadOnlyList<DictionaryEntry>)e.Value), audio);
 	}
@@ -83,25 +80,20 @@ internal sealed partial class DictionaryCatalog : IDictionaryCatalog {
 		return value.Length == 0 ? null : value;
 	}
 
-	private static Dictionary<int, string> IndexAudio(string folder) {
+	/// <summary>Maps TranslationId to "&lt;TranslationId&gt;#&lt;Translation&gt;.mp3" in the folder, for entries that have such a file.</summary>
+	private static Dictionary<int, string> IndexAudio(string folder, DictionaryEntry[] entries) {
+		HashSet<string> fileNames = Directory.EnumerateFiles(folder, "*.mp3")
+			.Select(file => Path.GetFileName(file))
+			.ToHashSet(StringComparer.Ordinal);
+
 		Dictionary<int, string> files = [];
-		foreach (string file in Directory.EnumerateFiles(folder, "*.mp3")) {
-			string fileName = Path.GetFileName(file);
-			int separator = fileName.IndexOf('#');
-			if (separator > 0 && int.TryParse(fileName.AsSpan(0, separator), CultureInfo.InvariantCulture, out int id))
-				files[id] = file;
+		foreach (DictionaryEntry entry in entries) {
+			string fileName = $"{entry.TranslationId}#{entry.Translation}.mp3";
+			if (fileNames.Contains(fileName))
+				files[entry.TranslationId] = Path.Combine(folder, fileName);
 		}
 		return files;
 	}
-
-	/// <summary>"RussianGerman.List" -> "GermanRussian.List".</summary>
-	private static string Mirror(string name) {
-		Match match = LanguagePair().Match(name);
-		return match.Success ? $"{match.Groups[2].Value}{match.Groups[1].Value}.{match.Groups[3].Value}" : name;
-	}
-
-	[GeneratedRegex(@"^([A-Z][a-z]+)([A-Z][a-z]+)\.(.+)$")]
-	private static partial Regex LanguagePair();
 
 	/// <summary>Configured path, otherwise the nearest "Resources" folder (with Dictionaries) above the application.</summary>
 	private static string ResolveResourcesPath(string? configured) {
