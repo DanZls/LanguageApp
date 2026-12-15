@@ -34,13 +34,7 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                         .HasColumnType("varbinary(max)")
                         .HasColumnName("Pronunciation");
 
-                    b.Property<string>("LanguageTag")
-                        .IsRequired()
-                        .HasMaxLength(10)
-                        .HasColumnType("nvarchar(10)");
-
-                    b.Property<string>("Term")
-                        .IsRequired()
+                    b.Property<string>("DictionaryName")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<int>("TranslationId")
@@ -62,44 +56,41 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("AlternativeForms")
+                    b.Property<string>("DictionaryName")
                         .HasColumnType("nvarchar(max)");
-
-                    b.Property<int?>("FrequencyIndex")
-                        .HasColumnType("int");
-
-                    b.Property<bool>("IsFlagged")
-                        .HasColumnType("bit");
-
-                    b.Property<bool>("IsSkipped")
-                        .HasColumnType("bit");
-
-                    b.Property<string>("Language1Tag")
-                        .HasColumnType("nvarchar(450)");
-
-                    b.Property<string>("Language2Tag")
-                        .HasColumnType("nvarchar(450)");
 
                     b.Property<string>("Term")
                         .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TermExample")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("TermMeaning")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("TermTranslation")
+                    b.Property<string>("TranslationExample")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("TranslationId")
+                        .HasColumnType("int");
+
+                    b.PrimitiveCollection<string>("TranslationTags")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.PrimitiveCollection<string>("TermTranslationTags")
+                    b.Property<string>("TranslationText")
                         .IsRequired()
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("Translation");
+
+                    b.Property<string>("TranslationWordForms")
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("Language1Tag", "Language2Tag", "FrequencyIndex")
-                        .HasFilter("[IsSkipped] = 0");
+                    b.HasIndex("TranslationId");
 
                     b.ToTable("Translations", (string)null);
                 });
@@ -115,9 +106,6 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                     b.Property<string>("DictionaryName")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTimeOffset?>("FirstLearnAt")
-                        .HasColumnType("datetimeoffset");
-
                     b.Property<DateTimeOffset?>("LastLearnAt")
                         .HasColumnType("datetimeoffset");
 
@@ -126,12 +114,6 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
 
                     b.Property<int>("LearnMeter")
                         .HasColumnType("int");
-
-                    b.Property<DateTimeOffset?>("SecondLearnAt")
-                        .HasColumnType("datetimeoffset");
-
-                    b.Property<DateTimeOffset?>("ThirdLearnAt")
-                        .HasColumnType("datetimeoffset");
 
                     b.Property<int>("TranslationId")
                         .HasColumnType("int");
@@ -147,7 +129,7 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
 
                     b.HasIndex("UserEmail", "TranslationId");
 
-                    SqlServerIndexBuilderExtensions.IncludeProperties(b.HasIndex("UserEmail", "TranslationId"), new[] { "FirstLearnAt", "SecondLearnAt", "ThirdLearnAt", "LastViewAt" });
+                    SqlServerIndexBuilderExtensions.IncludeProperties(b.HasIndex("UserEmail", "TranslationId"), new[] { "LastViewAt" });
 
                     b.ToTable("TranslationLearningInfoTable", (string)null);
                 });

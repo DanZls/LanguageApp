@@ -15,8 +15,6 @@ public interface ILearningInfoRepository {
 
 public sealed record DueLearningQuery(
 	string UserEmail,
-	string Language1Tag,
-	string Language2Tag,
 	int SuccessfulAttemptsToLearn,
 	DateTimeOffset LastLearnCutoff,
 	int MaxCount

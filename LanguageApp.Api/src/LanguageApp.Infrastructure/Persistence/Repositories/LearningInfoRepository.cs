@@ -16,16 +16,13 @@ internal sealed class LearningInfoRepository(AppDbContext db) : ILearningInfoRep
 			.Where(info => info.LearnMeter < query.SuccessfulAttemptsToLearn)
 			.Where(info => info.LastLearnAt == null || info.LastLearnAt < query.LastLearnCutoff)
 			.Where(info => info.UserEmail == query.UserEmail)
-			.Where(info => info.Translation.Language1Tag == query.Language1Tag)
-			.Where(info => info.Translation.Language2Tag == query.Language2Tag)
-			.Where(info => !info.Translation.IsSkipped)
-			.OrderBy(info => info.Translation.FrequencyIndex)
+			.OrderBy(info => info.Translation.TranslationId)
 			.Take(query.MaxCount)
 			.Select(info => new LearningCandidate(
 				info.Id,
 				info.LastViewAt,
 				info.LastLearnAt,
-				info.Translation.FrequencyIndex!.Value))
+				info.Translation.TranslationId!.Value))
 			.ToListAsync(cancellationToken);
 	}
 
@@ -41,12 +38,10 @@ internal sealed class LearningInfoRepository(AppDbContext db) : ILearningInfoRep
 				TranslationLearningInfoId = info.Id,
 				Term = info.Translation.Term,
 				TermMeaning = info.Translation.TermMeaning,
-				TermTranslation = info.Translation.TermTranslation,
-				AlternativeForms = info.Translation.AlternativeForms,
-				TermTranslationTags = info.Translation.TermTranslationTags,
+				TermTranslation = info.Translation.TranslationText,
+				AlternativeForms = info.Translation.TranslationWordForms,
+				TermTranslationTags = info.Translation.TranslationTags,
 				TermTranslationAudio = info.Translation.Pronunciation!.Audio,
-				IsTranslationFlagged = info.Translation.IsFlagged,
-				IsTranslationSkipped = info.Translation.IsSkipped,
 			})
 			.ToListAsync(cancellationToken);
 

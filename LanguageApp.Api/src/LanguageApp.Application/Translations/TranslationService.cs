@@ -6,7 +6,6 @@ namespace LanguageApp.Application.Translations;
 internal sealed class TranslationService(
 	IUserRepository users,
 	ILearningInfoRepository learningInfos,
-	ITranslationRepository translations,
 	IUnitOfWork unitOfWork,
 	TimeProvider timeProvider
 ) : ITranslationService {
@@ -15,8 +14,6 @@ internal sealed class TranslationService(
 	// client can walk through it without asking the server for every single word.
 	public async Task<List<TranslationBatchItemDto>> GetTranslationBatchAsync(
 		string userEmail,
-		string language1Tag,
-		string language2Tag,
 		CancellationToken cancellationToken = default
 	) {
 		// Users without a saved row (or unknown emails) get defaults
@@ -38,7 +35,7 @@ internal sealed class TranslationService(
 		DateTimeOffset lastLearnCutoff = new(now.Date.AddDays(-(daysAfterLastLearn - 1)), now.Offset);
 
 		IReadOnlyList<LearningCandidate> candidates = await learningInfos.GetDueCandidatesAsync(
-			new DueLearningQuery(userEmail, language1Tag, language2Tag, successfulAttemptsToLearn, lastLearnCutoff, batchMaxSize),
+			new DueLearningQuery(userEmail, successfulAttemptsToLearn, lastLearnCutoff, batchMaxSize),
 			cancellationToken);
 
 		List<LearningCandidate> bucket = LearningBatchSelector.Select(candidates, batchMaxSize);
@@ -72,8 +69,6 @@ internal sealed class TranslationService(
 			info.MarkViewed(now, resetLearnMeter: update.IsLearned != true);
 		if (update.IsLearned == true)
 			info.MarkLearned(now);
-
-		translations.SetFlags(update.TranslationId, update.IsTranslationFlagged, update.IsTranslationSkipped);
 
 		await unitOfWork.SaveChangesAsync(cancellationToken);
 	}

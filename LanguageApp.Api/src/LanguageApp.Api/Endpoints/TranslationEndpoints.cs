@@ -7,12 +7,10 @@ internal static class TranslationEndpoints {
 		app.MapGet("/api/get-translation-batch", async (
 			ITranslationService translations,
 			string userEmail,
-			string language1Tag,
-			string language2Tag,
 			CancellationToken cancellationToken
 		) => {
 			try {
-				return Results.Ok(await translations.GetTranslationBatchAsync(userEmail, language1Tag, language2Tag, cancellationToken));
+				return Results.Ok(await translations.GetTranslationBatchAsync(userEmail, cancellationToken));
 			}
 			catch (Exception ex) {
 				return Results.BadRequest(new { error = ExceptionDetailsFormatter.Format(ex) });

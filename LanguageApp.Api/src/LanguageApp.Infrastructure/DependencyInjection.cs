@@ -14,7 +14,6 @@ public static class DependencyInjection {
 	public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration) {
 		services.AddScoped<IUnitOfWork>(sp => sp.GetRequiredService<AppDbContext>());
 		services.AddScoped<IUserRepository, UserRepository>();
-		services.AddScoped<ITranslationRepository, TranslationRepository>();
 		services.AddScoped<ILearningInfoRepository, LearningInfoRepository>();
 		return services;
 	}

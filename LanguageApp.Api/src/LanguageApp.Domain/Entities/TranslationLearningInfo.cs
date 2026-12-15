@@ -3,14 +3,11 @@ namespace LanguageApp.Domain.Entities;
 public class TranslationLearningInfo {
 	public int Id { get; set; }
 	public string UserEmail { get; set; } = "";
-	public int TranslationId { get; set; }
 	public string? DictionaryName { get; set; }
+	public int TranslationId { get; set; }
+	public int LearnMeter { get; set; }
 	public DateTimeOffset? LastViewAt { get; set; }
 	public DateTimeOffset? LastLearnAt { get; set; }
-	public DateTimeOffset? FirstLearnAt { get; set; }
-	public DateTimeOffset? SecondLearnAt { get; set; }
-	public DateTimeOffset? ThirdLearnAt { get; set; }
-	public int LearnMeter { get; set; }
 
 	public Translation Translation { get; set; } = null!;
 

@@ -9,6 +9,4 @@ public class TranslationDto {
 	public string? AlternativeForms { get; set; }
 	public string[]? TermTranslationTags { get; set; }
 	public byte[]? TermTranslationAudio { get; set; }
-	public bool? IsTranslationFlagged { get; set; }
-	public bool? IsTranslationSkipped { get; set; }
 }

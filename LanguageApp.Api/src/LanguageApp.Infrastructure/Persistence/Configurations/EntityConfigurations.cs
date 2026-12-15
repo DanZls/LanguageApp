@@ -20,9 +20,9 @@ internal sealed class UserSettingsConfiguration : IEntityTypeConfiguration<UserS
 internal sealed class TranslationConfiguration : IEntityTypeConfiguration<Translation> {
 	public void Configure(EntityTypeBuilder<Translation> builder) {
 		builder.ToTable("Translations");
-		// Language pair filter + FrequencyIndex ordering. Providers may refine it (e.g. a filtered index
-		// restricted to non-skipped rows on SQL Server).
-		builder.HasIndex(translation => new { translation.Language1Tag, translation.Language2Tag, translation.FrequencyIndex });
+		builder.Property(translation => translation.TranslationText).HasColumnName("Translation");
+		// Learning order
+		builder.HasIndex(translation => translation.TranslationId);
 	}
 }
 
@@ -44,7 +44,6 @@ internal sealed class PronunciationConfiguration : IEntityTypeConfiguration<Pron
 			.HasForeignKey<Pronunciation>(p => p.TranslationId)
 			.OnDelete(DeleteBehavior.Cascade);
 		builder.HasIndex(p => p.TranslationId).IsUnique();
-		builder.Property(p => p.LanguageTag).HasMaxLength(10);
 		builder.Property(p => p.Audio).HasColumnName("Pronunciation");
 	}
 }
