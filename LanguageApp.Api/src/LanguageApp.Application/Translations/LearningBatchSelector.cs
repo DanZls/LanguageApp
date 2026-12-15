@@ -30,6 +30,7 @@ public static class LearningBatchSelector {
 			.ToList();
 	}
 
-	private static int BucketOf(int frequencyIndex, int batchMaxSize) =>
-		(int)Math.Floor((double)frequencyIndex / batchMaxSize);
+	// TranslationId starts at 1, so with a batch size of 50 the buckets are 1-50, 51-100, ...
+	private static int BucketOf(int translationId, int batchMaxSize) =>
+		(translationId - 1) / batchMaxSize;
 }

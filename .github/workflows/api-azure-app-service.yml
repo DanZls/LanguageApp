@@ -38,7 +38,6 @@ jobs:
           name: dotnet-app
           path: |
             ./publish
-            !./publish/Resources/**
 
   deploy:
     runs-on: ubuntu-latest
