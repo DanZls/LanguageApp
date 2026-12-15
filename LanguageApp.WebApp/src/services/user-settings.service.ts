@@ -11,7 +11,6 @@ const saveDebounceMs = 400;
 
 @Injectable({ providedIn: 'root' })
 export class UserSettingsService {
-  readonly languages = ['ru', 'de'];
   readonly minBatchSize = 5;
   readonly maxBatchSize = 200;
   readonly minSuccessfulAttempts = 1;
@@ -24,8 +23,9 @@ export class UserSettingsService {
   readonly autoPlayAudio = signal(false);
   readonly audioLoudness = signal(0.8);
   readonly audioLoudnessPercent = computed(() => Math.round(this.audioLoudness() * 100));
-  readonly language1Tag = signal(this.languages[0]);
-  readonly language2Tag = signal(this.languages[1]);
+  // Available dictionaries come from the backend; the selected one is part of the saved settings
+  readonly dictionaries = signal<string[]>([]);
+  readonly dictionaryName = signal('');
   readonly vocabularyBatchSize = signal(50);
   readonly successfulAttemptsToLearn = signal(2);
   readonly daysAfterLastLearn = signal(3);
@@ -52,6 +52,8 @@ export class UserSettingsService {
     effect(() => {
       document.documentElement.setAttribute('data-theme', this.theme());
     });
+
+    void this.loadDictionaries();
 
     effect(() => {
       const userEmail = this.userEmail();
@@ -81,21 +83,12 @@ export class UserSettingsService {
     this.scheduleSave();
   }
 
-  setLanguage1Tag(language1Tag: string): void {
-    if (!this.languages.includes(language1Tag)) {
+  setDictionaryName(dictionaryName: string): void {
+    if (!this.dictionaries().includes(dictionaryName)) {
       return;
     }
 
-    this.language1Tag.set(language1Tag);
-    this.scheduleSave();
-  }
-
-  setLanguage2Tag(language2Tag: string): void {
-    if (!this.languages.includes(language2Tag)) {
-      return;
-    }
-
-    this.language2Tag.set(language2Tag);
+    this.dictionaryName.set(dictionaryName);
     this.scheduleSave();
   }
 
@@ -141,6 +134,14 @@ export class UserSettingsService {
     this.setTheme(this.theme() === 'light' ? 'dark' : 'light');
   }
 
+  private async loadDictionaries(): Promise<void> {
+    try {
+      this.dictionaries.set(await firstValueFrom(this.httpService.getDictionaries()));
+    } catch {
+      // The error is already reported by the http service
+    }
+  }
+
   private async loadSettings(userEmail: string): Promise<void> {
     const versionAtRequest = this.localChangeVersion;
 
@@ -158,12 +159,7 @@ export class UserSettingsService {
   private applySettings(settings: UserSettingsDto): void {
     this.autoPlayAudio.set(settings.autoPlayAudio);
     this.audioLoudness.set(this.normalizeAudioLoudness(settings.audioLoudness));
-    if (this.languages.includes(settings.language1Tag)) {
-      this.language1Tag.set(settings.language1Tag);
-    }
-    if (this.languages.includes(settings.language2Tag)) {
-      this.language2Tag.set(settings.language2Tag);
-    }
+    this.dictionaryName.set(settings.dictionaryName);
     this.vocabularyBatchSize.set(settings.vocabularyBatchSize || this.vocabularyBatchSize());
     this.successfulAttemptsToLearn.set(
       settings.successfulAttemptsToLearn || this.successfulAttemptsToLearn(),
@@ -181,8 +177,7 @@ export class UserSettingsService {
     const settings: UserSettingsDto = {
       autoPlayAudio: this.autoPlayAudio(),
       audioLoudness: this.audioLoudness(),
-      language1Tag: this.language1Tag(),
-      language2Tag: this.language2Tag(),
+      dictionaryName: this.dictionaryName(),
       vocabularyBatchSize: this.vocabularyBatchSize(),
       successfulAttemptsToLearn: this.successfulAttemptsToLearn(),
       daysAfterLastLearn: this.daysAfterLastLearn(),

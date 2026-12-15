@@ -1,7 +1,7 @@
 import { Component, OnInit, inject, signal } from '@angular/core';
 
 import { EMPTY, firstValueFrom, Observable } from 'rxjs';
-import { TranslationBatchItemDto, TranslationDto, TranslationUpdateDto } from '../../models/models';
+import { TranslationBatchItemDto, TranslationUpdateDto } from '../../models/models';
 import { AudioService } from '../../services/audio.service';
 import { TranslationHttpService } from '../../services/http.service';
 import { NotificationService } from '../../services/notification.service';
@@ -21,20 +21,20 @@ export class VocabularyComponent implements OnInit {
   private readonly audioService = inject(AudioService);
   private readonly notificationService = inject(NotificationService);
 
-  private readonly emptyTranslation: TranslationDto = {
+  private readonly emptyTranslation: TranslationBatchItemDto = {
+    dictionaryName: '',
     translationId: 0,
-    translationLearningInfoId: 0,
     term: '',
-    termMeaning: '',
-    termTranslation: '',
-    alternativeForms: null,
-    termTranslationTags: [],
-    termTranslationAudio: null,
-    isTranslationFlagged: false,
-    isTranslationSkipped: false,
+    termWordForms: null,
+    termExample: null,
+    translation: '',
+    translationWordForms: null,
+    translationExample: null,
+    audio: null,
+    lastViewAt: null,
   };
 
-  readonly translation = signal<TranslationDto>(this.emptyTranslation);
+  readonly translation = signal<TranslationBatchItemDto>(this.emptyTranslation);
 
   // Words are served in batches; the batch is walked locally and refilled from the backend when empty
   private readonly batch = new VocabularyBatch();
@@ -82,36 +82,8 @@ export class VocabularyComponent implements OnInit {
     this.isTermVisible.set(true);
   }
 
-  async switchFlagged(): Promise<void> {
-    const isTranslationFlagged = !this.translation().isTranslationFlagged;
-    await firstValueFrom(
-      this.updateTranslation(new TranslationUpdateDto({ isTranslationFlagged }))
-    );
-    // Flagging does not change which word is next; just refresh the current one
-    if (this.currentItem) {
-      this.currentItem.isTranslationFlagged = isTranslationFlagged;
-      this.translation.set({ ...this.currentItem });
-    }
-  }
-
-  switchSkipped(): void {
-    this.isTranslationVisible.set(false);
-    const isTranslationSkipped = !this.translation().isTranslationSkipped;
-    this.updateTranslation(new TranslationUpdateDto({ isTranslationSkipped })).subscribe({
-      next: () => {
-        if (this.currentItem) {
-          this.currentItem.isTranslationSkipped = isTranslationSkipped;
-          if (isTranslationSkipped) {
-            this.batch.remove(this.currentItem);
-          }
-        }
-        this.loadNextTranslation();
-      },
-    });
-  }
-
   hasTranslationAudio(): boolean {
-    return this.audioService.hasAudio(this.translation().termTranslationAudio);
+    return this.audioService.hasAudio(this.translation().audio);
   }
 
   playTranslationAudio(): void {
@@ -121,7 +93,7 @@ export class VocabularyComponent implements OnInit {
     }
 
     this.audioService.playBase64Audio(
-      this.translation().termTranslationAudio,
+      this.translation().audio,
       this.userSettings.audioLoudness(),
     );
   }
@@ -151,11 +123,7 @@ export class VocabularyComponent implements OnInit {
   private async loadBatch(userEmail: string): Promise<boolean> {
     try {
       const items = await firstValueFrom(
-        this.translationHttpService.getTranslationBatch(
-          userEmail,
-          this.userSettings.language1Tag(),
-          this.userSettings.language2Tag(),
-        )
+        this.translationHttpService.getTranslationBatch(userEmail)
       );
       this.batch.replace(items);
       return true;
@@ -172,8 +140,9 @@ export class VocabularyComponent implements OnInit {
   }
 
   private updateTranslation(translationUpdate: TranslationUpdateDto): Observable<void> {
+    translationUpdate.userEmail = this.userSettings.userEmail();
+    translationUpdate.dictionaryName = this.translation().dictionaryName;
     translationUpdate.translationId = this.translation().translationId;
-    translationUpdate.translationLearningInfoId = this.translation().translationLearningInfoId;
     return this.translationHttpService.updateTranslation(translationUpdate);
   }
 }

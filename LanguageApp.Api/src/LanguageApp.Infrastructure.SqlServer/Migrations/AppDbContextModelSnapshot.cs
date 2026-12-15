@@ -22,79 +22,6 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("LanguageApp.Domain.Entities.Pronunciation", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<byte[]>("Audio")
-                        .HasColumnType("varbinary(max)")
-                        .HasColumnName("Pronunciation");
-
-                    b.Property<string>("DictionaryName")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("TranslationId")
-                        .HasColumnType("int");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("TranslationId")
-                        .IsUnique();
-
-                    b.ToTable("Pronunciations", (string)null);
-                });
-
-            modelBuilder.Entity("LanguageApp.Domain.Entities.Translation", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("DictionaryName")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Term")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("TermExample")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("TermMeaning")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("TranslationExample")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int?>("TranslationId")
-                        .HasColumnType("int");
-
-                    b.PrimitiveCollection<string>("TranslationTags")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("TranslationText")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)")
-                        .HasColumnName("Translation");
-
-                    b.Property<string>("TranslationWordForms")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("TranslationId");
-
-                    b.ToTable("Translations", (string)null);
-                });
-
             modelBuilder.Entity("LanguageApp.Domain.Entities.TranslationLearningInfo", b =>
                 {
                     b.Property<int>("Id")
@@ -104,7 +31,9 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<string>("DictionaryName")
-                        .HasColumnType("nvarchar(max)");
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<DateTimeOffset?>("LastLearnAt")
                         .HasColumnType("datetimeoffset");
@@ -125,11 +54,10 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("TranslationId");
+                    b.HasIndex("UserEmail", "DictionaryName", "TranslationId")
+                        .IsUnique();
 
-                    b.HasIndex("UserEmail", "TranslationId");
-
-                    SqlServerIndexBuilderExtensions.IncludeProperties(b.HasIndex("UserEmail", "TranslationId"), new[] { "LastViewAt" });
+                    SqlServerIndexBuilderExtensions.IncludeProperties(b.HasIndex("UserEmail", "DictionaryName", "TranslationId"), new[] { "LearnMeter", "LastViewAt", "LastLearnAt" });
 
                     b.ToTable("TranslationLearningInfoTable", (string)null);
                 });
@@ -151,15 +79,10 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                         .HasColumnType("int")
                         .HasDefaultValue(3);
 
-                    b.Property<string>("Language1Tag")
+                    b.Property<string>("DictionaryName")
                         .IsRequired()
-                        .HasMaxLength(10)
-                        .HasColumnType("nvarchar(10)");
-
-                    b.Property<string>("Language2Tag")
-                        .IsRequired()
-                        .HasMaxLength(10)
-                        .HasColumnType("nvarchar(10)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<int>("SuccessfulAttemptsToLearn")
                         .ValueGeneratedOnAdd()
@@ -174,35 +97,6 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                     b.HasKey("UserEmail");
 
                     b.ToTable("UserSettings", (string)null);
-                });
-
-            modelBuilder.Entity("LanguageApp.Domain.Entities.Pronunciation", b =>
-                {
-                    b.HasOne("LanguageApp.Domain.Entities.Translation", "Translation")
-                        .WithOne("Pronunciation")
-                        .HasForeignKey("LanguageApp.Domain.Entities.Pronunciation", "TranslationId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Translation");
-                });
-
-            modelBuilder.Entity("LanguageApp.Domain.Entities.TranslationLearningInfo", b =>
-                {
-                    b.HasOne("LanguageApp.Domain.Entities.Translation", "Translation")
-                        .WithMany("TranslationLearningInfos")
-                        .HasForeignKey("TranslationId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Translation");
-                });
-
-            modelBuilder.Entity("LanguageApp.Domain.Entities.Translation", b =>
-                {
-                    b.Navigation("Pronunciation");
-
-                    b.Navigation("TranslationLearningInfos");
                 });
 #pragma warning restore 612, 618
         }

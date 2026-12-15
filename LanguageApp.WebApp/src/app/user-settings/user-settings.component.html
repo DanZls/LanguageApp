@@ -103,29 +103,16 @@
           />
         </label>
 
-      <div class="field-pair">
-          <label class="field">
-            <span class="field__label">Language 1</span>
-            <select [value]="userSettings.language1Tag()" (change)="setLanguage1Tag($event)">
-              @for (language of userSettings.languages; track language) {
-                <option [value]="language" [selected]="language === userSettings.language1Tag()">
-                  {{ language }}
-                </option>
-              }
-            </select>
-          </label>
-
-          <label class="field">
-            <span class="field__label">Language 2</span>
-            <select [value]="userSettings.language2Tag()" (change)="setLanguage2Tag($event)">
-              @for (language of userSettings.languages; track language) {
-                <option [value]="language" [selected]="language === userSettings.language2Tag()">
-                  {{ language }}
-                </option>
-              }
-            </select>
-          </label>
-        </div>
+        <label class="field">
+          <span class="field__label">Dictionary</span>
+          <select [value]="userSettings.dictionaryName()" (change)="setDictionaryName($event)">
+            @for (dictionary of userSettings.dictionaries(); track dictionary) {
+              <option [value]="dictionary" [selected]="dictionary === userSettings.dictionaryName()">
+                {{ dictionary }}
+              </option>
+            }
+          </select>
+        </label>
       </section>
 
       <section class="settings-section">

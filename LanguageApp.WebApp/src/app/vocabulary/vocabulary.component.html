@@ -16,10 +16,10 @@
       </div>
 
       <div class="field">
-        <span class="field__label">Meaning</span>
+        <span class="field__label">Example</span>
         <p class="field__value">
           @if(isTermVisible()) {
-            {{ translation().termMeaning }}
+            {{ translation().termExample }}
           }
           @else {
             {{ "..." }}
@@ -29,33 +29,31 @@
 
       <div class="field field--translation">
         <span class="field__label">Translation</span>
-          <p class="field__value field__value--accent">
-            @if (isTranslationVisible()) {
-              {{ translation().termTranslation }}
-            }
-            @else {
-              {{ "..." }}
-            }
+        <p class="field__value field__value--accent">
+          @if (isTranslationVisible()) {
+            {{ translation().translation }}
+          }
+          @else {
+            {{ "..." }}
+          }
         </p>
-        @if (isTranslationVisible() && translation().alternativeForms) {
+        @if (isTranslationVisible() && (translation().termWordForms || translation().translationWordForms)) {
           <p class="field__value field__value--secondary">
-            {{ translation().alternativeForms }}
+            {{ translation().termWordForms || translation().translationWordForms }}
           </p>
         }
       </div>
 
       <div class="field">
-        <span class="field__label">Tags</span>
-        <div class="tags">
+        <span class="field__label">Translation example</span>
+        <p class="field__value">
           @if (isTranslationVisible()) {
-            @for (tag of translation().termTranslationTags ?? []; track tag) {
-              <span class="tag">{{ tag }}</span>
-            }
+            {{ translation().translationExample }}
           }
           @else {
-            <span class="tag">...</span>
+            {{ "..." }}
           }
-        </div>
+        </p>
       </div>
     </div>
 
@@ -76,16 +74,8 @@
         </div>
         <button class="action" type="button" (click)="playTranslationAudio()" [disabled]="!hasTranslationAudio()">
           <span class="material-symbols-outlined">volume_up</span>
-          Play translation audio
+          Play audio
         </button>
-        <div class="actions-panel__row">
-          <button class="action action--ghost" type="button" (click)="switchFlagged()">
-            {{translation().isTranslationFlagged ? "Remove flag" : "Flag"}}
-          </button>
-          <button class="action action--ghost" type="button" (click)="switchSkipped()">
-            {{translation().isTranslationSkipped ? "Remove skip" : "Skip"}}
-          </button>
-        </div>
       }
     </div>
   </div>

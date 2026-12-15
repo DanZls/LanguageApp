@@ -20,13 +20,13 @@ public static class LearningBatchSelector {
 		if (learned.Count != 0) {
 			selected = learned;
 		} else {
-			int firstBucket = BucketOf(candidates[0].FrequencyIndex, batchMaxSize);
-			selected = candidates.Where(c => BucketOf(c.FrequencyIndex, batchMaxSize) == firstBucket).ToList();
+			int firstBucket = BucketOf(candidates[0].TranslationId, batchMaxSize);
+			selected = candidates.Where(c => BucketOf(c.TranslationId, batchMaxSize) == firstBucket).ToList();
 		}
 
 		return selected
 			.OrderBy(c => c.LastViewAt)
-			.ThenBy(c => c.FrequencyIndex)
+			.ThenBy(c => c.TranslationId)
 			.ToList();
 	}
 

@@ -19,15 +19,8 @@ export class TranslationHttpService {
   }
 
 
-  getTranslationBatch(
-    userEmail: string,
-    language1Tag: string,
-    language2Tag: string,
-  ): Observable<TranslationBatchItemDto[]> {
-    const params = new HttpParams()
-      .set('userEmail', userEmail)
-      .set('language1Tag', language1Tag)
-      .set('language2Tag', language2Tag);
+  getTranslationBatch(userEmail: string): Observable<TranslationBatchItemDto[]> {
+    const params = new HttpParams().set('userEmail', userEmail);
     return this.http
       .get<TranslationBatchItemDto[]>(`${this.backendUrl}/api/get-translation-batch`, { params })
       .pipe(catchError((errorResponse: HttpErrorResponse) => this.handleHttpError(errorResponse)));
@@ -37,6 +30,13 @@ export class TranslationHttpService {
   updateTranslation(translationUpdate: TranslationUpdateDto): Observable<void> {
     return this.http
       .patch<void>(`${this.backendUrl}/api/update-translation`, translationUpdate)
+      .pipe(catchError((errorResponse: HttpErrorResponse) => this.handleHttpError(errorResponse)));
+  }
+
+
+  getDictionaries(): Observable<string[]> {
+    return this.http
+      .get<string[]>(`${this.backendUrl}/api/dictionaries`)
       .pipe(catchError((errorResponse: HttpErrorResponse) => this.handleHttpError(errorResponse)));
   }
 

@@ -3,8 +3,7 @@ namespace LanguageApp.Application.Users;
 public record UserSettingsDto(
 	bool AutoPlayAudio,
 	double AudioLoudness,
-	string Language1Tag,
-	string Language2Tag,
+	string DictionaryName,
 	int VocabularyBatchSize,
 	int SuccessfulAttemptsToLearn,
 	int DaysAfterLastLearn

@@ -34,18 +34,11 @@ export class UserSettingsComponent {
     this.notificationService.info(autoPlayAudio ? 'Auto-play enabled.' : 'Auto-play disabled.', 1800);
   }
 
-  setLanguage1Tag(event: Event): void {
-    const language1Tag = (event.target as HTMLSelectElement).value;
+  setDictionaryName(event: Event): void {
+    const dictionaryName = (event.target as HTMLSelectElement).value;
 
-    this.userSettings.setLanguage1Tag(language1Tag);
-    this.notificationService.info('Primary language updated.', 1800);
-  }
-
-  setLanguage2Tag(event: Event): void {
-    const language2Tag = (event.target as HTMLSelectElement).value;
-
-    this.userSettings.setLanguage2Tag(language2Tag);
-    this.notificationService.info('Learning language updated.', 1800);
+    this.userSettings.setDictionaryName(dictionaryName);
+    this.notificationService.info('Dictionary updated.', 1800);
   }
 
   setVocabularyBatchSize(event: Event): void {

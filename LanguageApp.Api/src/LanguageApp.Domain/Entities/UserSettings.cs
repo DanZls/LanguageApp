@@ -13,11 +13,11 @@ public class UserSettings {
 
 	// One settings row per user, keyed by the user's email
 	public string UserEmail { get; set; } = "";
+	// Name of a dictionary file in Resources/Dictionaries (without extension)
+	public string DictionaryName { get; set; } = "";
 
 	public bool AutoPlayAudio { get; set; }
 	public double AudioLoudness { get; set; } = 0.8;
-	public string Language1Tag { get; set; } = "ru";
-	public string Language2Tag { get; set; } = "de";
 	public int VocabularyBatchSize { get; set; } = DefaultVocabularyBatchSize;
 	public int SuccessfulAttemptsToLearn { get; set; } = DefaultSuccessfulAttemptsToLearn;
 	public int DaysAfterLastLearn { get; set; } = DefaultDaysAfterLastLearn;

@@ -38,7 +38,7 @@ export class VocabularyBatch {
 
   private sort(): void {
     this.items.sort(
-      (a, b) => this.viewTime(a) - this.viewTime(b) || a.frequencyIndex - b.frequencyIndex,
+      (a, b) => this.viewTime(a) - this.viewTime(b) || a.translationId - b.translationId,
     );
   }
 

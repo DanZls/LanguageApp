@@ -9,41 +9,20 @@ internal sealed class UserSettingsConfiguration : IEntityTypeConfiguration<UserS
 		builder.ToTable("UserSettings");
 		builder.HasKey(s => s.UserEmail);
 		builder.Property(s => s.UserEmail).HasMaxLength(256);
-		builder.Property(s => s.Language1Tag).HasMaxLength(10);
-		builder.Property(s => s.Language2Tag).HasMaxLength(10);
+		builder.Property(s => s.DictionaryName).HasMaxLength(100);
 		builder.Property(s => s.VocabularyBatchSize).HasDefaultValue(UserSettings.DefaultVocabularyBatchSize);
 		builder.Property(s => s.SuccessfulAttemptsToLearn).HasDefaultValue(UserSettings.DefaultSuccessfulAttemptsToLearn);
 		builder.Property(s => s.DaysAfterLastLearn).HasDefaultValue(UserSettings.DefaultDaysAfterLastLearn);
 	}
 }
 
-internal sealed class TranslationConfiguration : IEntityTypeConfiguration<Translation> {
-	public void Configure(EntityTypeBuilder<Translation> builder) {
-		builder.ToTable("Translations");
-		builder.Property(translation => translation.TranslationText).HasColumnName("Translation");
-		// Learning order
-		builder.HasIndex(translation => translation.TranslationId);
-	}
-}
-
 internal sealed class TranslationLearningInfoConfiguration : IEntityTypeConfiguration<TranslationLearningInfo> {
 	public void Configure(EntityTypeBuilder<TranslationLearningInfo> builder) {
 		builder.ToTable("TranslationLearningInfoTable");
-		// User lookup + join to Translation. Providers may refine it (e.g. included date columns on SQL Server).
 		builder.Property(info => info.UserEmail).HasMaxLength(256);
-		builder.HasIndex(info => new { info.UserEmail, info.TranslationId });
-	}
-}
-
-internal sealed class PronunciationConfiguration : IEntityTypeConfiguration<Pronunciation> {
-	public void Configure(EntityTypeBuilder<Pronunciation> builder) {
-		builder.ToTable("Pronunciations");
-		// 1:1 with Translation; the audio column is named "Pronunciation" (a property can't share its type's name)
-		builder.HasOne(p => p.Translation)
-			.WithOne(translation => translation.Pronunciation)
-			.HasForeignKey<Pronunciation>(p => p.TranslationId)
-			.OnDelete(DeleteBehavior.Cascade);
-		builder.HasIndex(p => p.TranslationId).IsUnique();
-		builder.Property(p => p.Audio).HasColumnName("Pronunciation");
+		builder.Property(info => info.DictionaryName).HasMaxLength(100);
+		// One progress row per user and dictionary entry; also serves the "all progress of a user in a dictionary" lookup.
+		// Providers may refine it (e.g. included columns on SQL Server).
+		builder.HasIndex(info => new { info.UserEmail, info.DictionaryName, info.TranslationId }).IsUnique();
 	}
 }

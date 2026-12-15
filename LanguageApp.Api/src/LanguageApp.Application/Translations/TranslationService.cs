@@ -6,6 +6,7 @@ namespace LanguageApp.Application.Translations;
 internal sealed class TranslationService(
 	IUserRepository users,
 	ILearningInfoRepository learningInfos,
+	IDictionaryCatalog dictionaries,
 	IUnitOfWork unitOfWork,
 	TimeProvider timeProvider
 ) : ITranslationService {
@@ -16,9 +17,11 @@ internal sealed class TranslationService(
 		string userEmail,
 		CancellationToken cancellationToken = default
 	) {
-		// Users without a saved row (or unknown emails) get defaults
-		UserSettings settings = await users.GetSettingsByEmailAsync(userEmail, cancellationToken)
-			?? new UserSettings();
+		// A user without a settings row is added with default settings
+		UserSettings settings = await users.GetOrCreateSettingsAsync(userEmail, DictionaryNames.Default(dictionaries), cancellationToken);
+		string dictionaryName = DictionaryNames.Resolve(dictionaries, settings.DictionaryName);
+		IReadOnlyList<DictionaryEntry> entries = dictionaries.GetEntries(dictionaryName) ?? [];
+
 		int batchMaxSize = settings.VocabularyBatchSize > 0
 			? settings.VocabularyBatchSize
 			: UserSettings.DefaultVocabularyBatchSize;
@@ -34,40 +37,72 @@ internal sealed class TranslationService(
 		DateTimeOffset now = timeProvider.GetLocalNow();
 		DateTimeOffset lastLearnCutoff = new(now.Date.AddDays(-(daysAfterLastLearn - 1)), now.Offset);
 
-		IReadOnlyList<LearningCandidate> candidates = await learningInfos.GetDueCandidatesAsync(
-			new DueLearningQuery(userEmail, successfulAttemptsToLearn, lastLearnCutoff, batchMaxSize),
-			cancellationToken);
+		Dictionary<int, LearningProgress> progress = await learningInfos.GetProgressAsync(userEmail, dictionaryName, cancellationToken);
+
+		// The lowest-frequency due entries; an entry without a progress row was never seen, so it is due
+		List<LearningCandidate> candidates = [];
+		foreach (DictionaryEntry entry in entries) {
+			if (candidates.Count >= batchMaxSize)
+				break;
+
+			if (!progress.TryGetValue(entry.TranslationId, out LearningProgress? p)) {
+				candidates.Add(new LearningCandidate(entry.TranslationId, null, null));
+			} else if (p.LearnMeter < successfulAttemptsToLearn && (p.LastLearnAt == null || p.LastLearnAt < lastLearnCutoff)) {
+				candidates.Add(new LearningCandidate(entry.TranslationId, p.LastViewAt, p.LastLearnAt));
+			}
+		}
 
 		List<LearningCandidate> bucket = LearningBatchSelector.Select(candidates, batchMaxSize);
-		if (bucket.Count == 0)
-			return [];
 
-		Dictionary<int, TranslationBatchItemDto> dtoById = (await learningInfos
-			.GetBatchItemsAsync(bucket.Select(c => c.Id).ToList(), cancellationToken))
-			.ToDictionary(dto => dto.TranslationLearningInfoId);
-
-		List<TranslationBatchItemDto> result = [];
+		Dictionary<int, DictionaryEntry> entryById = entries.ToDictionary(e => e.TranslationId);
+		List<TranslationBatchItemDto> result = new(bucket.Count);
 		foreach (LearningCandidate item in bucket) {
-			// The row can disappear between the two queries (e.g. a concurrent write); skip it then
-			if (!dtoById.TryGetValue(item.Id, out TranslationBatchItemDto? dto))
-				continue;
-
-			dto.FrequencyIndex = item.FrequencyIndex;
-			dto.LastViewAt = item.LastViewAt;
-			result.Add(dto);
+			DictionaryEntry entry = entryById[item.TranslationId];
+			result.Add(new TranslationBatchItemDto {
+				DictionaryName = dictionaryName,
+				TranslationId = entry.TranslationId,
+				Term = entry.Term,
+				TermWordForms = entry.TermWordForms,
+				TermExample = entry.TermExample,
+				Translation = entry.Translation,
+				TranslationWordForms = entry.TranslationWordForms,
+				TranslationExample = entry.TranslationExample,
+				Audio = dictionaries.GetPronunciation(dictionaryName, entry.TranslationId),
+				LastViewAt = item.LastViewAt,
+			});
 		}
 		return result;
 	}
 
 
 	public async Task UpdateTranslationAsync(TranslationUpdateDto update, CancellationToken cancellationToken = default) {
-		TranslationLearningInfo info = await learningInfos.FindAsync(update.TranslationLearningInfoId, update.TranslationId, cancellationToken)
-			?? throw new InvalidOperationException("Translation learning info not found.");
+		if (string.IsNullOrWhiteSpace(update.UserEmail))
+			throw new ArgumentException("User email is required.");
+		IReadOnlyList<DictionaryEntry> entries = dictionaries.GetEntries(update.DictionaryName)
+			?? throw new ArgumentException($"Unknown dictionary '{update.DictionaryName}'.");
+		if (!entries.Any(e => e.TranslationId == update.TranslationId))
+			throw new ArgumentException($"Translation {update.TranslationId} is not in dictionary '{update.DictionaryName}'.");
+
+		// A user without a settings row is added with default settings
+		await users.GetOrCreateSettingsAsync(update.UserEmail, DictionaryNames.Default(dictionaries), cancellationToken);
+
+		bool isViewed = update.IsViewed != null;
+		bool isLearned = update.IsLearned == true;
+		if (!isViewed && !isLearned)
+			return;
+
+		// The progress row is created the first time the entry is viewed or learned
+		TranslationLearningInfo info = await learningInfos.FindAsync(update.UserEmail, update.DictionaryName, update.TranslationId, cancellationToken)
+			?? learningInfos.Add(new TranslationLearningInfo {
+				UserEmail = update.UserEmail,
+				DictionaryName = update.DictionaryName,
+				TranslationId = update.TranslationId,
+			});
 
 		DateTimeOffset now = timeProvider.GetLocalNow();
-		if (update.IsViewed != null)
-			info.MarkViewed(now, resetLearnMeter: update.IsLearned != true);
-		if (update.IsLearned == true)
+		if (isViewed)
+			info.MarkViewed(now, resetLearnMeter: !isLearned);
+		if (isLearned)
 			info.MarkLearned(now);
 
 		await unitOfWork.SaveChangesAsync(cancellationToken);

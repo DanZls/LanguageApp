@@ -10,9 +10,9 @@ internal sealed class SqlServerModelCustomizer(ModelCustomizerDependencies depen
 	public override void Customize(ModelBuilder modelBuilder, DbContext context) {
 		base.Customize(modelBuilder, context);
 
-		// Date columns included to avoid key lookups
+		// Progress columns included so loading a user's progress never needs key lookups
 		modelBuilder.Entity<TranslationLearningInfo>()
-			.HasIndex(info => new { info.UserEmail, info.TranslationId })
-			.IncludeProperties(info => new { info.LastViewAt });
+			.HasIndex(info => new { info.UserEmail, info.DictionaryName, info.TranslationId })
+			.IncludeProperties(info => new { info.LearnMeter, info.LastViewAt, info.LastLearnAt });
 	}
 }

@@ -13,6 +13,15 @@ internal static class UserEndpoints {
 			}
 		});
 
+		app.MapGet("/api/dictionaries", (IUserSettingsService settings) => {
+			try {
+				return Results.Ok(settings.GetDictionaryNames());
+			}
+			catch (Exception ex) {
+				return Results.BadRequest(new { error = ExceptionDetailsFormatter.Format(ex) });
+			}
+		});
+
 		app.MapPut("/api/user-settings", async (
 			IUserSettingsService settings,
 			string userEmail,

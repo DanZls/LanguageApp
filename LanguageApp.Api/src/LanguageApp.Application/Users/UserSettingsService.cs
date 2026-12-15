@@ -1,31 +1,31 @@
 using LanguageApp.Application.Abstractions;
+using LanguageApp.Application.Translations;
 using LanguageApp.Domain.Entities;
 
 namespace LanguageApp.Application.Users;
 
 public interface IUserSettingsService {
 	Task<UserSettingsDto> GetAsync(string userEmail, CancellationToken cancellationToken = default);
+	IReadOnlyList<string> GetDictionaryNames();
 	Task<UserSettingsDto> SaveAsync(string userEmail, UserSettingsDto dto, CancellationToken cancellationToken = default);
 }
 
-internal sealed class UserSettingsService(IUserRepository users, IUnitOfWork unitOfWork) : IUserSettingsService {
-	private static readonly string[] AllowedLanguages = ["ru", "de"];
+internal sealed class UserSettingsService(IUserRepository users, IDictionaryCatalog dictionaries, IUnitOfWork unitOfWork) : IUserSettingsService {
+	public IReadOnlyList<string> GetDictionaryNames() => dictionaries.DictionaryNames;
 
 	public async Task<UserSettingsDto> GetAsync(string userEmail, CancellationToken cancellationToken = default) {
-		UserSettings? settings = await users.GetSettingsByEmailAsync(userEmail, cancellationToken);
-		// Users without a saved row (or unknown emails) get defaults
-		return ToDto(settings ?? new UserSettings());
+		// A user without a settings row is added with default settings
+		UserSettings settings = await users.GetOrCreateSettingsAsync(userEmail, DictionaryNames.Default(dictionaries), cancellationToken);
+		return ToDto(settings);
 	}
 
 	public async Task<UserSettingsDto> SaveAsync(string userEmail, UserSettingsDto dto, CancellationToken cancellationToken = default) {
 		Validate(dto);
 
-		UserSettings settings = await users.FindSettingsAsync(userEmail, cancellationToken)
-			?? users.Add(new UserSettings { UserEmail = userEmail });
+		UserSettings settings = await users.GetOrCreateSettingsAsync(userEmail, DictionaryNames.Default(dictionaries), cancellationToken);
 		settings.AutoPlayAudio = dto.AutoPlayAudio;
 		settings.AudioLoudness = Math.Clamp(dto.AudioLoudness, 0, 1);
-		settings.Language1Tag = dto.Language1Tag;
-		settings.Language2Tag = dto.Language2Tag;
+		settings.DictionaryName = dto.DictionaryName;
 		settings.VocabularyBatchSize = dto.VocabularyBatchSize;
 		settings.SuccessfulAttemptsToLearn = dto.SuccessfulAttemptsToLearn;
 		settings.DaysAfterLastLearn = dto.DaysAfterLastLearn;
@@ -33,9 +33,9 @@ internal sealed class UserSettingsService(IUserRepository users, IUnitOfWork uni
 		return ToDto(settings);
 	}
 
-	private static void Validate(UserSettingsDto dto) {
-		if (!AllowedLanguages.Contains(dto.Language1Tag) || !AllowedLanguages.Contains(dto.Language2Tag))
-			throw new ArgumentException("Unsupported language tag.");
+	private void Validate(UserSettingsDto dto) {
+		if (!dictionaries.DictionaryNames.Contains(dto.DictionaryName))
+			throw new ArgumentException("Unknown dictionary.");
 		if (dto.VocabularyBatchSize is < UserSettings.MinVocabularyBatchSize or > UserSettings.MaxVocabularyBatchSize)
 			throw new ArgumentException(
 				$"Batch size must be between {UserSettings.MinVocabularyBatchSize} and {UserSettings.MaxVocabularyBatchSize}.");
@@ -49,7 +49,7 @@ internal sealed class UserSettingsService(IUserRepository users, IUnitOfWork uni
 			throw new ArgumentException("Invalid audio loudness.");
 	}
 
-	private static UserSettingsDto ToDto(UserSettings s) =>
-		new(s.AutoPlayAudio, s.AudioLoudness, s.Language1Tag, s.Language2Tag, s.VocabularyBatchSize,
+	private UserSettingsDto ToDto(UserSettings s) =>
+		new(s.AutoPlayAudio, s.AudioLoudness, DictionaryNames.Resolve(dictionaries, s.DictionaryName), s.VocabularyBatchSize,
 			s.SuccessfulAttemptsToLearn, s.DaysAfterLastLearn);
 }

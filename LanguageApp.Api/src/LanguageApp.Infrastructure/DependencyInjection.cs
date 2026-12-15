@@ -1,5 +1,6 @@
 using LanguageApp.Application.Abstractions;
 using LanguageApp.Infrastructure.Persistence;
+using LanguageApp.Infrastructure.Resources;
 using LanguageApp.Infrastructure.Persistence.Repositories;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -13,6 +14,7 @@ public static class DependencyInjection {
 	/// </summary>
 	public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration) {
 		services.AddScoped<IUnitOfWork>(sp => sp.GetRequiredService<AppDbContext>());
+		services.AddSingleton<IDictionaryCatalog, DictionaryCatalog>();
 		services.AddScoped<IUserRepository, UserRepository>();
 		services.AddScoped<ILearningInfoRepository, LearningInfoRepository>();
 		return services;

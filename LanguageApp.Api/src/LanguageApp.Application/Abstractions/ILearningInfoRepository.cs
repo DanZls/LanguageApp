@@ -1,28 +1,22 @@
-using LanguageApp.Application.Translations;
 using LanguageApp.Domain.Entities;
 
 namespace LanguageApp.Application.Abstractions;
 
 public interface ILearningInfoRepository {
-	/// <summary>The lowest-frequency translations still due for the user, without their audio.</summary>
-	Task<IReadOnlyList<LearningCandidate>> GetDueCandidatesAsync(DueLearningQuery query, CancellationToken cancellationToken = default);
+	/// <summary>Read-only progress of the user in a dictionary, keyed by TranslationId. Entries never seen have no row.</summary>
+	Task<Dictionary<int, LearningProgress>> GetProgressAsync(string userEmail, string dictionaryName, CancellationToken cancellationToken = default);
 
-	Task<List<TranslationBatchItemDto>> GetBatchItemsAsync(IReadOnlyCollection<int> learningInfoIds, CancellationToken cancellationToken = default);
+	/// <summary>Tracked entity, or null when the entry was never viewed or learned by the user.</summary>
+	Task<TranslationLearningInfo?> FindAsync(string userEmail, string dictionaryName, int translationId, CancellationToken cancellationToken = default);
 
-	/// <summary>Tracked entity, or null when the id/translation pair does not exist.</summary>
-	Task<TranslationLearningInfo?> FindAsync(int learningInfoId, int translationId, CancellationToken cancellationToken = default);
+	TranslationLearningInfo Add(TranslationLearningInfo info);
 }
 
-public sealed record DueLearningQuery(
-	string UserEmail,
-	int SuccessfulAttemptsToLearn,
-	DateTimeOffset LastLearnCutoff,
-	int MaxCount
-);
+public sealed record LearningProgress(int LearnMeter, DateTimeOffset? LastViewAt, DateTimeOffset? LastLearnAt);
 
+/// <summary>A due entry: its frequency rank is its TranslationId.</summary>
 public sealed record LearningCandidate(
-	int Id,
+	int TranslationId,
 	DateTimeOffset? LastViewAt,
-	DateTimeOffset? LastLearnAt,
-	int FrequencyIndex
+	DateTimeOffset? LastLearnAt
 );
