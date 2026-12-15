@@ -20,9 +20,8 @@ internal sealed class UserSettingsService(IUserRepository users, IUnitOfWork uni
 	public async Task<UserSettingsDto> SaveAsync(string userEmail, UserSettingsDto dto, CancellationToken cancellationToken = default) {
 		Validate(dto);
 
-		User user = await users.GetByEmailWithSettingsAsync(userEmail, cancellationToken)
-			?? users.Add(new User { Email = userEmail });
-		UserSettings settings = user.Settings ??= new UserSettings();
+		UserSettings settings = await users.FindSettingsAsync(userEmail, cancellationToken)
+			?? users.Add(new UserSettings { UserEmail = userEmail });
 		settings.AutoPlayAudio = dto.AutoPlayAudio;
 		settings.AudioLoudness = Math.Clamp(dto.AudioLoudness, 0, 1);
 		settings.Language1Tag = dto.Language1Tag;

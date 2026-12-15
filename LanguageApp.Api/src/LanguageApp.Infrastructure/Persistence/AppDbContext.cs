@@ -9,7 +9,6 @@ namespace LanguageApp.Infrastructure.Persistence;
 /// belong to the provider projects, e.g. LanguageApp.Infrastructure.SqlServer.
 /// </summary>
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options), IUnitOfWork {
-	public DbSet<User> Users => Set<User>();
 	public DbSet<UserSettings> UserSettings => Set<UserSettings>();
 	public DbSet<Translation> Translations => Set<Translation>();
 	public DbSet<TranslationLearningInfo> TranslationLearningInfos => Set<TranslationLearningInfo>();

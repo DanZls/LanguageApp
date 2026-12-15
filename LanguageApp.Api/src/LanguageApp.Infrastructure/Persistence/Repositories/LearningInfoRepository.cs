@@ -15,7 +15,7 @@ internal sealed class LearningInfoRepository(AppDbContext db) : ILearningInfoRep
 			.AsNoTracking()
 			.Where(info => info.LearnMeter < query.SuccessfulAttemptsToLearn)
 			.Where(info => info.LastLearnAt == null || info.LastLearnAt < query.LastLearnCutoff)
-			.Where(info => info.User.Email == query.UserEmail)
+			.Where(info => info.UserEmail == query.UserEmail)
 			.Where(info => info.Translation.Language1Tag == query.Language1Tag)
 			.Where(info => info.Translation.Language2Tag == query.Language2Tag)
 			.Where(info => !info.Translation.IsSkipped)

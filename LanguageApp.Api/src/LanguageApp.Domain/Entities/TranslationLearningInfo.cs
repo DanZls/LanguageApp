@@ -2,7 +2,7 @@ namespace LanguageApp.Domain.Entities;
 
 public class TranslationLearningInfo {
 	public int Id { get; set; }
-	public int UserId { get; set; }
+	public string UserEmail { get; set; } = "";
 	public int TranslationId { get; set; }
 	public string? DictionaryName { get; set; }
 	public DateTimeOffset? LastViewAt { get; set; }
@@ -12,7 +12,6 @@ public class TranslationLearningInfo {
 	public DateTimeOffset? ThirdLearnAt { get; set; }
 	public int LearnMeter { get; set; }
 
-	public User User { get; set; } = null!;
 	public Translation Translation { get; set; } = null!;
 
 	/// <summary>Records that the user saw the translation. Unless it was also learned, the streak restarts.</summary>

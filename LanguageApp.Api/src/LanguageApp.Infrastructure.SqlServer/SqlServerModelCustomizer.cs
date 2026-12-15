@@ -17,7 +17,7 @@ internal sealed class SqlServerModelCustomizer(ModelCustomizerDependencies depen
 
 		// Date columns included to avoid key lookups
 		modelBuilder.Entity<TranslationLearningInfo>()
-			.HasIndex(info => new { info.UserId, info.TranslationId })
+			.HasIndex(info => new { info.UserEmail, info.TranslationId })
 			.IncludeProperties(info => new { info.FirstLearnAt, info.SecondLearnAt, info.ThirdLearnAt, info.LastViewAt });
 	}
 }

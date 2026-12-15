@@ -11,9 +11,8 @@ public class UserSettings {
 	public const int MinDaysAfterLastLearn = 1;
 	public const int MaxDaysAfterLastLearn = 365;
 
-	// Shared primary key: one settings row per user
-	public int UserId { get; set; }
-	public User User { get; set; } = null!;
+	// One settings row per user, keyed by the user's email
+	public string UserEmail { get; set; } = "";
 
 	public bool AutoPlayAudio { get; set; }
 	public double AudioLoudness { get; set; } = 0.8;

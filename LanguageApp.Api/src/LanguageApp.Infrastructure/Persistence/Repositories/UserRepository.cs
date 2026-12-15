@@ -5,15 +5,13 @@ using Microsoft.EntityFrameworkCore;
 namespace LanguageApp.Infrastructure.Persistence.Repositories;
 
 internal sealed class UserRepository(AppDbContext db) : IUserRepository {
-	public Task<User?> GetByEmailWithSettingsAsync(string email, CancellationToken cancellationToken = default) =>
-		db.Users
-			.Include(user => user.Settings)
-			.FirstOrDefaultAsync(user => user.Email == email, cancellationToken);
+	public Task<UserSettings?> FindSettingsAsync(string userEmail, CancellationToken cancellationToken = default) =>
+		db.UserSettings.FirstOrDefaultAsync(settings => settings.UserEmail == userEmail, cancellationToken);
 
-	public Task<UserSettings?> GetSettingsByEmailAsync(string email, CancellationToken cancellationToken = default) =>
+	public Task<UserSettings?> GetSettingsByEmailAsync(string userEmail, CancellationToken cancellationToken = default) =>
 		db.UserSettings
 			.AsNoTracking()
-			.FirstOrDefaultAsync(settings => settings.User.Email == email, cancellationToken);
+			.FirstOrDefaultAsync(settings => settings.UserEmail == userEmail, cancellationToken);
 
-	public User Add(User user) => db.Users.Add(user).Entity;
+	public UserSettings Add(UserSettings settings) => db.UserSettings.Add(settings).Entity;
 }

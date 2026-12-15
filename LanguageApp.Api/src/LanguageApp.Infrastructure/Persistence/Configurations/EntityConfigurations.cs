@@ -4,21 +4,11 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace LanguageApp.Infrastructure.Persistence.Configurations;
 
-internal sealed class UserConfiguration : IEntityTypeConfiguration<User> {
-	public void Configure(EntityTypeBuilder<User> builder) {
-		builder.ToTable("Users");
-		builder.HasIndex(user => user.Email).IsUnique();
-	}
-}
-
 internal sealed class UserSettingsConfiguration : IEntityTypeConfiguration<UserSettings> {
 	public void Configure(EntityTypeBuilder<UserSettings> builder) {
 		builder.ToTable("UserSettings");
-		builder.HasKey(s => s.UserId);
-		builder.HasOne(s => s.User)
-			.WithOne(user => user.Settings)
-			.HasForeignKey<UserSettings>(s => s.UserId)
-			.OnDelete(DeleteBehavior.Cascade);
+		builder.HasKey(s => s.UserEmail);
+		builder.Property(s => s.UserEmail).HasMaxLength(256);
 		builder.Property(s => s.Language1Tag).HasMaxLength(10);
 		builder.Property(s => s.Language2Tag).HasMaxLength(10);
 		builder.Property(s => s.VocabularyBatchSize).HasDefaultValue(UserSettings.DefaultVocabularyBatchSize);
@@ -40,7 +30,8 @@ internal sealed class TranslationLearningInfoConfiguration : IEntityTypeConfigur
 	public void Configure(EntityTypeBuilder<TranslationLearningInfo> builder) {
 		builder.ToTable("TranslationLearningInfoTable");
 		// User lookup + join to Translation. Providers may refine it (e.g. included date columns on SQL Server).
-		builder.HasIndex(info => new { info.UserId, info.TranslationId });
+		builder.Property(info => info.UserEmail).HasMaxLength(256);
+		builder.HasIndex(info => new { info.UserEmail, info.TranslationId });
 	}
 }
 
