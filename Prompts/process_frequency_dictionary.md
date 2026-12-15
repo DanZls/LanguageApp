@@ -23,6 +23,7 @@ Sort the aggregated words in descending frequency order
 Save results to [D:\git\LanguageApp\Resources.v3\3.german_freq_dict.Aggregated.csv]
 
 
+
 # 3. Filter out useless for learning words
 Search the dictionary for words not useful in a language learning app:
 - rude
@@ -34,3 +35,41 @@ Copy all the others to [D:\git\LanguageApp\Resources.v3\3.german_freq_dict.Filte
 
 Work in small batches of 500 lines with subagents
 After processing each batch, run another subagent to review the results for mistakes
+
+
+
+# 4. Add examples, word forms, articles
+Copy the words to [D:\git\LanguageApp\Resources.v3\4.german_freq_dict.Examples.WordForms.Articles.csv]
+Add additional columns:
+1. "WordForms" (list, can be empty)
+ - for nouns, add its plural form, if it is widely used (i.e. "die Bahnen")
+ - for verbs, add their present perfect forms
+2. "Example"
+ - add an example sentence that allows to understand how words are used, their prepositions and declension
+ - assume the most used in everyday language sence of a word
+ - good examples: "sich trennen"->"Sie hat sich von ihm getrennt.", "passen"->"Die Shuhe passen zu deinem Kleid."
+
+Work in small batches of 500 lines with subagents
+After processing each batch, run another subagent to review the results for mistakes
+
+
+
+# 5. Add translations
+Copy the words to [D:\git\LanguageApp\Resources.v3\5.german_freq_dict.GermanRussian.csv]
+Add tranlslations to target [Russian] language
+Add additional columns:
+1. "Translation" 
+ - add the most relevant translation in target language taking into account the word and the example
+ - the translation must be for a single meaning and consist of a single word (phrase) to maintain 1-to-1 order and be able to be used in reverse
+3. "TranslationExample" - translate the example to the target language as well
+
+Work in small batches of 500 lines with subagents
+After processing each batch, run another subagent to review the results for mistakes
+
+
+
+# 6. Add pronunciation audio
+Record an audio with pronunciation for each [German] term
+Use an automated script and [D:\git\LanguageApp\Scripts\get_azure_audio.py]
+Save audio files to [D:\git\LanguageApp\Resources.v3\6.Pronunciations]
+Name files like [index]#German#[term].mp3, use mp3 format

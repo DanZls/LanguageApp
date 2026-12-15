@@ -1,0 +1,135 @@
+LanguageApp.Api - CODE NOT USED BY LanguageApp.WebApp  (review for removal)
+Generated 2026-12-14. Static analysis only - nothing has been deleted.
+Paths are relative to LanguageApp.Api/.
+
+=====================================================================
+0. WHAT THE FRONTEND ACTUALLY CALLS (everything else is a candidate)
+=====================================================================
+WebApp/src/services/http.service.ts (the only HTTP caller) uses exactly 4 endpoints:
+  GET   /api/get-translation-batch   (userEmail, language1Tag, language2Tag)
+  PATCH /api/update-translation
+  GET   /api/user-settings           (userEmail)
+  PUT   /api/user-settings           (userEmail)
+Every DTO field the frontend models declare is returned/accepted by these (see section 7).
+
+=====================================================================
+1. ENDPOINTS NEVER CALLED BY THE FRONTEND
+=====================================================================
+src/LanguageApp.Api/Endpoints/TechEndpoints.cs  (whole file; + app.MapTechEndpoints() in Program.cs)
+  GET /tech/add-to-db-tables              -> IDictionaryImporter
+  GET /tech/generate-pronunciations-audio -> IPronunciationGenerator
+  GET /tech/CombineDictionary             -> IDictionaryCombiner
+  NOTE: one-off maintenance jobs, unauthenticated, and they are GET requests that mutate data/files.
+        Their input folders (Resources/Processed/..., Resources/Audio/German) do not exist
+        in LanguageApp.Api, so they cannot run as-is anyway.
+
+src/LanguageApp.Api/Endpoints/UserEndpoints.cs
+  GET /api/add-user  (MapGet lambda, lines ~33-42)
+  NOTE: hard-coded e-mail, GET that writes to DB. Rest of the file (user-settings GET/PUT) IS used.
+
+src/LanguageApp.Api/Program.cs  (uncertain - not called by the frontend but may be infra)
+  MapHealthChecks("/health") / AddHealthChecks()  -> keep if Azure/monitoring probes it
+  AddSwaggerGen / UseSwagger / UseSwaggerUI        -> dev tooling, keep if you use /swagger
+
+=====================================================================
+2. FILES/CLASSES ONLY REACHABLE FROM THE /tech ENDPOINTS (dead if section 1 removed)
+=====================================================================
+src/LanguageApp.Application/Tools/IMaintenanceTools.cs
+    IDictionaryImporter, IPronunciationGenerator, IDictionaryCombiner
+src/LanguageApp.Infrastructure/Tools/DictionaryImporter.cs        (also has a TODO: persists nothing)
+src/LanguageApp.Infrastructure/Tools/PronunciationGenerator.cs
+src/LanguageApp.Infrastructure/Tools/DictionaryCombiner.cs
+src/LanguageApp.Infrastructure/Tools/ResourcePaths.cs
+src/LanguageApp.Infrastructure/Dictionaries/DictionaryFileParser.cs
+    (used only by DictionaryImporter + PronunciationGenerator)
+src/LanguageApp.Application/Abstractions/ITextToSpeechService.cs
+src/LanguageApp.Infrastructure/Speech/AzureTextToSpeechService.cs
+    (only consumer is PronunciationGenerator). Also its private method StretchAudio(...) is
+    never called even today.
+src/LanguageApp.Infrastructure/Speech/AzureSpeechOptions.cs
+src/LanguageApp.Infrastructure/DependencyInjection.cs - registrations to drop:
+    Configure<AzureSpeechOptions>, ITextToSpeechService, IDictionaryImporter,
+    IPronunciationGenerator, IDictionaryCombiner
+src/LanguageApp.Infrastructure/LanguageApp.Infrastructure.csproj - packages that become unused:
+    Microsoft.CognitiveServices.Speech, NAudio, NAudio.Lame, SoundTouch.Net,
+    Microsoft.Extensions.Options.ConfigurationExtensions (only if nothing else needs it)
+src/LanguageApp.Api/LanguageApp.Api.csproj
+    <None Update="Resources\**\*"> copy rule (no Resources folder exists under the API project)
+
+=====================================================================
+3. CODE ONLY REACHABLE FROM /api/add-user (dead if that endpoint is removed)
+=====================================================================
+src/LanguageApp.Application/Users/UserService.cs
+    IUserService, UserService (AddUserAsync, AddLearningInfosAsync)
+src/LanguageApp.Application/DependencyInjection.cs
+    services.AddScoped<IUserService, UserService>()
+src/LanguageApp.Application/Abstractions/ITranslationRepository.cs
+    GetIdsByLanguagePairAsync(...)           (only UserService uses it)
+src/LanguageApp.Infrastructure/Persistence/Repositories/TranslationRepository.cs
+    GetIdsByLanguagePairAsync(...)           (SetFlags is USED - keep)
+src/LanguageApp.Application/Abstractions/IUserRepository.cs + UserRepository.cs
+    GetIdByEmailAsync(...)                   (only UserService uses it)
+src/LanguageApp.Application/Abstractions/ILearningInfoRepository.cs + LearningInfoRepository.cs
+    AddRange(...)                            (only UserService uses it)
+  NOTE: removing add-user also removes the only code that creates TranslationLearningInfo rows
+        for a user. Confirm you have another way (SQL/script) to onboard users before deleting.
+
+=====================================================================
+4. DOMAIN / DATABASE MEMBERS NEVER READ OR WRITTEN BY RUNTIME CODE (uncertain - needs migration)
+=====================================================================
+src/LanguageApp.Domain/Entities/TranslationLearningInfo.cs
+    DictionaryName   - never referenced anywhere
+    FirstLearnAt, SecondLearnAt, ThirdLearnAt - never written; only referenced as INCLUDEd columns
+        in SqlServerModelCustomizer.cs (LearnMeter/LastLearnAt replaced them)
+src/LanguageApp.Domain/Entities/Pronunciation.cs
+    Term, LanguageTag - written only by DictionaryImporter (section 2), never read
+src/LanguageApp.Domain/Entities/Translation.cs / User.cs
+    ICollection<TranslationLearningInfo> TranslationLearningInfos navigations - never used in code
+    (EF relationship is inferred via the other side; removing could change the model - check snapshot)
+  Removing any of these needs a new EF migration (Infrastructure.SqlServer/Migrations) + data check.
+  Do NOT touch existing migration files; they are history.
+
+=====================================================================
+5. NON-CODE FILES / CONFIG
+=====================================================================
+DatabaseBackup/*.csv (30 files) - one-off data backups/edit batches, not referenced by code
+Scripts/Combine-RuDeFrequencyPages.ps1 - helper for Resources/Processed/DictionaryRuDeFrequencyPages-*, not referenced
+src/LanguageApp.Api/appsettings.json
+    "Neon" section (NeonDatabaseUrl, NeonDatabaseUrlPooled) - nothing reads it (PostgreSQL provider doesn't exist)
+    "AzureSpeech": ResourceId, Endpoint - AzureSpeechOptions only binds ApiKey + Region
+    The whole "AzureSpeech" section goes if section 2 is removed
+.github/workflows/azure-app-service.yml
+    Builds ./LanguageApp.Dotnet.csproj, which does not exist in the repo -> workflow is currently broken/stale
+    (not "unused", but worth fixing/removing in the same review)
+
+!! SECURITY, independent of removal: src/LanguageApp.Api/appsettings.json contains what look like a real
+   Azure Speech API key and Neon database connection strings with passwords, committed to git.
+   Rotate them and move to user-secrets / environment variables / Key Vault.
+
+=====================================================================
+6. USED - KEEP (verified reachable from the 4 frontend calls)
+=====================================================================
+TranslationEndpoints.cs, UserEndpoints.cs (user-settings), ExceptionDetailsFormatter.cs,
+ITranslationService/TranslationService, LearningBatchSelector, TranslationDto, TranslationBatchItemDto,
+TranslationUpdateDto, IUserSettingsService/UserSettingsService, UserSettingsDto, IUnitOfWork,
+IUserRepository (GetByEmailWithSettingsAsync, GetSettingsByEmailAsync, Add),
+ILearningInfoRepository (GetDueCandidatesAsync, GetBatchItemsAsync, FindAsync, DueLearningQuery, LearningCandidate),
+ITranslationRepository.SetFlags, AppDbContext, EntityConfigurations, SqlServer project + migrations,
+entities User/UserSettings/Translation/TranslationLearningInfo/Pronunciation (Audio is served in the batch).
+
+=====================================================================
+7. DTO FIELDS - all used by the frontend (no removal candidates)
+=====================================================================
+TranslationBatchItemDto: translationId, translationLearningInfoId, term, termMeaning, termTranslation,
+  alternativeForms, termTranslationTags, termTranslationAudio, isTranslationFlagged, isTranslationSkipped,
+  frequencyIndex, lastViewAt
+TranslationUpdateDto: translationId, translationLearningInfoId, isTranslationFlagged, isTranslationSkipped,
+  isViewed, isLearned
+UserSettingsDto: all 7 fields.
+
+=====================================================================
+CAVEATS
+=====================================================================
+- Static analysis of this repo only. External callers (Swagger, browser, curl, scheduled jobs, other
+  clients) of the /tech and /api/add-user endpoints would not show up here.
+- Verify with a build after each removal step; suggested order: sections 1 -> 2 -> 3 -> 5 -> 4.
