@@ -6,6 +6,7 @@ namespace LanguageApp.Application.Translations;
 internal sealed class TranslationService(
 	IUserRepository users,
 	ILearningInfoRepository learningInfos,
+	IUserWordRepository userWords,
 	IDictionaryCatalog dictionaries,
 	IUnitOfWork unitOfWork,
 	TimeProvider timeProvider
@@ -39,12 +40,16 @@ internal sealed class TranslationService(
 		DateTimeOffset lastLearnCutoff = new(now.Date.AddDays(-(daysAfterLastLearn - 1)), now.Offset);
 
 		Dictionary<int, LearningProgress> progress = await learningInfos.GetProgressAsync(userEmail, dictionaryName, cancellationToken);
+		HashSet<int> skipped = await userWords.GetSkippedIdsAsync(userEmail, dictionaryName, cancellationToken);
 
 		// The lowest-frequency due entries; an entry without a progress row was never seen, so it is due
 		List<LearningCandidate> candidates = [];
 		foreach (DictionaryEntry entry in entries) {
 			if (candidates.Count >= batchMaxSize)
 				break;
+
+			if (skipped.Contains(entry.TranslationId))
+				continue;
 
 			if (!progress.TryGetValue(entry.TranslationId, out LearningProgress? p)) {
 				candidates.Add(new LearningCandidate(entry.TranslationId, null, null));
@@ -84,16 +89,24 @@ internal sealed class TranslationService(
 			throw new ArgumentException("User email is required.");
 		IReadOnlyList<DictionaryEntry> entries = await dictionaries.GetEntriesAsync(update.DictionaryName, cancellationToken)
 			?? throw new ArgumentException($"Unknown dictionary '{update.DictionaryName}'.");
-		if (!entries.Any(e => e.TranslationId == update.TranslationId))
+		DictionaryEntry? entry = entries.FirstOrDefault(e => e.TranslationId == update.TranslationId);
+		if (entry == null)
 			throw new ArgumentException($"Translation {update.TranslationId} is not in dictionary '{update.DictionaryName}'.");
 
 		// A user without a settings row is added with default settings
 		await users.GetOrCreateSettingsAsync(update.UserEmail, DictionaryNames.Default(await dictionaries.GetDictionaryNamesAsync(cancellationToken)), cancellationToken);
 
+		if (update.IsMarked == true)
+			await userWords.AddMarkedAsync(update.UserEmail, entry, cancellationToken);
+		if (update.IsSkipped == true)
+			await userWords.AddSkippedAsync(update.UserEmail, entry, cancellationToken);
+
 		bool isViewed = update.IsViewed != null;
 		bool isLearned = update.IsLearned == true;
-		if (!isViewed && !isLearned)
+		if (!isViewed && !isLearned) {
+			await unitOfWork.SaveChangesAsync(cancellationToken);
 			return;
+		}
 
 		// The progress row is created the first time the entry is viewed or learned
 		TranslationLearningInfo info = await learningInfos.FindAsync(update.UserEmail, update.DictionaryName, update.TranslationId, cancellationToken)

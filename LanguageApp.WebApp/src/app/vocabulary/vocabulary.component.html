@@ -72,6 +72,16 @@
             Next
           </button>
         </div>
+        <div class="actions-panel__row">
+          <button class="action action--ghost" type="button" (click)="markMarked()" [disabled]="isMarked()">
+            <span class="material-symbols-outlined">bookmark</span>
+            {{ isMarked() ? 'Marked' : 'Mark' }}
+          </button>
+          <button class="action action--ghost" type="button" (click)="markSkipped()">
+            <span class="material-symbols-outlined">block</span>
+            Skip
+          </button>
+        </div>
         <button class="action" type="button" (click)="playTranslationAudio()" [disabled]="!hasTranslationAudio()">
           <span class="material-symbols-outlined">volume_up</span>
           Play audio

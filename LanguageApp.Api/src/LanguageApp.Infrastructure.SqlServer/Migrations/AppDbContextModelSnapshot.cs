@@ -66,6 +66,55 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                     b.ToTable("Dictionaries", (string)null);
                 });
 
+            modelBuilder.Entity("LanguageApp.Domain.Entities.MarkedWord", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("DictionaryName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Term")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TermExample")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TermWordForms")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Translation")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TranslationExample")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("TranslationId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("TranslationWordForms")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserEmail")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserEmail", "DictionaryName", "TranslationId")
+                        .IsUnique();
+
+                    b.ToTable("Marked", (string)null);
+                });
+
             modelBuilder.Entity("LanguageApp.Domain.Entities.Pronunciation", b =>
                 {
                     b.Property<int>("Id")
@@ -93,6 +142,55 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                         .IsUnique();
 
                     b.ToTable("Pronunciations", (string)null);
+                });
+
+            modelBuilder.Entity("LanguageApp.Domain.Entities.SkippedWord", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("DictionaryName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Term")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TermExample")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TermWordForms")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Translation")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TranslationExample")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("TranslationId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("TranslationWordForms")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserEmail")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserEmail", "DictionaryName", "TranslationId")
+                        .IsUnique();
+
+                    b.ToTable("Skipped", (string)null);
                 });
 
             modelBuilder.Entity("LanguageApp.Domain.Entities.TranslationLearningInfo", b =>

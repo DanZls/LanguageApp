@@ -18,6 +18,8 @@ export class TranslationUpdateDto {
   translationId: number = 0;
   isViewed: boolean | null = null;
   isLearned: boolean | null = null;
+  isMarked: boolean | null = null;
+  isSkipped: boolean | null = null;
 
   constructor(init?: Partial<TranslationUpdateDto>) {
     Object.assign(this, init);

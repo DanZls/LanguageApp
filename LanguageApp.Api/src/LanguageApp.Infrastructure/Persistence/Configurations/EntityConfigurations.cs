@@ -44,3 +44,21 @@ internal sealed class PronunciationConfiguration : IEntityTypeConfiguration<Pron
 		builder.HasIndex(p => new { p.DictionaryName, p.TranslationId }).IsUnique();
 	}
 }
+
+internal sealed class MarkedWordConfiguration : IEntityTypeConfiguration<MarkedWord> {
+	public void Configure(EntityTypeBuilder<MarkedWord> builder) {
+		builder.ToTable("Marked");
+		builder.Property(w => w.UserEmail).HasMaxLength(256);
+		builder.Property(w => w.DictionaryName).HasMaxLength(100);
+		builder.HasIndex(w => new { w.UserEmail, w.DictionaryName, w.TranslationId }).IsUnique();
+	}
+}
+
+internal sealed class SkippedWordConfiguration : IEntityTypeConfiguration<SkippedWord> {
+	public void Configure(EntityTypeBuilder<SkippedWord> builder) {
+		builder.ToTable("Skipped");
+		builder.Property(w => w.UserEmail).HasMaxLength(256);
+		builder.Property(w => w.DictionaryName).HasMaxLength(100);
+		builder.HasIndex(w => new { w.UserEmail, w.DictionaryName, w.TranslationId }).IsUnique();
+	}
+}

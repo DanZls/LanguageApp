@@ -17,6 +17,7 @@ public static class DependencyInjection {
 		services.AddSingleton<IDictionaryCatalog, DictionaryCatalog>();
 		services.AddScoped<IUserRepository, UserRepository>();
 		services.AddScoped<ILearningInfoRepository, LearningInfoRepository>();
+		services.AddScoped<IUserWordRepository, UserWordRepository>();
 		return services;
 	}
 }

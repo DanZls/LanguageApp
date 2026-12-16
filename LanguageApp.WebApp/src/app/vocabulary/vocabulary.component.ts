@@ -42,6 +42,7 @@ export class VocabularyComponent implements OnInit {
 
   readonly isTermVisible = signal(false);
   readonly isTranslationVisible = signal(false);
+  readonly isMarked = signal(false);
 
 
   ngOnInit(): void {
@@ -82,6 +83,27 @@ export class VocabularyComponent implements OnInit {
     this.isTermVisible.set(true);
   }
 
+  async markSkipped(): Promise<void> {
+    this.isTermVisible.set(false);
+    this.isTranslationVisible.set(false);
+    await firstValueFrom(
+      this.updateTranslation(new TranslationUpdateDto({ isSkipped: true }))
+    );
+    if (this.currentItem) {
+      this.batch.remove(this.currentItem);
+    }
+    await this.loadNextTranslation();
+    this.isTermVisible.set(true);
+  }
+
+  async markMarked(): Promise<void> {
+    await firstValueFrom(
+      this.updateTranslation(new TranslationUpdateDto({ isMarked: true }))
+    );
+    this.isMarked.set(true);
+    this.notificationService.success('Word marked.', 1500);
+  }
+
   hasTranslationAudio(): boolean {
     return this.audioService.hasAudio(this.translation().audio);
   }
@@ -117,6 +139,7 @@ export class VocabularyComponent implements OnInit {
       return;
     }
     this.currentItem = next;
+    this.isMarked.set(false);
     this.translation.set({ ...next });
   }
 
