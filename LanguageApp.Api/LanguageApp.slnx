@@ -3,6 +3,7 @@
     <Project Path="src/LanguageApp.Api/LanguageApp.Api.csproj" />
     <Project Path="src/LanguageApp.Application/LanguageApp.Application.csproj" />
     <Project Path="src/LanguageApp.Domain/LanguageApp.Domain.csproj" />
+    <Project Path="src/LanguageApp.Infrastructure.PostgreSql/LanguageApp.Infrastructure.PostgreSql.csproj" />
     <Project Path="src/LanguageApp.Infrastructure.SqlServer/LanguageApp.Infrastructure.SqlServer.csproj" />
     <Project Path="src/LanguageApp.Infrastructure/LanguageApp.Infrastructure.csproj" />
   </Folder>
