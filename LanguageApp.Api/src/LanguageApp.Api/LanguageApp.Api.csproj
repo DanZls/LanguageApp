@@ -14,11 +14,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Dictionaries and pronunciations are read from a Resources folder next to the app; copied on publish only -->
-    <Content Include="..\..\Resources\**" Link="Resources\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
-  </ItemGroup>
-
-  <ItemGroup>
     <!-- Startup project for `dotnet ef` -->
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.13">
       <PrivateAssets>all</PrivateAssets>

@@ -26,3 +26,21 @@ internal sealed class TranslationLearningInfoConfiguration : IEntityTypeConfigur
 		builder.HasIndex(info => new { info.UserEmail, info.DictionaryName, info.TranslationId }).IsUnique();
 	}
 }
+
+internal sealed class DictionaryEntryConfiguration : IEntityTypeConfiguration<DictionaryEntry> {
+	public void Configure(EntityTypeBuilder<DictionaryEntry> builder) {
+		builder.ToTable("Dictionaries");
+		builder.Property(entry => entry.DictionaryName).HasMaxLength(100);
+		builder.HasIndex(entry => new { entry.DictionaryName, entry.TranslationId }).IsUnique();
+	}
+}
+
+internal sealed class PronunciationConfiguration : IEntityTypeConfiguration<Pronunciation> {
+	public void Configure(EntityTypeBuilder<Pronunciation> builder) {
+		builder.ToTable("Pronunciations");
+		builder.Property(p => p.DictionaryName).HasMaxLength(100);
+		// The audio column is named "Pronunciation" (a property can't share its type's name)
+		builder.Property(p => p.Audio).HasColumnName("Pronunciation");
+		builder.HasIndex(p => new { p.DictionaryName, p.TranslationId }).IsUnique();
+	}
+}

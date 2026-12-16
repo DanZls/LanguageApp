@@ -18,9 +18,10 @@ internal sealed class TranslationService(
 		CancellationToken cancellationToken = default
 	) {
 		// A user without a settings row is added with default settings
-		UserSettings settings = await users.GetOrCreateSettingsAsync(userEmail, DictionaryNames.Default(dictionaries), cancellationToken);
-		string dictionaryName = DictionaryNames.Resolve(dictionaries, settings.DictionaryName);
-		IReadOnlyList<DictionaryEntry> entries = dictionaries.GetEntries(dictionaryName) ?? [];
+		IReadOnlyList<string> names = await dictionaries.GetDictionaryNamesAsync(cancellationToken);
+		UserSettings settings = await users.GetOrCreateSettingsAsync(userEmail, DictionaryNames.Default(names), cancellationToken);
+		string dictionaryName = DictionaryNames.Resolve(names, settings.DictionaryName);
+		IReadOnlyList<DictionaryEntry> entries = await dictionaries.GetEntriesAsync(dictionaryName, cancellationToken) ?? [];
 
 		int batchMaxSize = settings.VocabularyBatchSize > 0
 			? settings.VocabularyBatchSize
@@ -54,6 +55,9 @@ internal sealed class TranslationService(
 
 		List<LearningCandidate> bucket = LearningBatchSelector.Select(candidates, batchMaxSize);
 
+		Dictionary<int, byte[]> audio = await dictionaries.GetPronunciationsAsync(
+			dictionaryName, bucket.Select(c => c.TranslationId).ToList(), cancellationToken);
+
 		Dictionary<int, DictionaryEntry> entryById = entries.ToDictionary(e => e.TranslationId);
 		List<TranslationBatchItemDto> result = new(bucket.Count);
 		foreach (LearningCandidate item in bucket) {
@@ -67,7 +71,7 @@ internal sealed class TranslationService(
 				Translation = entry.Translation,
 				TranslationWordForms = entry.TranslationWordForms,
 				TranslationExample = entry.TranslationExample,
-				Audio = dictionaries.GetPronunciation(dictionaryName, entry.TranslationId),
+				Audio = audio.GetValueOrDefault(entry.TranslationId),
 				LastViewAt = item.LastViewAt,
 			});
 		}
@@ -78,13 +82,13 @@ internal sealed class TranslationService(
 	public async Task UpdateTranslationAsync(TranslationUpdateDto update, CancellationToken cancellationToken = default) {
 		if (string.IsNullOrWhiteSpace(update.UserEmail))
 			throw new ArgumentException("User email is required.");
-		IReadOnlyList<DictionaryEntry> entries = dictionaries.GetEntries(update.DictionaryName)
+		IReadOnlyList<DictionaryEntry> entries = await dictionaries.GetEntriesAsync(update.DictionaryName, cancellationToken)
 			?? throw new ArgumentException($"Unknown dictionary '{update.DictionaryName}'.");
 		if (!entries.Any(e => e.TranslationId == update.TranslationId))
 			throw new ArgumentException($"Translation {update.TranslationId} is not in dictionary '{update.DictionaryName}'.");
 
 		// A user without a settings row is added with default settings
-		await users.GetOrCreateSettingsAsync(update.UserEmail, DictionaryNames.Default(dictionaries), cancellationToken);
+		await users.GetOrCreateSettingsAsync(update.UserEmail, DictionaryNames.Default(await dictionaries.GetDictionaryNamesAsync(cancellationToken)), cancellationToken);
 
 		bool isViewed = update.IsViewed != null;
 		bool isLearned = update.IsLearned == true;

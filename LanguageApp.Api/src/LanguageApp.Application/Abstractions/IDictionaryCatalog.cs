@@ -2,14 +2,13 @@ using LanguageApp.Domain.Entities;
 
 namespace LanguageApp.Application.Abstractions;
 
-/// <summary>Dictionaries and pronunciations served from the Resources folder (not the database).</summary>
 public interface IDictionaryCatalog {
 	/// <summary>Names of the available dictionaries, sorted.</summary>
-	IReadOnlyList<string> DictionaryNames { get; }
+	Task<IReadOnlyList<string>> GetDictionaryNamesAsync(CancellationToken cancellationToken = default);
 
 	/// <summary>Entries ordered by ascending <see cref="DictionaryEntry.TranslationId"/>; null for an unknown dictionary.</summary>
-	IReadOnlyList<DictionaryEntry>? GetEntries(string dictionaryName);
+	Task<IReadOnlyList<DictionaryEntry>?> GetEntriesAsync(string dictionaryName, CancellationToken cancellationToken = default);
 
-	/// <summary>Audio of the foreign word, or null when there is none.</summary>
-	byte[]? GetPronunciation(string dictionaryName, int translationId);
+	/// <summary>Audio of the given entries, keyed by TranslationId; entries without audio are absent.</summary>
+	Task<Dictionary<int, byte[]>> GetPronunciationsAsync(string dictionaryName, IReadOnlyCollection<int> translationIds, CancellationToken cancellationToken = default);
 }

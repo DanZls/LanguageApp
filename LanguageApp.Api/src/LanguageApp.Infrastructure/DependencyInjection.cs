@@ -1,6 +1,6 @@
 using LanguageApp.Application.Abstractions;
+using LanguageApp.Infrastructure.Dictionaries;
 using LanguageApp.Infrastructure.Persistence;
-using LanguageApp.Infrastructure.Resources;
 using LanguageApp.Infrastructure.Persistence.Repositories;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;

@@ -10,6 +10,8 @@ namespace LanguageApp.Infrastructure.Persistence;
 /// </summary>
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options), IUnitOfWork {
 	public DbSet<UserSettings> UserSettings => Set<UserSettings>();
+	public DbSet<DictionaryEntry> Dictionaries => Set<DictionaryEntry>();
+	public DbSet<Pronunciation> Pronunciations => Set<Pronunciation>();
 	public DbSet<TranslationLearningInfo> TranslationLearningInfos => Set<TranslationLearningInfo>();
 
 	protected override void OnModelCreating(ModelBuilder modelBuilder) {

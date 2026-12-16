@@ -13,9 +13,9 @@ internal static class UserEndpoints {
 			}
 		});
 
-		app.MapGet("/api/dictionaries", (IUserSettingsService settings) => {
+		app.MapGet("/api/dictionaries", async (IUserSettingsService settings, CancellationToken cancellationToken) => {
 			try {
-				return Results.Ok(settings.GetDictionaryNames());
+				return Results.Ok(await settings.GetDictionaryNamesAsync(cancellationToken));
 			}
 			catch (Exception ex) {
 				return Results.BadRequest(new { error = ExceptionDetailsFormatter.Format(ex) });
