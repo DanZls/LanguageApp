@@ -212,6 +212,9 @@ namespace LanguageApp.Infrastructure.SqlServer.Migrations
                     b.Property<DateTimeOffset?>("LastViewAt")
                         .HasColumnType("datetimeoffset");
 
+                    b.Property<int>("LearnAttempts")
+                        .HasColumnType("int");
+
                     b.Property<int>("LearnMeter")
                         .HasColumnType("int");
 

@@ -7,6 +7,8 @@ public class TranslationLearningInfo {
 	public string DictionaryName { get; set; } = "";
 	public int TranslationId { get; set; }
 	public int LearnMeter { get; set; }
+	/// <summary>How many times the entry was learned or skipped.</summary>
+	public int LearnAttempts { get; set; }
 	public DateTimeOffset? LastViewAt { get; set; }
 	public DateTimeOffset? LastLearnAt { get; set; }
 
@@ -22,4 +24,7 @@ public class TranslationLearningInfo {
 		LastLearnAt = at;
 		LearnMeter += 1;
 	}
+
+	/// <summary>Counts a learned or skipped event; call once per update, however many of the two it carries.</summary>
+	public void CountAttempt() => LearnAttempts += 1;
 }

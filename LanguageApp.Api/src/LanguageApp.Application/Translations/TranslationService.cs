@@ -103,12 +103,13 @@ internal sealed class TranslationService(
 
 		bool isViewed = update.IsViewed != null;
 		bool isLearned = update.IsLearned == true;
-		if (!isViewed && !isLearned) {
+		bool isSkipped = update.IsSkipped == true;
+		if (!isViewed && !isLearned && !isSkipped) {
 			await unitOfWork.SaveChangesAsync(cancellationToken);
 			return;
 		}
 
-		// The progress row is created the first time the entry is viewed or learned
+		// The progress row is created the first time the entry is viewed, learned or skipped
 		TranslationLearningInfo info = await learningInfos.FindAsync(update.UserEmail, update.DictionaryName, update.TranslationId, cancellationToken)
 			?? learningInfos.Add(new TranslationLearningInfo {
 				UserEmail = update.UserEmail,
@@ -121,6 +122,8 @@ internal sealed class TranslationService(
 			info.MarkViewed(now, resetLearnMeter: !isLearned);
 		if (isLearned)
 			info.MarkLearned(now);
+		if (isLearned || isSkipped)
+			info.CountAttempt();
 
 		await unitOfWork.SaveChangesAsync(cancellationToken);
 	}

@@ -212,6 +212,9 @@ namespace LanguageApp.Infrastructure.PostgreSql.Migrations
                     b.Property<DateTimeOffset?>("LastViewAt")
                         .HasColumnType("timestamp with time zone");
 
+                    b.Property<int>("LearnAttempts")
+                        .HasColumnType("integer");
+
                     b.Property<int>("LearnMeter")
                         .HasColumnType("integer");
 
