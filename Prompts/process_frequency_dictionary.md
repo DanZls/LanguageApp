@@ -25,16 +25,38 @@ Save results to [D:\git\LanguageApp\Resources.v3\3.german_freq_dict.Aggregated.c
 
 
 # 3. Filter out useless for learning words
-Search the dictionary for words not useful in a language learning app:
-- rude
-- personal names and places (except places related to the target language country)
-- words that have no learning value (i.e. "eh", "ah", "ho ho ho")
-- others that you consider useless for the purpose
-Place the found words to [D:\git\LanguageApp\Resources.v3\filtered_out.txt] in categories
-Copy all the others to [D:\git\LanguageApp\Resources.v3\3.german_freq_dict.Filtered.csv]
+Source: [Resources.GermanFrequencyList\2.Dictionary.Aggregated.csv]
+Results: [Resources.GermanFrequencyList\3.Dictionary.Filtered.csv]
+FilteredOut: [Resources.GermanFrequencyList\3.List.FilteredOut.txt]
+
+Search the Source dictionary for words not useful in a language learning app:
+- random words and abbreviations without sense
+- specialized or rarely used loanwords from other languages
+- rude (except ones that have widely used acceptable meaning)
+- jargon, street speech, dialectic (except ones that have widely used acceptable meaning)
+- personal names, trademark products
+- geographic places (except places related to the target language country)
+- fantasy, fictional terms
+- words that are usually learned in targeted groups (i.e. monthes, numbers, weekdays)
+- words that have no learning value for a wide language learner
+Place the filtered out words to the FilteredOut list in categories with English translations
+Copy all the accepted to the Results file
 
 Work in small batches of 500 lines with subagents
 After processing each batch, run another subagent to review the results for mistakes
+
+
+
+# 5. Generate translations
+Source: [Resources.GermanFrequencyList\3.Dictionary.Filtered.csv]
+Results: [Resources.GermanFrequencyList\4.Files.GermanRussianGoogleTranslations]
+Script: [Scripts\get_google_api_translation.py]
+
+Generate [German-Russian] translations using the Script
+Put them in .txt files, in batches, 1000 translations per file
+Use 1.5 sec delay between api calls
+Stop the process if api starts returning errors like 409
+For each batch, create a file first, then start calling api and write after each call to maintain continuous progress
 
 
 
@@ -54,7 +76,7 @@ After processing each batch, run another subagent to review the results for mist
 
 
 
-# 5. Add translations
+# 5.1. Add translations
 Copy the words to [D:\git\LanguageApp\Resources.v3\5.german_freq_dict.GermanRussian.csv]
 Add tranlslations to target [Russian] language
 Add additional columns:

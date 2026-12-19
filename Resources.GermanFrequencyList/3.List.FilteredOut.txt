@@ -1,0 +1,479 @@
+## Fictional (17)
+Vampir - vampire
+Zombie - zombie
+Merlin - Merlin
+Sternenflotte - Starfleet
+Batman - Batman
+Werwolf - werewolf
+Zorro - Zorro
+beamen - to beam (sci-fi teleport)
+Klingone - Klingon
+Frankenstein - Frankenstein (fictional character)
+Sternzeit - stardate (Star Trek)
+Computerlogbuch - computer log (Star Trek)
+Jedi - Jedi
+Thor - Thor
+Godzilla - Godzilla
+Metropolis - Metropolis
+Tarzan - Tarzan
+
+## Garbage (7)
+hmm - hmm
+mhm - mhm
+bla - blah
+psst - psst
+mh - hmm
+häh - huh
+huch - oops
+
+## Geography (65)
+Paris - Paris
+Amerika - America
+London - London
+England - England
+Frankreich - France
+Rom - Rome
+Washington - Washington
+USA - USA
+Mexiko - Mexico
+Chicago - Chicago
+China - China
+Kalifornien - California
+Afrika - Africa
+Texas - Texas
+Miami - Miami
+Italien - Italy
+Japan - Japan
+Russland - Russia
+Spanien - Spain
+Florida - Florida
+Boston - Boston
+Hollywood - Hollywood
+Indien - India
+Moskau - Moscow
+Mars - Mars
+Kanada - Canada
+Brooklyn - Brooklyn
+Manhattan - Manhattan
+Vietnam - Vietnam
+Schweden - Sweden
+Hongkong - Hong Kong
+Irak - Iraq
+Israel - Israel
+Hawaii - Hawaii
+Tokio - Tokyo
+Afghanistan - Afghanistan
+Ägypten - Egypt
+Schottland - Scotland
+Australien - Australia
+Polen - Poland
+Kuba - Cuba
+Detroit - Detroit
+Arizona - Arizona
+Venedig - Venice
+Baltimore - Baltimore
+Philadelphia - Philadelphia
+Ohio - Ohio
+Cleveland - Cleveland
+Korea - Korea
+Brasilien - Brazil
+Griechenland - Greece
+Irland - Ireland
+Babylon - Babylon
+Madrid - Madrid
+Denver - Denver
+Neapel - Naples
+Atlanta - Atlanta
+Portland - Portland
+Amsterdam - Amsterdam
+Broadway - Broadway
+Jaffa - Jaffa
+Mailand - Milan
+Mississippi - Mississippi
+Colorado - Colorado
+Holland - Holland
+
+## Jargon/Slang/Dialect (29)
+ne - right? / no (colloquial)
+Knast - slammer, jail
+nee - nope
+eh - anyway
+geil - cool, horny (slang)
+versauen - to screw up
+krass - crass, extreme (slang)
+nix - nothing (colloquial)
+Knarre - gun (slang)
+zack - zap, quick (interjection)
+hopp - hop (interjection)
+pst - psst
+ey - hey (slang)
+nö - nope
+Trip - trip
+reinziehen - to pull in / take in (slang)
+abknallen - to shoot down, gun down
+Paps - dad (colloquial)
+och - oh (interjection)
+Schiss - fear, shit (vulgar)
+juhu - yippee
+Ami - Yank (slang for American)
+rummachen - to fool around
+flippen - to flip out
+Joint - joint (cannabis cigarette)
+labern - to blather
+Käpt'n - cap'n
+killen - to kill
+Dreier - threesome
+
+## Loanword (30)
+Sheriff - sheriff
+sorry - sorry
+link - link (fragment)
+Story - story
+Crew - crew
+Truck - truck
+ciao - bye, ciao
+Teddy - teddy
+Gentleman - gentleman
+Freak - freak
+Cowboy - cowboy
+Football - football (American)
+Shuttle - shuttle
+Timing - timing
+Action - action
+Loser - loser
+Alien - alien
+Samurai - samurai
+Ranch - ranch
+Stripper - stripper
+Ranger - ranger
+Amigo - friend (Spanish)
+Tequila - tequila
+Bourbon - bourbon
+merci - thank you (French)
+undercover - undercover
+Maestro - maestro
+Ninja - ninja
+Canyon - canyon
+Karma - karma
+
+## Low value (18)
+äh - uh, er (filler)
+hm - hm (interjection)
+ha - ha (interjection)
+ähm - um, uh (filler)
+FBI - FBI
+km - kilometer (abbr.)
+Exzellenz - excellency
+Alpha - alpha
+Sultan - sultan
+Wiederhören - goodbye (on phone)
+Dr. - Dr. (abbreviation)
+NASA - NASA
+NSA - NSA
+Yen - yen
+Lira - lira
+Apache - Apache
+Pentagon - Pentagon
+DAX - DAX (German stock index)
+
+## Months/Numbers/Weekdays (44)
+zwei - two
+drei - three
+vier - four
+fünf - five
+eins - one
+zehn - ten
+sechs - six
+zweit - second (ordinal)
+acht - eight
+sieben - seven
+dritt - third (ordinal)
+neun - nine
+hundert - hundred
+Freitag - Friday
+Sonntag - Sunday
+Samstag - Saturday
+Montag - Monday
+zwölf - twelve
+tausend - thousand
+null - zero
+elf - eleven
+Tausend - thousand
+Milliarde - billion
+April - April
+Dienstag - Tuesday
+Donnerstag - Thursday
+vierte - fourth
+Mai - May
+Juli - July
+August - August
+Mittwoch - Wednesday
+September - September
+Juni - June
+Oktober - October
+November - November
+Dezember - December
+zwanzig - twenty
+März - March
+fünft - fifth
+Januar - January
+Februar - February
+sechste - sixth
+fünfte - fifth
+fünfzehn - fifteen
+
+## Name (198)
+David - David
+Max - Max
+Paul - Paul
+Alex - Alex
+Jesus - Jesus
+Sarah - Sarah
+Anna - Anna
+Maria - Maria
+Martin - Martin
+Richard - Richard
+Thomas - Thomas
+Robert - Robert
+Daniel - Daniel
+Laura - Laura
+Walter - Walter
+Emma - Emma
+Simon - Simon
+Alice - Alice
+Lisa - Lisa
+Adam - Adam
+Eric - Eric
+Leo - Leo
+Oliver - Oliver
+Vincent - Vincent
+Julia - Julia
+Marie - Marie
+Victor - Victor
+Elena - Elena
+Charlotte - Charlotte
+Anne - Anne
+CIA - CIA
+Stefan - Stefan
+Albert - Albert
+Sara - Sara
+Eva - Eve
+Martha - Martha
+Klaus - Klaus
+Sophie - Sophie
+Angela - Angela
+Joseph - Joseph
+Karl - Karl
+Hitler - Hitler
+Nina - Nina
+Paula - Paula
+Hans - Hans
+Felix - Felix
+Oscar - Oscar
+Hannah - Hannah
+Barbara - Barbara
+Kurt - Kurt
+Rita - Rita
+Christian - Christian
+Jennifer - Jennifer
+Alexander - Alexander
+Gloria - Gloria
+Alfred - Alfred
+Victoria - Victoria
+Julian - Julian
+Colt - Colt (revolver brand)
+Sebastian - Sebastian
+Schultz - Schultz
+Otto - Otto
+Dennis - Dennis
+Ruth - Ruth
+Diana - Diana
+Clara - Clara
+Louise - Louise
+Noah - Noah
+Nicole - Nicole
+Mia - Mia
+Christine - Christine
+Benjamin - Benjamin
+Anton - Anton
+Mona - Mona
+Vanessa - Vanessa
+Marcel - Marcel
+Hanna - Hanna
+Samantha - Samantha
+Lydia - Lydia
+Franz - Franz
+Klink - Klink
+Jonas - Jonas
+Nora - Nora
+Jan - Jan
+Bruno - Bruno
+Esther - Esther
+Adrian - Adrian
+Marco - Marco
+Erik - Erik
+Pablo - Pablo
+Gabriel - Gabriel
+Romeo - Romeo
+Mario - Mario
+Helena - Helena
+Boris - Boris
+Leon - Leon
+Conrad - Conrad
+Hugo - Hugo
+Allah - Allah
+Satan - Satan
+Lena - Lena
+Carla - Carla
+Andrea - Andrea
+Vera - Vera
+Carmen - Carmen
+Sandra - Sandra
+Agnes - Agnes
+Müller - Miller (surname)
+Schmidt - Smith (surname)
+Edgar - Edgar
+Theo - Theo
+Melanie - Melanie
+Lars - Lars
+Doris - Doris
+Apollo - Apollo
+Cäsar - Caesar
+Abraham - Abraham
+Regina - Regina
+Sylvia - Sylvia
+Samuel - Samuel
+Claudia - Claudia
+Marianne - Marianne
+Luzifer - Lucifer
+Heidi - Heidi
+Netflix - Netflix
+Heinrich - Henry
+Sophia - Sophia
+Elisabeth - Elizabeth
+Ludwig - Ludwig
+Sven - Sven
+Napoleon - Napoleon
+Roland - Roland
+Georg - George
+Oskar - Oscar
+Moses - Moses
+Martini - Martini
+Fritz - Fritz
+Herbert - Herbert
+Elsa - Elsa
+Aspirin - Aspirin (trademark)
+Manuel - Manuel (given name)
+Viktor - Victor (given name)
+Judith - Judith (given name)
+Julius - Julius (given name)
+Josef - Joseph (given name)
+Johannes - John (given name)
+Abel - Abel (given name)
+Jakob - Jacob (given name)
+Elias - Elias (given name)
+Edith - Edith (given name)
+Gaby - Gaby (given name)
+Valerie - Valerie (given name)
+Daphne - Daphne (given name)
+Willi - Willi (given name)
+Marina - Marina (given name)
+Erica - Erica (given name)
+Lukas - Lukas (given name)
+Angelo - Angelo (given name)
+Marian - Marian (given name)
+Trudy - Trudy (given name)
+Potter - Potter (surname)
+Sonja - Sonja (given name)
+Thea - Thea (given name)
+Einstein - Einstein (surname)
+Grimm - Grimm (surname)
+Buddha - Buddha
+Mercedes - Mercedes (trademark)
+Barbie - Barbie (trademark)
+Jeep - Jeep (trademark)
+Kermit - Kermit
+Egon - Egon
+Tobias - Tobias
+Facebook - Facebook
+Ingrid - Ingrid
+Sofia - Sofia
+Werner - Werner
+Luther - Luther
+Borgia - Borgia
+Bush - Bush
+Isabella - Isabella
+Theresa - Theresa
+Caesar - Caesar
+Ronald - Ronald
+Magnus - Magnus
+Greta - Greta
+Miriam - Miriam
+Axel - Axel
+Jens - Jens
+Tristan - Tristan
+Yvonne - Yvonne
+Gerald - Gerald
+Gustav - Gustav
+Ida - Ida
+Patricia - Patricia
+Rupert - Rupert
+Bea - Bea
+Sabine - Sabine
+Anita - Anita
+
+## Rude (51)
+Scheiße - shit
+Arsch - ass
+Arschloch - asshole
+ficken - to fuck
+scheiß - shit (adj. prefix)
+Schlampe - slut
+Wichser - wanker
+Hure - whore
+Mistkerl - bastard
+verarschen - to make a fool of (vulgar)
+beschissen - crappy
+Bastard - bastard
+vögeln - to fuck
+Weib - broad, woman (pejorative)
+verpissen - to piss off
+Nutte - slut, prostitute
+Fresse - gob, mouth (vulgar)
+Scheißkerl - bastard, shitty guy
+Hurensohn - son of a bitch
+Titte - tit
+Penner - bum, tramp (derogatory)
+Miststück - bitch, wretch
+gottverdammt - goddamn
+scheißegal - don't give a damn
+Dreckskerl - bastard
+Blödmann - blockhead, idiot
+Vollidiot - complete idiot
+Schwuchtel - faggot (slur)
+Schwachkopf - dimwit
+bumsen - to screw
+pissen - to piss
+saufen - to booze (of animals/vulgar for drink)
+Muschi - pussy
+Depp - idiot
+Weichei - wimp, softie
+Fotze - vulgar term for vagina/insult
+Kacke - crap, poop
+Tussi - chick (derogatory)
+Drecksack - scumbag
+Scheißer - shitter, asshole
+Flittchen - slut
+verficken - to fuck
+verfickt - fucking
+Zigeuner - derogatory term for Roma
+Neger - derogatory term for Black person
+verrecken - to croak, perish (vulgar)
+flachlegen - to bed someone (vulgar)
+kacken - to shit
+Scheiß - shit
+Luder - bitch, wretch
+anpissen - to piss on
+
+## Loanword (extra)
+voilà - voilà
