@@ -10,7 +10,7 @@ namespace LanguageApp.Infrastructure;
 public static class DependencyInjection {
 	/// <summary>
 	/// Registers everything except the database provider: call a provider extension
-	/// (e.g. AddSqlServerPersistence) that registers <see cref="AppDbContext"/>.
+	/// (e.g. AddPostgreSqlPersistence) that registers <see cref="AppDbContext"/>.
 	/// </summary>
 	public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration) {
 		services.AddScoped<IUnitOfWork>(sp => sp.GetRequiredService<AppDbContext>());

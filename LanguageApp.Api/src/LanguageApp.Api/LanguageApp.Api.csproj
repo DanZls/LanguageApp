@@ -9,9 +9,8 @@
   <ItemGroup>
     <ProjectReference Include="..\LanguageApp.Application\LanguageApp.Application.csproj" />
     <ProjectReference Include="..\LanguageApp.Infrastructure\LanguageApp.Infrastructure.csproj" />
-    <!-- Database providers; the active one is chosen by "Database:Provider" -->
+    <!-- Database provider: PostgreSQL (Neon) -->
     <ProjectReference Include="..\LanguageApp.Infrastructure.PostgreSql\LanguageApp.Infrastructure.PostgreSql.csproj" />
-    <ProjectReference Include="..\LanguageApp.Infrastructure.SqlServer\LanguageApp.Infrastructure.SqlServer.csproj" />
   </ItemGroup>
 
   <ItemGroup>

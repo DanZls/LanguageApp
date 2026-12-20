@@ -4,7 +4,6 @@ using LanguageApp.Application;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using LanguageApp.Infrastructure;
 using LanguageApp.Infrastructure.PostgreSql;
-using LanguageApp.Infrastructure.SqlServer;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,20 +14,7 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddApplication();
 builder.Services.AddInfrastructure(builder.Configuration);
 
-// Database provider: "Database:Provider" in configuration, "SqlServer" (Azure SQL, default) or "PostgreSql" (Neon).
-// To support another database, add a LanguageApp.Infrastructure.<Provider> project with its own
-// Add<Provider>Persistence extension (and migrations) and add a case here.
-string databaseProvider = builder.Configuration["Database:Provider"] ?? "SqlServer";
-switch (databaseProvider) {
-	case "SqlServer":
-		builder.Services.AddSqlServerPersistence(builder.Configuration);
-		break;
-	case "PostgreSql":
-		builder.Services.AddPostgreSqlPersistence(builder.Configuration);
-		break;
-	default:
-		throw new InvalidOperationException($"Unsupported database provider '{databaseProvider}'.");
-}
+builder.Services.AddPostgreSqlPersistence(builder.Configuration);
 
 builder.Services.AddCors(options => {
 	options.AddPolicy("FrontendDev", policy => {

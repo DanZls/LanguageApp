@@ -6,7 +6,7 @@ namespace LanguageApp.Infrastructure.Persistence;
 
 /// <summary>
 /// Provider-agnostic model. Database-specific details (filtered indexes, included columns, migrations)
-/// belong to the provider projects, e.g. LanguageApp.Infrastructure.SqlServer.
+/// belong to the provider projects, e.g. LanguageApp.Infrastructure.PostgreSql.
 /// </summary>
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options), IUnitOfWork {
 	public DbSet<UserSettings> UserSettings => Set<UserSettings>();
