@@ -74,6 +74,7 @@ internal sealed class TranslationService(
 				TermExample = entry.TermExample,
 				Translation = entry.Translation,
 				TranslationWordForms = entry.TranslationWordForms,
+				TranslationAlternatives = entry.TranslationAlternatives,
 				TranslationExample = entry.TranslationExample,
 				Audio = audio.GetValueOrDefault(entry.TranslationId),
 				LastViewAt = item.LastViewAt,

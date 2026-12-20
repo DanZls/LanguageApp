@@ -1,39 +1,31 @@
 <section class="card card--vocabulary">
   <div class="card__body">
     <div class="word-panel">
-      <div class="field field--word">
-        <span class="field__label">
-          Word {{ isTermVisible() ? ` (#${translation().translationId})` : ""}}
+      <div class="field">
+        <span class="field__label field__label--number">
+          {{ isTermVisible() ? "#" + translation().translationId : "..." }}
         </span>
         <p class="field__value field__value--display">
-          @if(isTermVisible()) {
+          @if (isTermVisible()) {
             {{ translation().term }}
-          }
-          @else {
+          } @else {
             {{ "..." }}
           }
         </p>
-      </div>
-
-      <div class="field">
-        <span class="field__label">Example</span>
         <p class="field__value">
-          @if(isTermVisible()) {
+          @if (isTermVisible()) {
             {{ translation().termExample }}
-          }
-          @else {
+          } @else {
             {{ "..." }}
           }
         </p>
       </div>
 
       <div class="field field--translation">
-        <span class="field__label">Translation</span>
         <p class="field__value field__value--accent">
           @if (isTranslationVisible()) {
             {{ translation().translation }}
-          }
-          @else {
+          } @else {
             {{ "..." }}
           }
         </p>
@@ -42,18 +34,18 @@
             {{ translation().translationWordForms }}
           </p>
         }
-      </div>
-
-      <div class="field">
-        <span class="field__label">Translation example</span>
         <p class="field__value">
           @if (isTranslationVisible()) {
             {{ translation().translationExample }}
-          }
-          @else {
+          } @else {
             {{ "..." }}
           }
         </p>
+        @if (isTranslationVisible() && translation().translationAlternatives.length) {
+          <p class="field__value field__value--secondary">
+            {{ translation().translationAlternatives.join(", ") }}
+          </p>
+        }
       </div>
     </div>
 
@@ -64,24 +56,20 @@
         </button>
       }
       @if (isTranslationVisible()) {
-        <div class="actions-panel__row">
-          <button class="action action--soft" type="button" (click)="markLearned()">
-            Learned
-          </button>
-          <button class="action action--ghost" type="button" (click)="markViewed()">
-            Next
-          </button>
-        </div>
-        <div class="actions-panel__row">
-          <button class="action action--ghost" type="button" (click)="markMarked()" [disabled]="isMarked()">
-            <span class="material-symbols-outlined">bookmark</span>
-            {{ isMarked() ? 'Marked' : 'Mark' }}
-          </button>
-          <button class="action action--ghost" type="button" (click)="markSkipped()">
-            <span class="material-symbols-outlined">block</span>
-            Skip
-          </button>
-        </div>
+        <button class="action action--soft" type="button" (click)="markLearned()">
+          Learned
+        </button>
+        <button class="action action--ghost" type="button" (click)="markViewed()">
+          Next
+        </button>
+        <button class="action action--ghost" type="button" (click)="markMarked()" [disabled]="isMarked()">
+          <span class="material-symbols-outlined">bookmark</span>
+          {{ isMarked() ? 'Marked' : 'Mark' }}
+        </button>
+        <button class="action action--ghost" type="button" (click)="markSkipped()">
+          <span class="material-symbols-outlined">block</span>
+          Skip
+        </button>
         <button class="action" type="button" (click)="playTranslationAudio()" [disabled]="!hasTranslationAudio()">
           <span class="material-symbols-outlined">volume_up</span>
           Play audio

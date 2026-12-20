@@ -28,6 +28,7 @@ export class VocabularyComponent implements OnInit {
     termExample: null,
     translation: '',
     translationWordForms: null,
+    translationAlternatives: [],
     translationExample: null,
     audio: null,
     lastViewAt: null,

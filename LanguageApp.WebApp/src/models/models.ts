@@ -5,6 +5,7 @@ export interface TranslationBatchItemDto {
   termExample: string | null;
   translation: string;
   translationWordForms: string | null;
+  translationAlternatives: string[];
   translationExample: string | null;
   audio: number[] | null;
   lastViewAt: string | null;

@@ -8,6 +8,7 @@ public class TranslationBatchItemDto {
 	public string? TermExample { get; set; }
 	public string Translation { get; set; } = "";
 	public string? TranslationWordForms { get; set; }
+	public List<string> TranslationAlternatives { get; set; } = [];
 	public string? TranslationExample { get; set; }
 	public byte[]? Audio { get; set; }
 	public DateTimeOffset? LastViewAt { get; set; }

@@ -35,7 +35,7 @@
   flex: 1 1 auto;
   min-height: 0;
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: 1fr minmax(12rem, 16rem);
   gap: 3rem;
 }
 
@@ -58,6 +58,10 @@
   border-color: var(--accent);
 }
 
+.field > * + * {
+  margin-top: 0.5rem;
+}
+
 .field__label {
   display: block;
   font-family: var(--font-body);
@@ -66,6 +70,10 @@
   text-transform: uppercase;
   color: var(--muted);
   margin-bottom: 0.4rem;
+}
+
+.field__label--number {
+  margin-bottom: 0;
 }
 
 .field__value {
@@ -168,15 +176,6 @@
 
 .action--ghost {
   color: var(--muted);
-}
-
-.actions-panel__row {
-  display: flex;
-  gap: 0.9rem;
-}
-
-.actions-panel__row .action {
-  flex: 1;
 }
 
 @media (max-width: 780px) {
