@@ -1,0 +1,277 @@
+## Köter
+T: (noun) дворняжка (Promenadenmischung, Köter)
+T: (noun) шавка (Pinscher, Kläffer, Köter)
+T: (noun) пес (Hund, Köter)
+
+## Nervensäge
+T: (noun) нервотрепка (Nervensäge)
+
+## Seuche
+T: (noun) заразная болезнь (Seuche)
+T: (noun) эпидемия (Epidemie, Seuche)
+T: (noun) мор (Seuche, Massensterben)
+T: (noun) зараза (Infektion, Pest, Seuche)
+D: (noun) gefährliche ansteckende Krankheit, die sich schnell ausbreitet
+
+## Individuum
+T: (noun) индивид (Individuum)
+T: (noun) индивидуум (Einzelperson, Individuum)
+T: (noun) личность (Persönlichkeit, Person, Gestalt, Individuum)
+T: (noun) особь (Individuum)
+T: (noun) тип (Charakterkopf, Typ, Stamm, Kerl, Bursche, Individuum)
+T: (noun) субъект (Kerl, Bursche, Subjekt, Individuum)
+D: (noun) Mensch als Einzelwesen [in seiner jeweiligen Besonderheit]
+D: (noun) einzelnes pflanzliches oder tierisches Lebewesen [als Vertreter seiner Spezies]
+D: (noun) kleinstes chemisches Teilchen jeglicher Art
+
+## Unterschlupf
+T: (noun) убежище (Port, Zuflucht, Unterkunft, Bleibe, Zufluchtsort, Unterschlupf)
+D: (noun) Ort, an dem man Schutz findet oder an dem man sich vorübergehend verbirgt
+
+## Tätowierung
+T: (noun) татуировка (Tätowierung)
+
+## Niete
+T: (noun) заклепка (Niete, Zugniet)
+T: (noun) пустой билет (Niete)
+T: (noun) ничтожество (Nichtigkeit, Niete, Null, Nichts)
+T: (noun) пустышка (Niete, Lutscher, Schnuller, Nuckel)
+D: (noun) Los, das keinen Gewinn bringt
+D: (noun) Person, die nichts leistet, zu nichts taugt; unfähiger Mensch
+D: (noun) Bolzen aus Metall mit verbreitertem Ende, der dazu dient, [metallene] Werkstücke fest miteinander zu verbinden
+
+## verschenken
+T: отдавать
+D: (verb) schenkend austeilen, als Geschenk weggeben
+D: (verb) sich jemandem [der dessen nicht würdig ist] hingeben
+D: (verb) ungewollt nicht nutzen
+
+## Aspekt
+T: (noun) аспект (Aspekt)
+T: (noun) точка зрения (Sicht, Ansicht, Hinsicht, Auffassung, Einstellung, Aspekt)
+T: (noun) сторона (Seite, Flanke, Partei, Teil, Aspekt)
+T: (noun) вид (Aussicht, Ansicht, Sicht, Gestalt, Form, Aspekt)
+D: (noun) Blickwinkel, Blickrichtung, Betrachtungsweise, Blick-, Gesichtspunkt
+D: (noun) bestimmte Stellung von Sonne, Mond und Planeten zueinander und zur Erde
+D: (noun) [in den slawischen Sprachen besonders ausgeprägte] grammatische Kategorie, mit der die Sprecher[innen] die Vollendung oder Nichtvollendung eines Geschehens aus ihrer Sicht ausdrücken
+
+## brandneu
+T: совершенно новый
+D: (adjective) ganz neu
+
+## Besen
+T: (noun) метла (Besen)
+T: (noun) веник (Besen)
+T: (noun) щетка (Bürste, Besen)
+T: (noun) помело (Besen, Ofenwisch)
+T: (noun) венчик (Blumenkrone, Kränzchen, Besen)
+T: (noun) метелка (Rispe, Besen)
+D: (noun) aus gebündelten Rosshaaren, Borsten, Reisig o. Ä. gefertigtes, mit einem Stiel oder Griff versehenes Gerät zum Fegen, Kehren
+D: (noun) Stahlbesen
+D: (noun) Penis
+
+## Jazz
+T: (noun) джаз (Jazz)
+D: (noun) Musik für bestimmte Schlag- und Blasinstrumente, die ihren Ursprung in der Musik der nordamerikanischen Schwarzen hat
+
+## Mieter
+T: (noun) съемщик (Mieter, Abmieter)
+T: (noun) наниматель (Mieter)
+T: (noun) арендатор (Pächter, Mieter, Pachtmann)
+T: (noun) квартирант (Mieter, Untermieter)
+T: (noun) постоялец (Einlieger, Mieter, Gast)
+D: (noun) Person, die etwas mietet
+
+## erfrieren
+T: (verb) замерзать (einfrieren, gefrieren, frieren, erfrieren, vereisen)
+T: (verb) окоченеть (erfrieren, erstarren)
+T: (verb) застывать (erkalten, erstarren, frieren, erfrieren, gerinnen)
+T: (verb) отморозить (erfrieren)
+D: (verb) durch übermäßige Frosteinwirkung umkommen
+D: (verb) (von Gliedmaßen oder deren Teilen) durch Frosteinwirkung absterben
+D: (verb) durch Frosteinwirkung an Gliedmaßen geschädigt werden
+D: (verb) durch Frosteinwirkung eingehen
+D: (verb) (von bestimmten pflanzlichen Nahrungsmitteln) durch Frosteinwirkung verderben
+D: (verb) starr werden, erstarren
+
+## grunzen
+T: (verb) хрюкать (grunzen)
+T: (verb) бурчать (brummen, murmeln, grunzen, knurren)
+D: (verb) (von bestimmten Tieren, besonders Schweinen) dunkle, raue, kehlige Laute ausstoßen
+D: (verb) undeutlich, mit tiefem, kehligem Laut äußern, sagen
+D: (verb) einen tiefen, kehligen Laut als Ausdruck des Behagens von sich geben
+
+## Neuanfang
+T: Новое начало
+D: (noun) Neubeginn
+
+## Säufer
+T: (noun) пьяница (Branntweiner, Trunkenbold, Trinker, Säufer)
+T: (noun) пропойца (Branntweiner, Trunkenbold, Säufer)
+T: (noun) алкоголик (Alkoholiker, Branntweiner, Säufer)
+
+## verboten
+T: (adjective) запрещенный (verboten, untersagt)
+T: (adjective) запретный (verboten, unerlaubt)
+D: (adjective) unmöglich (2)
+
+## intellektuell
+T: (adjective) интеллектуальный (intellektuell, verstandesmäßig)
+T: (adjective) умственный (geistig, intellektuell)
+D: (adjective) den Intellekt betreffend; verstandesmäßig, geistig
+D: (adjective) einseitig, betont verstandesmäßig, auf den Intellekt ausgerichtet
+D: (adjective) die Intellektuellen betreffend, zu ihnen gehörend
+
+## Orchester
+T: (noun) оркестр (Orchester, Musikkapelle, Spielleute)
+D: (noun) größeres Ensemble (1a) aus Instrumentalisten, in dem bestimmte Instrumente mehrfach besetzt sind und das unter der Leitung eines Dirigenten spielt
+D: (noun) Orchestergraben
+
+## Senf
+T: (noun) горчица (Senf)
+D: (noun) aus dem gemahlenen Samen des Senfs (2) hergestellte gelbliche, breiige, scharf schmeckende Paste, die zu bestimmten Fleischgerichten gegessen wird
+D: (noun) in verschiedenen Arten wachsende Pflanze, aus deren Samenkörnern der Senf (1) hergestellt wird
+
+## erneuern
+T: (verb) обновлять (erneuern, auffrischen, renovieren, verjüngen, einweihen)
+T: (verb) возобновить (erneuern, wieder anfangen)
+T: (verb) подновлять (erneuern, auffrischen, aufmöbeln, aufarbeiten)
+T: (verb) реставрировать (wieder herrichten, restaurieren, wieder herstellen, erneuern)
+T: (verb) восстанавливать (instand setzen, restituieren, wieder herstellen, wieder aufbauen, aufbauen, erneuern)
+T: (verb) возобновлять (revalidieren, erneuern, wieder aufnehmen, wiederholen)
+T: (verb) продлевать (verlängern, länger machen, ausdehnen, erneuern)
+D: (verb) (Altes, Verbrauchtes) gegen Neues auswechseln
+D: (verb) (durch Ausbessern, Auswechseln von Einzelteilen, Neuanstrich o. Ä.) wiederherstellen, renovieren
+D: (verb) [von innen heraus] neu werden, neue Kraft gewinnen
+D: (verb) neu beleben; wieder in Erinnerung rufen, wieder wirksam werden lassen
+D: (verb) für weiterhin gültig erklären [lassen]
+
+## aufschneiden
+T: (verb) разрезать (zerschneiden, aufschneiden, durchschneiden, tranchieren, schlitzen, zerschlitzen)
+T: (verb) взрезать (aufschneiden)
+T: (verb) вскрывать (öffnen, aufmachen, aufdecken, aufzeigen, bloßlegen, aufschneiden)
+T: (verb) нарезать (aufschneiden, einschneiden, tranchieren, abstechen)
+T: (verb) порезать (aufschneiden, einschneiden, ritzen)
+T: (verb) хвастать (prahlen, angeben, aufschneiden)
+T: (verb) привирать (aufschneiden, flunkern)
+T: (verb) бахвалиться (prahlen, aufschneiden, großtun, schwadronieren)
+D: (verb) durch Schneiden öffnen
+D: (verb) durch Schneiden zerteilen, zerlegen, in Scheiben, in Stücke schneiden
+
+## Verwaltung
+T: (noun) управление (Hantierung, Verwaltung, Intendanz, Leitung, Lenkung, Führung)
+T: (noun) заведование (Leitung, Verwaltung)
+T: (noun) администрация (Verwaltung, Administration)
+T: (noun) правление (Regierung, Verwaltung, Leitung, Herrschaft, Vorstand, Direktorium)
+T: (noun) управа (Gerechtigkeit, Verwaltung)
+T: (noun) администрирование (Überorganisation, Administration, Leitung, Verwaltung, Verwaltungsfunktion)
+T: (noun) обслуживание (Bedienung, Hilfsdienst, Betreuung, Versorgung, Instandhaltung, Verwaltung)
+D: (noun) das Verwalten, Verwaltetwerden; Regie (2)
+D: (noun) verwaltende Stelle (eines Unternehmens o. Ä.); Verwaltungsbehörde
+D: (noun) Räumlichkeiten, Gebäude der Verwaltung (2a)
+D: (noun) Verwaltungsapparat in seiner Gesamtheit
+
+## Papagei
+T: (noun) попугай (Papagei, Nachbeter)
+T: (noun) попка (Papagei)
+D: (noun) in den Tropen heimischer, meist größerer Vogel mit farbenprächtigem Gefieder und stark gekrümmtem Schnabel, der leicht lernt, Stimmen zu imitieren
+
+## Bewerbung
+T: (noun) заявление (Erklärung, Behauptung, Eingabe, Bewerbung, Anmeldung, Anzeige)
+D: (noun) das Sichbewerben
+D: (noun) Bewerbungsschreiben
+D: (noun) das Bewerben (2)
+
+## mehrfach
+T: (adjective) многократный (vielfach, mehrfach, mehrmalig)
+T: (adjective) неоднократный (mehrmalig, mehrfach, öfter, wiederholt)
+T: (adverb) неоднократно (mehrfach)
+T: (adverb) многократно (mehrfach, vielfach, x-mal)
+D: (adjective) sich in gleicher Form mehrere Male wiederholend; mehrmalig
+D: (adjective) (im Hinblick auf Menge, Anzahl) auf verschiedene Weise
+D: (adjective) mehr als einmal; mehrmals
+
+## verhelfen
+T: помощь
+D: (verb) dafür sorgen, dass (jemand etwas, was er erstrebt) erhält, erlangt
+
+## Schwiegersohn
+T: (noun) зять (Schwiegersohn, Schwager)
+D: (noun) Ehemann der Tochter
+
+## Hörer
+T: (noun) слушатель (Hörer, Zuhörer, Besucher)
+T: (noun) телефонная трубка (Muschel, Hörer)
+T: (noun) наушники (Kopfhörer, Doppelkopfhörer, Hörer)
+
+## Finanzen
+T: (noun) бюджет (Haushalt, Etat, Budget, Finanzen)
+T: (noun) финансы (Finanzen)
+D: Finanz-, Geldwesen
+D: Einkünfte oder Vermögen des Staates, eines Landes, einer Körperschaft des öffentlichen Rechts u. Ä.
+D: Geld, das jemand zur Verfügung hat
+
+## Verteidiger
+T: (noun) защитник (Paraklet, Verteidiger, Verfechter, Beschützer, Befürworter, Rechtsanwalt)
+D: (noun) jemand, der etwas, sich, jemanden verteidigt (1)
+D: (noun) Spieler, dessen Hauptfunktion es ist, gegnerische Tore zu verhindern
+D: (noun) jemand, der jemanden verteidigt (3); Strafverteidiger
+
+## lose
+T: (adjective) незакрепленный (lose)
+T: (adjective) слабый (schwach, schlaff, lose, locker, schwächlich, kränklich)
+T: (adjective) свободный (frei, freiliegend, ungehindert, ungezwungen, zwanglos, lose)
+T: (adjective) беспутный (ausschweifend, liederlich, wüst, verderbt, lose, locker)
+T: (adverb) слабо (lose, schlecht, schwach)
+T: (adverb) свободно (fließend, frei, geläufig, leicht, lose, ungehindert)
+T: (adverb) навалом (unverpackt, jede Menge, lose)
+D: (adjective) nicht [mehr] fest [an]haftend; nicht [mehr] fest verbunden, nicht [mehr] eng aneinandergrenzend
+D: (adjective) nicht eng anliegend, locker
+D: (adjective) aufgelockert, nicht dicht
+D: (adjective) nicht verpackt, in einzelnen Stücken
+D: (adjective) leichtfertig, ohne sittlichen Halt, unmoralisch
+D: (adjective) frech, dreist
+D: (noun) schlaffes Tau[stück]
+
+## hindurch
+T: (adverb) насквозь (durch und durch, hindurch)
+T: (adverb) сквозь (hindurch)
+D: über einen bestimmten Zeitraum hinweg; während
+
+## Vorsitzender
+T: Председатель
+D: (noun) Person, die einen Verein, eine Partei o. Ä. leitet, in einer Gruppe als Verantwortlicher die leitende Position hat
+
+## Höflichkeit
+T: (noun) вежливость (Höflichkeit)
+T: (noun) учтивость (Höflichkeit)
+T: (noun) любезность (Liebesdienst, Gutwilligkeit, Liebenswürdigkeit, Gefälligkeit, Freundlichkeit, Höflichkeit)
+T: (noun) галантность (Galanterie, Höflichkeit, Ritterlichkeit)
+
+## Sonnenbrille
+T: (noun) солнцезащитные очки (Sonnenbrille)
+D: (noun) Brille mit dunkel getönten Gläsern zum Schutz der Augen vor zu starker Helligkeit des Sonnenlichts
+
+## voraussetzen
+T: (verb) предполагать (annehmen, vermuten, mutmaßen, voraussetzen, denken, erwarten)
+T: (verb) иметь условием (voraussetzen)
+D: (verb) als vorhanden, als gegeben annehmen
+D: (verb) als notwendige Vorbedingung für etwas haben, verlangen
+
+## Expedition
+T: (noun) экспедиция (Expedition, Versandabfertigung)
+T: (noun) отправка (Verschickung, Verfrachtung, Absendung, Einsendung, Versand, Expedition)
+T: (noun) отправление (Verschickung, Absendung, Einsendung, Abfertigung, Fortschaffung, Expedition)
+D: (noun) Forschungsreise einer Personengruppe [in unerschlossene Gebiete]
+D: (noun) Personengruppe, die eine Expedition (1a) unternimmt
+D: (noun) [ins Ausland] entsendete Personengruppe, die [für einen Verband, ein Unternehmen o. Ä.] bestimmte Aufgaben wahrnehmen soll
+D: (noun) Versand-, Abfertigungsabteilung [einer Firma]
+D: (noun) Expedierung
+
+## originell
+T: (adjective) оригинальный (original, echt, originell, neuartig)
+T: (adjective) своеобразный (eigentümlich, eigenartig, eigen, originell, unverwechselbar)
+T: (adjective) самобытный (eigenartig, originell, urwüchsig)
+D: (adjective) voller Originalität (2)
+D: (adjective) sonderbar, eigenartig, komisch
+

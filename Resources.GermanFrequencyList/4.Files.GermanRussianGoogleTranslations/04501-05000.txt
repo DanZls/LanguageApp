@@ -1,0 +1,3654 @@
+## ungerecht
+T: (adjective) несправедливый (ungerecht, ungerechtfertigt, unberechtigt, unrecht)
+D: (adjective) nicht gerecht (1)
+
+## Reue
+T: (noun) раскаяние (Reue, Buße)
+T: (noun) сожаление (Leidwesen, Reue, Bedauern)
+T: (noun) покаяние (Buße, Reue)
+D: (noun) tiefes Bedauern über eine als übel, unrecht, falsch erkannte Handlungsweise
+
+## Rhythmus
+T: (noun) ритм (Rhythmus, Takt)
+D: (noun) zeitliche Gliederung des melodischen Flusses, die sich aus der Abstufung der Tonstärke, der Tondauer und des Tempos ergibt
+D: (noun) Gliederung des Sprachablaufs durch Wechsel von langen und kurzen, betonten und unbetonten Silben, durch Pausen und Sprachmelodie
+D: (noun) Gleichmaß, gleichmäßig gegliederte Bewegung; periodischer Wechsel, regelmäßige Wiederkehr
+D: (noun) Gliederung eines Werks der bildenden Kunst, besonders eines Bauwerks, durch regelmäßigen Wechsel bestimmter Formen
+
+## Stipendium
+T: (noun) стипендия (Stipendium)
+D: (noun) von öffentlichen Stellen, aus Stiftungen o. Ä. für eine bestimmte Zeit bzw. für eine bestimmte Arbeit gewährte finanzielle Unterstützung für Studierende, Künstler[innen] o. Ä.
+
+## Struktur
+T: (noun) структура (Gefüge, Strukturaufbau, Struktur, Beschaffenheit, Gliederung, Organisation)
+T: (noun) устройство (Einrichtung, Etablierung, Gefüge, Unterbringung, Organisation, Struktur)
+T: (noun) строение (Gefüge, Konstruktion, Struktur, Beschaffenheit, Bau, Aufbau)
+T: (noun) текстура (Gefüge, Textur, Struktur, Maserung)
+T: (noun) уклад (Struktur, Aufbau)
+T: (noun) конфигурация (Konfiguration, Konfigurierung, Ausbaustufe, Mitralherzkonfiguration, Kombination, Struktur)
+T: (noun) состав (Zusammensetzung, Komposition, Bestand, Zutaten, Struktur)
+D: (noun) Anordnung der Teile eines Ganzen zueinander; gegliederter Aufbau, innere Gliederung
+D: (noun) Gefüge, das aus Teilen besteht, die wechselseitig voneinander abhängen; in sich strukturiertes Ganzes
+D: (noun) reliefartig gestaltete Oberfläche von Stoffen
+
+## Überwachungskamera
+T: Камера наблюдения
+
+## Ire
+T: (noun) ирландец (Ire, Irländer)
+D: (noun) Einwohnerbezeichnung zu Irland
+
+## erwidern
+T: (verb) отвечать (antworten, einstehen, beantworten, entgegnen, erwidern, entsprechen)
+T: (verb) возразить (erwidern, entgegnen, widersprechen)
+T: (verb) возражать (beanstanden, erwidern, entgegnen, widersprechen, einwenden, sich widersetzen)
+D: (verb) antworten, entgegnen
+D: (verb) auf etwas in gleicher oder entsprechender Weise reagieren
+
+## Siegel
+T: (noun) печать (Stempel, Siegel, Presse, Druck, Signet, Petschaft)
+T: (noun) штемпель (Deferent, Stempel, Siegel)
+D: (noun) Stempel zum Abdruck, Eindruck eines Zeichens in weiche Masse, zum Siegeln; Petschaft
+D: (noun) Abdruck eines Siegels (1a), einen Siegelabdruck tragendes Stück Siegellack o. Ä., mit dem etwas versiegelt ist
+D: (noun) Stempel, mit dem man ein Siegel (2b) auf etwas drückt
+D: (noun) Stempelabdruck, mit dem Behörden o. Ä. die Echtheit von Dokumenten, Urkunden o. Ä. bestätigen; Dienstsiegel
+D: (noun) von jemandem als Siegelbild benutzte Darstellung o. Ä.
+
+## Käfer
+T: (noun) жук (Käfer)
+
+## Wurf
+T: (noun) бросок (Wurf, Schwung, Sprung)
+T: (noun) бросание (Wurf, Werfen)
+T: (noun) метание (Wurf, Werfen)
+T: (noun) выброс (Emission, Blip, Ausstoß, Wurf, Ausbruch, Aussteuerung)
+T: (noun) помет (Zucht, Mist, Kot, Dreck, Wurf)
+T: (noun) выводок (Brut, Wurf)
+T: (noun) приплод (Brut, Wurf, Zuwuchs)
+D: (noun) das Werfen
+D: (noun) das Werfen (von Speer, Diskus, Hammer o. Ä.) in möglichst große Weite; Weitwurf
+D: (noun) das Werfen und Rollenlassen der Kugel
+D: (noun) das Werfen, Rollenlassen eines oder mehrerer Würfel
+D: (noun) gelungenes [künstlerisches] Werk, etwas Bedeutendes, Erfolgreiches
+D: (noun) Faltenwurf
+D: (noun) (von bestimmten Säugetieren) Gesamtheit der auf einmal geborenen Jungen eines Muttertiers
+
+## Wurst
+T: (noun) колбаса (Wurst)
+D: (noun) Nahrungsmittel aus zerkleinertem Fleisch [mit Innereien, Blut] und Gewürzen, das in [künstliche] Därme (2) gefüllt wird
+D: (noun) etwas, was wie eine Wurst aussieht, die Form einer länglichen Rolle hat
+
+## Ähnlichkeit
+T: (noun) сходство (Ähnlichkeit, Gleichheit)
+T: (noun) подобие (Ähnlichkeit, Kongruenz, Ebenbild, Analogie)
+
+## Birne
+T: (noun) груша (Birne)
+T: (noun) грушевое дерево (Birne)
+T: (noun) лампочка (Birne, Lampe)
+T: (noun) башка (Oberstübchen, Birne, Rübe, Kürbis, Schädel)
+T: (noun) конвертер (Konverter, Birne)
+D: (noun) meist eirunde, sich zum Stiel hin verjüngende grüngelbe oder bräunliche Frucht des Birnbaums mit saftigem Fruchtfleisch und Kerngehäuse
+D: (noun) Birnbaum (1)
+D: (noun) Birnbaum (2)
+D: (noun) Glühbirne
+D: (noun) Kopf (1)
+
+## umgehend
+T: (adjective) срочный (eilig, dringend, dringlich, befristet, umgehend)
+T: (adjective) немедленный (unverzüglich, sofortig, prompt, umgehend)
+T: (adverb) незамедлительно (unverzüglich, umgehend, prompt)
+T: (adverb) безотлагательно (ohne Verschub, unverzüglich, umgehend, prompt)
+T: (adverb) немедленно (unverzüglich, sofort, augenblicklich, gleich, prompt, umgehend)
+T: (adverb) срочно (eilig, dringend, umgehend, prompt)
+D: (adjective) sofort, bei der ersten Gelegenheit
+
+## verwirrend
+T: (verb) запутать (verwirren)
+T: (verb) перепутать (verwirren, durcheinander bringen)
+T: (verb) путать (verwickeln, verwirren, vermischen, verwechseln)
+T: (verb) спутывать (verfilzen, verwirren, verwickeln, verheddern, durcheinander bringen, verwechseln)
+T: (verb) запутывать (verwirren, komplizieren, verwickeln, verstricken, verheddern, verfitzen)
+T: (verb) перепутывать (verwirren, verwechseln, vertauschen)
+T: (verb) смешивать (mischen, vermischen, untermischen, mengen, vermengen, verrühren)
+T: (verb) сбивать с толку (durcheinander bringen, irreführen, irremachen, verwirren, irritieren)
+T: (verb) приводить в замешательство (brouillieren, in Verlegenheit bringen, aus der Fassung bringen, irremachen, verwirren)
+T: (verb) смущать (brouillieren, verwirren, bestürzen, in Verlegenheit bringen, verlegen machen, aus der Fassung bringen)
+T: (verb) конфузить (konfus machen, verwirren, verwirrt machen)
+D: (adjective) geeignet, Verwirrung zu stiften
+
+## befassen
+T: иметь дело с
+D: (verb) sich [eingehend] beschäftigen, auseinandersetzen
+D: (verb) jemanden beauftragen, ihn dazu bringen, veranlassen, sich mit etwas Bestimmtem zu beschäftigen, auseinanderzusetzen
+D: (verb) berühren, betasten
+
+## bluffen
+T: (verb) надувать (muscheln, verschwellen, aufblasen, belemmern, aufpumpen, bluffen)
+T: (verb) морочить (täuschen, foppen, bluffen)
+T: (verb) дурачить (narren, vormachen, zum Narren halten, betrügen, bluffen, foppen)
+D: (verb) bewusst irreführen, täuschen
+
+## Brandy
+T: (noun) бренди (Brandy, Weinbrand)
+D: (noun) englische Bezeichnung für: Weinbrand
+
+## aufzeichnen
+T: (verb) начертить (aufzeichnen)
+T: (verb) вычерчивать (aufzeichnen)
+T: (verb) нарисовать (aufzeichnen)
+T: (verb) намечать (aufzeichnen, entwerfen, skizzieren, andeuten, abstecken, vorsehen)
+T: (verb) зарисовать (aufzeichnen, skizzieren)
+T: (verb) записывать (verzeichnen, aufschreiben, intitulieren, anschreiben, aufzeichnen, anmerken)
+D: (verb) auf etwas zeichnen
+D: (verb) erklärend hinzeichnen
+D: (verb) zur Dokumentation schriftlich, auf Tonträger oder Film festhalten
+
+## verrotten
+T: (verb) истлевать (verwesen, vermodern, verrotten)
+T: (verb) гнить (faulen, verderben, verfaulen, modern, vermodern, verrotten)
+T: (verb) загнивать (verfaulen, verrotten)
+T: (verb) портиться (verderben, faulen, faul werden, verrotten, stocken)
+D: (verb) faulen, modern und sich zersetzen
+D: (verb) (besonders unter dem Einfluss der Witterung) verderben, zerfallen und unbrauchbar werden
+
+## umstellen
+T: (verb) переставлять (umgliedern, umstellen, verstellen, versetzen, umordnen)
+T: (verb) перестраивать (neu gestalten, umbauen, umstellen)
+T: (verb) переводить (überleiten, herüberführen, hinüberführen, überführen, verlagern, umstellen)
+T: (verb) переключать (schalten, umschalten, umstellen)
+T: (verb) обставлять (umstellen, umgeben, arrangieren, ausstatten, einrichten, übertrumpfen)
+T: (verb) окружать (umgrenzen, umfangen, umwogen, einsäumen, umgeben, umstellen)
+T: (verb) оцеплять (absperren, umzingeln, umstellen, abriegeln)
+D: (verb) sich auf allen Seiten (um jemanden, etwas) aufstellen, sodass niemand entkommen kann
+D: (verb) anders, an eine andere Stelle, an einen anderen Platz stellen
+D: (verb) anders stellen, einstellen; umschalten
+D: (verb) auf etwas anderes einstellen; zu etwas anderem [mit etwas, jemandem] übergehen
+D: (verb) auf veränderte Verhältnisse einstellen, veränderten Verhältnissen anpassen
+
+## hiervon
+T: этого
+D: (adverb) von dieser Stelle, diesem Gegenstand hier [entfernt]; von der soeben genannten Stelle, dem soeben genannten Gegenstand [entfernt]
+D: (adverb) von diesem Gegenstand o. Ä. hier; von dem soeben erwähnten Gegenstand, der soeben erwähnten Sache o. Ä. [als Ausgangspunkt]
+D: (adverb) von der soeben erwähnten Sache, Angelegenheit; hinsichtlich der soeben erwähnten Sache, Angelegenheit
+D: (adverb) als Folge des soeben erwähnten Vorgangs, Zustands o. Ä.; durch die soeben erwähnte Sache, Angelegenheit [verursacht]
+D: (adverb) von der soeben erwähnten Menge als [An]teil
+D: (adverb) von dieser Sache hier als Grundlage, aus diesem Material hier
+
+## Abschnitt
+T: (noun) раздел (Aufteilung, Auseinandersetzung, Rubrik, Ziffer, Abschnitt, Teil)
+T: (noun) отрезок (Strecke, Spanne, Abschnitt, Teilausschnitt)
+T: (noun) период (Periode, Zeit, Abschnitt, Stadium, Zeitabschnitt)
+T: (noun) фаза (Phase, Abschnitt, Stadium)
+T: (noun) дистанция (Piste, Distanz, Entfernung, Strecke, Abstand, Abschnitt)
+T: (noun) участок (Strecke, Abschnitt, Bereich, Gelände, Terrain, Revier)
+T: (noun) сегмент (Abschnitt, Segment)
+T: (noun) этап (Etappe, Stufe, Station, Abschnitt)
+T: (noun) купон (Coupon, Gutschein, Abschnitt, Kupon)
+D: (noun) Teil[stück] von etwas Geschriebenem oder Gedrucktem; Kapitel, Passus Abschn.
+D: (noun) Teil eines Gebietes, eines Geländes, eines Weges o. Ä.
+D: (noun) [Wohn]bereich, Bezirk
+D: (noun) Zeitspanne, Periode
+D: (noun) abgeschnittenes Stück
+D: (noun) abtrennbarer Teil eines Formulars, einer Eintrittskarte o. Ä.
+D: (noun) abgegrenzter Teil eines Organs, eines Organismus o. Ä.
+
+## Vulkan
+T: (noun) вулкан (Vulkan)
+D: (noun) Gott des Feuers
+D: (noun) Berg, aus dessen Innerem glühende Massen von Gestein o. Ä. geschleudert werden
+
+## verschlucken
+T: (verb) проглатывать (schlucken, hinteressen, herunterschlucken, verschlucken, verschlingen, einstecken)
+D: (verb) durch Schlucken in den Magen gelangen lassen; hinunterschlucken (1)
+D: (verb) unterdrücken, nicht äußern
+D: (verb) etwas beim Schlucken in die Luftröhre bekommen
+
+## lähmen
+T: (verb) парализовать (paralysieren, lähmen, lahmlegen)
+
+## verdecken
+T: (verb) закрывать (zupacken, zutun, schließen, zuschließen, zumachen, verdecken)
+T: (verb) покрывать (bedecken, einstreichen, decken, abdecken, belegen, verdecken)
+T: (verb) скрывать (hehlen, verbergen, hinwegtäuschen, verstecken, verdecken, unterschlagen)
+T: (verb) укрывать (decken, hehlen, abdecken, kaschieren, verdecken, verhehlen)
+T: (verb) заслонять (verhüllen, bedecken, verdecken, abdecken, abschirmen, verdunkeln)
+T: (verb) обволакивать (beziehen, verhüllen, bewölken, umhüllen, verdecken)
+D: (verb) durch sein Vorhandensein den Blicken, der Sicht entziehen
+D: (verb) bedecken, zudecken und dadurch den Blicken entziehen
+
+## Verlobung
+T: (noun) обручение (Verlobung, Verlöbnis)
+T: (noun) помолвка (Verlobung, Verlöbnis)
+D: (noun) das Sichverloben
+D: (noun) Fest anlässlich einer Verlobung (1)
+
+## gleichfalls
+T: (adverb) также (auch, außerdem, ebenfalls, gleichfalls)
+T: (adverb) тоже (auch, ebenfalls, gleichfalls)
+T: (adverb) равным образом (gleichermaßen, gleichfalls, ebenfalls)
+D: (adverb) in gleicher Weise; auch; ebenfalls
+
+## Trauma
+T: (noun) травма (Verletzung, Trauma)
+D: (noun) starke psychische Erschütterung, die [im Unterbewusstsein] noch lange wirksam ist
+D: (noun) durch Gewalteinwirkung entstandene Verletzung des Organismus
+
+## einbauen
+T: (verb) устанавливать (aufstellen, einstellen, einbauen, montieren, statuieren, installieren)
+T: (verb) вмонтировать (einbauen, einarbeiten, einschneiden)
+T: (verb) вделывать (einfassen, einsetzen, einbauen, einbetten, einfügen)
+T: (verb) встраивать (einbauen)
+D: (verb) durch Bauarbeiten in etwas einfügen, herstellen
+D: (verb) mithilfe eines bestimmten [technischen] Verfahrens in etwas (besonders in eine technische Vorrichtung) einfügen, einsetzen, montieren
+D: (verb) als gute Ergänzung einfügen
+
+## Prügel
+T: (noun) палка (Dagg, Stock, Stab, Prügel, Stiel)
+T: (noun) кругляк (Prügel, Kieselstein, Kiesel, Rundholz)
+T: (noun) побои (Dresche, Keile, Senge, Tracht Prügel, Prügel, Haue)
+T: (noun) трепка (Prügel)
+
+## Balkon
+T: (noun) балкон (Balkon, Erker, Söller)
+T: (noun) сиськи (Busen, Balkon, Holz)
+D: (noun) von einem Geländer o. Ä. umgebener, vorspringender Teil an einem Gebäude, den man vom Inneren des Hauses aus betreten kann
+D: (noun) (im Theater oder Kino) etwa in der Höhe eines Stockwerks in den Zuschauerraum hineinragender Vorbau mit Sitzplätzen
+
+## Angreifer
+T: (noun) нападающий (Stürmer, Angreifer)
+T: (noun) наступающий (Angreifer)
+T: (noun) атакующий (Angreifer)
+D: (noun) Person, die jemanden in feindlicher Absicht angreift
+
+## überweisen
+T: (verb) переводить деньги (überweisen)
+T: (verb) передавать (bespiegeln, übergeben, überbringen, überreichen, übermitteln, überweisen)
+T: (verb) направлять (richten, ausrichten, leiten, orientieren, lenken, überweisen)
+
+## Senat
+T: (noun) сенат (Senat, Stadtsenat)
+T: (noun) ученый совет (wissenschaftlicher Rat, Senat, Gremium)
+D: (noun) (im Rom der Antike) Staatsrat als Träger des Volkswillens
+D: (noun) (in einem parlamentarischen Zweikammersystem) eine Kammer des Parlaments (z. B. in den USA, in Tschechien)
+D: (noun) Landesregierung der Stadtstaaten Hamburg, Bremen und Berlin
+D: (noun) Magistrat (2) (z. B. in Lübeck, Rendsburg)
+D: (noun) beratendes Organ des bayerischen Landtags
+D: (noun) beratende Körperschaft mit gewissen Entscheidungskompetenzen, die sich in einem bestimmten Verhältnis aus sämtlichen an einer Universität oder Hochschule vertretenen Personalgruppen zusammensetzt
+D: (noun) aus mehreren Richtern zusammengesetztes Gremium an höheren deutschen Gerichten
+
+## Bemerkung
+T: (noun) замечание (Bemerkung, Anmerkung, Ermahnung, Verwarnung, Verweis)
+T: (noun) примечание (Anmerkung, Bemerkung, Erläuterung, Fußnote, Vermerk)
+T: (noun) комментарий (Bemerkung, Erläuterung, Kommentar, Anmerkung, Erläuterungen, Vermerk)
+T: (noun) наблюдение (Beobachtung, Observation, Wahrnehmung, Bemerkung, Beaufsichtigung, Überwachung)
+D: (noun) kurze Äußerung
+D: (noun) schriftliche Anmerkung, Notiz
+D: (noun) Wahrnehmung, Entdeckung
+
+## verpfeifen
+T: (verb) заложить (hinstecken, zumachen, verpfeifen)
+
+## wiederfinden
+T: (verb) вновь обретать (wieder finden)
+T: (verb) находить (abgewinnen, finden, vorfinden, wieder finden, entdecken, ermitteln)
+T: (verb) обретать (finden, gewinnen, wieder finden)
+D: (verb) finden (1a) und dadurch wiedererlangen
+D: (verb) wiedergefunden (1a) werden
+D: (verb) (etwas von irgendwoher Bekanntes) auch anderswo finden, vorfinden
+D: (verb) wiedergefunden (2a) werden [können]
+D: (verb) zu seinem inneren Gleichgewicht, seiner inneren Ruhe gelangen; sich wieder fangen; wieder zu sich selbst finden
+
+## Ader
+T: (noun) вена (Vene, Ader, Wien)
+T: (noun) жилка (Ader, Faser, Rippe)
+T: (noun) прожилка (Ader, Maser, Nerv)
+T: (noun) жила (Faser, Flechse, Sehne, Seele, Ader, Gang)
+D: (noun) Blutgefäß
+D: (noun) Veranlagung, Begabung
+D: (noun) Blattader
+D: (noun) feine Röhre in den Flügeln der Insekten
+D: (noun) schmale Verzierung aus andersartigem Holz zur Belebung der Fläche
+D: (noun) kluftähnlicher kleiner Gang, der mit Mineralien, Erz o. Ä. ausgefüllt ist
+D: (noun) einzelner, isolierter, Strom führender Leiter in Kabeln
+
+## erschüttern
+T: (verb) потрясать (bestürzen, durchbeben, erschüttern, niederschmettern, umwerfen, überwältigen)
+T: (verb) ошеломлять (erschüttern, bestürzt machen, frappieren, niederschmettern, überwältigen, verblüffen)
+T: (verb) колебать (erschüttern, rütteln)
+T: (verb) поколебать (erschüttern)
+T: (verb) подрывать (absprengen, sprengen, untergraben, zersetzen, unterhöhlen, erschüttern)
+T: (verb) сотрясать (erschüttern, stoßen)
+
+## vorerst
+T: (adverb) пока что (vorerst, vorläufig, mittlerweile, unterdessen, inzwischen)
+D: (adverb) zunächst einmal, fürs Erste
+D: (adverb) erst, zuerst
+
+## Liga
+T: (noun) лига (Liga, Bund, Bindebogen)
+D: (noun) Bund, Zusammenschluss mit politischer oder weltanschaulicher Zielsetzung; Bündnis; Vereinigung
+D: (noun) Spiel-, Wettkampfklasse besonders im Mannschaftssport, in der Vereinsmannschaften eines Gebietes, die sich qualifiziert haben, zusammengefasst sind
+
+## Predigt
+T: (noun) проповедь (Predigt, Sermon)
+T: (noun) наставление (Belehrung, Anweisung, Unterweisung, Ermahnung, Instruktion, Predigt)
+T: (noun) нравоучение (Moral, Predigt, Moralpredigt)
+D: (noun) während des Gottesdienstes gehaltene religiöse Ansprache
+D: (noun) Ermahnung, Vorhaltungen
+
+## bestehlen
+T: (verb) обкрадывать (bestehlen)
+T: (verb) обворовывать (bestehlen)
+D: (verb) von jemandem etwas stehlen
+
+## Schlauch
+T: (noun) шланг (Schlauch)
+T: (noun) рукав (Ärmel, Arm, Schlauch)
+T: (noun) жгут (Litze, Schlauch, Geflecht, Strähn)
+T: (noun) бурдюк (Schlauch)
+T: (noun) камера (Kammer, Zelle, Kamera, Blase, Schlauch)
+D: (noun) biegsame Röhre aus Gummi oder Kunststoff, durch die Flüssigkeiten oder Gase geleitet werden
+D: (noun) durch ein Ventil mit Luft gefüllter, ringförmiger Gummischlauch bei Auto- oder Fahrradreifen
+D: (noun) sackartiger lederner Behälter für Flüssigkeiten
+D: (noun) langer, schmaler Raum o. Ä.
+
+## eingebildet
+T: (adjective) воображаемый (ideell, scheinbar, eingebildet, imaginär, vorstellbar)
+T: (adjective) мнимый (eingebildet, vorgetäuscht, scheinbar, angeblich, fiktiv, imaginär)
+T: (adjective) фиктивный (fiktiv, fingiert, eingebildet, imaginär)
+T: (adjective) призрачный (geisterhaft, gespenstisch, spukhaft, schattenhaft, eingebildet, illusorisch)
+T: (adjective) надменный (hochmütig, hochnäsig, anmaßend, arrogant, aufgeblasen, eingebildet)
+T: (adjective) чванливый (aufgeblasen, junkerhaft, blasiert, eingebildet, hochgestochen, selbstzufrieden)
+T: (adjective) тщеславный (eitel, ehrgeizig, eingebildet, ruhmsüchtig)
+D: (verb) sich (besonders auf die eigene Person Bezügliches) [fälschlich, unbegründeterweise als existierend] vorstellen, sich einreden; [irrtümlich] annehmen, von etwas überzeugt sein
+D: (verb) unbedingt haben wollen
+D: (verb) übermäßig, unangemessen, unberechtigterweise stolz sein, einen Dünkel haben
+
+## Generator
+T: (noun) генератор (Generator, Erzeuger, Energieerzeuger, Funktionserzeuger)
+D: (noun) Maschine, in der mechanische in elektrische Energie umgewandelt, elektrische Spannung oder elektrischer Strom erzeugt wird
+D: (noun) einem Schachtofen ähnlicher Apparat zur Erzeugung von Gas aus festen Brennstoffen wie Kohle und Koks
+
+## schonen
+T: (verb) щадить (schonen, verschonen)
+T: (verb) беречь (hüten, bewachen, bewahren, aufheben, schonen, sparen)
+T: (verb) сберегать (aufbewahren, schonen, sparen, aufsparen)
+T: (verb) жалеть (bedauern, bemitleiden, bereuen, beklagen, schonen, sparen)
+D: (verb) nicht strapazieren, sondern behutsam behandeln
+D: (verb) jemanden unversehrt lassen, rücksichtsvoll behandeln, verschonen; gnädig zu jemandem sein
+D: (verb) Rücksicht auf seine Gesundheit nehmen
+D: (noun) Landschaft im Süden Schwedens
+
+## Abkürzung
+T: (noun) сокращение (Rückgliederung, Derogation, Verkürzung, Kürzung, Abkürzung, Verringerung)
+T: (noun) аббревиатура (Abbreviatur, Abkürzung, Kurzwort)
+
+## Patrouille
+T: (noun) патруль (Patrouille, Streife, Runde)
+T: (noun) дозор (Streife, Patrouille, Runde, Vorposten)
+D: (noun) Rundgang, auf dem etwas bewacht oder erkundet wird
+D: (noun) Gruppe von Personen (besonders Soldaten), die etwas bewacht oder erkundet
+
+## Akademie
+T: (noun) академия (Akademie)
+D: (noun) wissenschaftliche Gesellschaft; Vereinigung von Gelehrten, Künstlern oder Dichtern
+D: (noun) Gebäude, in dem eine Akademie (1a) ihren Sitz hat
+D: (noun) Fach[hoch]schule
+D: (noun) literarische oder musikalische Veranstaltung
+
+## Branche
+T: (noun) отрасль (Branche, Zweig, Fach, Gebiet, Sparte)
+T: (noun) ветвь (Branche, Zweig, Ast, Strang)
+D: (noun) Wirtschafts-, Geschäftszweig
+D: (noun) Fachgebiet
+
+## Bucht
+T: (noun) бухта (Bocche, Bucht, Rolle)
+T: (noun) залив (Bucht, Busen)
+T: (noun) губа (Lippe, Lefze, Bucht)
+T: (noun) снасти (Takelwerk, Tauwerk, Gerät, Bucht, Seilwaren)
+D: (noun) in das Festland ragender Teil eines Meeres oder Sees
+
+## neigen
+T: (verb) наклонять (herauskippen, neigen, niederbeugen, beugen, senken)
+T: (verb) склонять (neigen, senken, beugen, geneigt machen, anregen, bewegen)
+T: (verb) нагибать (beugen, ducken, biegen, neigen, niederbeugen)
+T: (verb) клонить (beugen, neigen)
+T: (verb) преклонять (beugen, neigen)
+T: (verb) иметь склонность (neigen)
+T: (verb) иметь тенденцию (tendieren, neigen)
+T: (verb) иметь предрасположение (neigen)
+T: (verb) склоняться (neigen, sich beugen, sich neigen, tendieren)
+D: (verb) aus der senkrechten oder waagerechten in eine schräge Lage bringen, schräg halten
+D: (verb) aus der senkrechten oder waagerechten Lage [leicht] nach unten beugen, biegen, senken
+D: (verb) sich aus der senkrechten oder waagerechten in eine schräge Lage bringen; sich schräg legen
+D: (verb) sich aus der senkrechten oder waagerechten Lage [leicht] nach unten beugen, biegen, senken
+D: (verb) schräg abfallen; leicht abschüssig sein
+D: (verb) (von einem Zeitabschnitt) zu Ende gehen
+D: (verb) einen Hang zu etwas haben
+D: (verb) im Denken und Handeln eine bestimmte Richtung einschlagen, vertreten
+
+## Basketball
+T: (noun) баскетбол (Basketball, Korbball)
+T: (noun) баскетбольный мяч (Basketball)
+D: (noun) Korbballspiel
+D: (noun) im Basketball (1) verwendeter Ball
+
+## staunen
+T: (verb) удивляться (anstaunen, staunen, erstaunen, sich wundern)
+T: (verb) изумляться (staunen, erstaunen, sich wundern)
+T: (verb) поражаться (staunen, bestaunen)
+T: (verb) дивиться (anstaunen, staunen, bestaunen)
+T: (verb) ахнуть (Ach rufen, ächzen, donnern, eins aufpelzen, staunen)
+T: (verb) ахать (Ach rufen, sich wundern, staunen, ächzen)
+D: (verb) mit großer Verwunderung wahrnehmen
+D: (verb) über etwas sehr verwundert sein
+D: (verb) sich beeindruckt zeigen und Bewunderung ausdrücken
+D: (noun) starke Verwunderung
+D: (noun) staunende Bewunderung
+
+## Geschöpf
+T: (noun) существо (Kern, Wesen, Geschöpf)
+T: (noun) живое существо (Kreatur, Lebewesen, Geschöpf)
+T: (noun) создание (Schaffung, Schöpfung, Bildung, Herstellung, Entwicklung, Geschöpf)
+T: (noun) творение (Gebilde, Kreation, Schöpfung, Kreatur, Schaffen, Geschöpf)
+
+## irgendwelche
+T: любой
+
+## ausgraben
+T: (verb) выкапывать (ausgraben, graben, ausheben, auswerfen, hervorkramen)
+T: (verb) вырыть (graben, ausgraben)
+T: (verb) вырывать (ausreißen, entreißen, entstrahlen, wegreißen, herausreißen, ausgraben)
+T: (verb) раскапывать (ausgraben)
+T: (verb) откапывать (ausgraben, freilegen)
+D: (verb) durch Graben wieder aus der Erde o. Ä. hervor-, herausholen
+D: (verb) (unter der Erdoberfläche Liegendes [Verschüttetes]) freilegen
+D: (verb) (Pflanzen, Bäume) grabend aus dem Erdreich, in dem sie verwurzelt sind, herausnehmen
+D: (verb) (Altes, Vergessenes) wieder hervorholen, wieder ans Licht ziehen; (Abgetanes) wieder aufleben lassen
+D: (verb) sich freischaufeln
+D: (verb) (eine Vertiefung o. Ä.) durch Graben herstellen; ausheben
+
+## aufdecken
+T: (verb) накрывать на стол (aufdecken, tischen)
+T: (verb) доискаться (aufdecken, dahinter kommen)
+T: (verb) раскрывать (aufklappen, öffnen, aufmachen, aufschlagen, aufschließen, aufdecken)
+T: (verb) открывать (öffnen, abdecken, aufklappen, losziehen, aufmachen, aufdecken)
+T: (verb) вскрывать (öffnen, aufmachen, aufdecken, aufzeigen, bloßlegen, erschließen)
+T: (verb) обнаруживать (entdecken, kundgeben, auffinden, vorfinden, erkennen, aufdecken)
+T: (verb) выявлять (aufdecken, kundgeben, offenbaren, aufzeigen, feststellen)
+D: (verb) die Decke (von jemandem, etwas) wegnehmen
+D: (verb) (von Spielkarten) mit der Seite des Bildes nach oben hinlegen
+D: (verb) (als Decke) auf den Tisch legen
+D: (verb) den Tisch decken
+D: (verb) (etwas Verborgenes) andern zur Kenntnis bringen, ans Licht bringen
+
+## minderjährig
+T: (adjective) несовершеннолетний (minderjährig, unmündig)
+
+## Umgang
+T: (noun) общение (Umgang, Verkehr, Verständigung, Dialog)
+T: (noun) обращение (Zuspruch, Anrede, Hantierung, Ansprache, Intitulation, Umgang)
+T: (noun) обхождение (Behandlung, Umgang)
+T: (noun) объезд (Umleitung, Umweg, Umgehungsstraße, Umgang)
+D: (noun) gesellschaftlicher Verkehr [mit jemandem]; Beziehung, persönliche Verbindung
+D: (noun) das Umgehen (3a) (mit jemandem, etwas)
+D: (noun) Rundgang (2)
+D: (noun) kirchlicher Umzug; Prozession um einen Altar, ein Feld o. Ä. herum
+D: (noun) Rundgang (1)
+
+## Medaille
+T: (noun) медаль (Medaille)
+D: (noun) runde oder ovale Plakette zum Andenken (an etwas) oder als Auszeichnung für besondere Leistungen
+
+## simpel
+T: (adjective) простецкий (simpel)
+T: (adjective) незамысловатый (einfach, schlicht, simpel)
+D: (adjective) so einfach, dass es keines besonderen geistigen Aufwands bedarf, nichts weiter erfordert, leicht zu bewältigen ist; unkompliziert
+D: (noun) einfältiger, beschränkter Mensch; Einfaltspinsel
+
+## Erziehung
+T: (noun) воспитание (Ziehe, Benehmigte, Erziehung, Benehmität, Bildung, Heranbildung)
+T: (noun) выращивание (Heranbildung, Zucht, Aufzucht, Erziehung, Anbau)
+D: (noun) das Erziehen
+D: (noun) in der Kindheit anerzogenes Benehmen, anerzogene gute Manieren
+
+## repräsentieren
+T: (verb) представлять (exhibieren, vorlegen, insinuieren, vorweisen, unterbreiten, repräsentieren)
+T: (verb) быть представителем (repräsentieren)
+T: (verb) представительствовать (repräsentieren)
+
+## intim
+T: (adjective) интимный (intim, vertraut)
+T: (adjective) близкий (nah, vertraut, intim, verwandt, eng)
+T: (adjective) тесный (eng, schmal, dicht gedrängt, knapp, innig, intim)
+T: (adjective) уютный (beschaulich, gemütlich, behaglich, bequem, wohnlich, intim)
+T: (adjective) укромный (abgelegen, still, behaglich, gemütlich, intim)
+D: (adjective) sehr nahe und vertraut (in Bezug auf das persönliche Verhältnis zwischen Menschen)
+D: (adjective) sexuell
+D: (adjective) den Bereich der Geschlechtsorgane betreffend
+D: (adjective) im Innern eines Menschen verborgen; tief innerlich
+D: (adjective) bis ins Innerste, bis in die verborgenen Einzelheiten vordringend
+D: (adjective) anheimelnd, gemütlich, privaten Charakter habend
+
+## spionieren
+T: (verb) шпионить (spionieren, spitzeln, spähen, beschnüffeln)
+T: (verb) следить (folgen, verfolgen, beobachten, spionieren, zusehen, beschatten)
+D: (verb) Spionage treiben
+
+## gutmachen
+T: (verb) заглаживать вину (gutmachen)
+D: (verb) ein Unrecht, einen Fehler wieder in Ordnung bringen
+D: (verb) sich für etwas erkenntlich zeigen
+D: (verb) bei etwas einen bestimmten Gewinn machen, etwas als Überschuss behalten
+
+## erkundigen
+T: спрашивать
+D: (verb) nach etwas, jemandem fragen, Auskünfte einholen
+
+## Überlebende
+T: (noun) оставшийся в живых (Überlebende, Letztlebende)
+
+## Bass
+T: (noun) бас (Bass)
+D: (noun) Bassstimme
+D: (noun) Gesamtheit der tiefen Männerstimmen in einem Chor
+D: (noun) Bassstimme in einem Musikstück
+D: (noun) Bassist (1)
+D: (noun) Kontrabass
+D: (noun) Gesamtheit, Klang der tiefsten Orgel- oder Orchesterstimmen
+D: (noun) Bassgitarre
+
+## Wanze
+T: (noun) клоп (Wanze)
+T: (noun) подслушивающее устройство (Wanze)
+D: (noun) (in vielen Arten vorkommendes) als Schädling lebendes Insekt mit meist abgeflachtem Körper
+D: (noun) blutsaugende, auch den Menschen als Parasit befallende Wanze (1a); Bettwanze
+D: (noun) Reißzwecke
+
+## Dessert
+T: (noun) десерт (Nachtisch, Dessert)
+D: (noun) feiner Nachtisch
+
+## Pony
+T: (noun) пони (Pony)
+T: (noun) челка (Haartolle, Ponyfrisur, Pony, Stirnhaar)
+D: (noun) kleines Pferd einer besonderen Rasse
+D: (noun) in die Stirn gekämmtes, meist gleichmäßig geschnittenes, glattes Haar
+
+## Matratze
+T: (noun) матрац (Matratze)
+T: (noun) матрас (Matratze)
+T: (noun) тюфяк (Matratze, Schlafmütze, Bettsack, Schlappschwanz, Tollpatsch, Hampelmann)
+D: (noun) mit Rosshaar, Seegras o. Ä. gefülltes oder aus Schaumstoff bestehendes, mit festem Stoff überzogenes Polster, das dem Sprungfederrahmen oder dem Lattenrost eines Bettes aufliegt
+D: (noun) Sprungfedermatratze
+D: (noun) Luftmatratze
+D: (noun) dichter Vollbart
+D: (noun) (bei Männern) dichte Behaarung auf der Brust
+
+## Tugend
+T: (noun) добродетель (Tugend)
+T: (noun) благонравие (Sittsamkeit, Tugend)
+D: (noun) Tugendhaftigkeit
+D: (noun) sittlich wertvolle Eigenschaft (eines Menschen)
+
+## freigeben
+T: (verb) освобождать (befreien, freigeben, freilassen, freisetzen, loslassen, freistellen)
+T: (verb) деблокировать (freigeben)
+T: (verb) снимать запрет (freigeben)
+D: (verb) aus der Haft oder aus einer Bindung entlassen; jemandem die Freiheit [wieder]geben
+D: (verb) nicht mehr zurückhalten, zur Verfügung stellen
+D: (verb) der Öffentlichkeit, dem freien Gebrauch übergeben
+D: (verb) Freizeit gewähren, Urlaub geben
+
+## Kompanie
+T: (noun) компания (Gesellschaft, Kompanie, Bande)
+T: (noun) рота (Kompanie)
+D: (noun) aus mehreren Zügen bestehende untere Einheit von etwa 100 bis 250 Mann Komp., schweizerisch Kp
+D: (noun) große Balletttruppe
+
+## Einbrecher
+T: (noun) взломщик (Einbrecher)
+T: (noun) громила (Einbrecher, Rowdy)
+D: (noun) Person, die einbricht (1a)
+
+## unfähig
+T: (adjective) неспособный (unfähig, untüchtig, inkompetent, hilflos)
+T: (adjective) бездарный (unbegabt, talentlos, unfähig, geistlos)
+
+## Wrack
+T: (noun) обломки (Wrack, Trümmer)
+T: (noun) остов разбитого судна (Wrack)
+T: (noun) развалина (Kracher, Ruine, Wrack, alte Scharteke)
+D: (adjective) (besonders von Schiffen, Flugzeugen) defekt, beschädigt und deshalb nicht mehr brauchbar, tauglich
+D: (noun) [durch Zerstörung] unbrauchbar gewordenes [nur noch in Bruchstücken vorhandenes] Schiff, Flugzeug o. Ä.
+
+## Maulwurf
+T: (noun) крот (Maulwurf)
+D: (noun) unter der Erde lebendes, Insekten und Regenwürmer fressendes Tier mit kurzhaarigem, dichtem Fell, kleinen Augen und kurzen Beinen, von denen die vorderen zwei zum Graben ausgebildet sind
+
+## Wettkampf
+T: (noun) соревнование (Wettbewerb, Wettkampf, Wettstreit)
+T: (noun) состязание (Wettkampf, Wettstreit, Wettbewerb, Wettspiel, Turnier)
+D: (noun) Kampf um die beste [sportliche] Leistung
+
+## Vorsprung
+T: (noun) выступ (Auslage, Knagge, Warze, Vorsprung, Nocken, Ausbuchtung)
+T: (noun) преимущество (Bevorzugung, Suprematie, Vortritt, Überlegenheit, Vorzug, Vorsprung)
+T: (noun) превосходство (Vorsprung, Überlegenheit, Übermacht, Vorzug, Überflügelung)
+T: (noun) опережение (Vorwegnahme, Vorlauf, Vorsprung, Vorhalt, Überholung)
+T: (noun) отрыв (Entfremdung, Loslösung, Vorsprung, Abreißen)
+D: (noun) vorspringender Teil (von etwas)
+D: (noun) Abstand, um den jemand einem anderen voraus ist
+
+## realistisch
+T: (adjective) реалистический (realistisch, wirklichkeitstreu, naturgetreu)
+D: (adjective) der Wirklichkeit entsprechend; lebensecht und wirklichkeitsnah
+D: (adjective) sachlich-nüchtern; ohne Illusion und Gefühlsregung
+D: (adjective) den Realismus (2) betreffend, ihm entsprechend
+
+## unbewaffnet
+T: (adjective) невооруженный (unbewaffnet)
+T: (adjective) безоружный (unbewaffnet, wehrlos)
+D: (adjective) nicht bewaffnet
+
+## Impuls
+T: (noun) импульс (Anregung, Anstoß, Impuls, Antrieb, Ansporn, Puls)
+T: (noun) побуждение (Veranlassung, Anregung, Ermunterung, Stimulation, Antrieb, Impuls)
+T: (noun) порыв (Anwandlung, Aufwallung, Stoß, Ausbruch, Anfall, Impuls)
+T: (noun) толчок (Schubs, Schupp, Staucher, Anregung, Buff, Impuls)
+T: (noun) стимул (Anregung, Stimulus, Anreiz, Ansporn, Antrieb, Impuls)
+T: (noun) посылка (Sendung, Absendung, Einsendung, Verschickung, Prämisse, Impuls)
+D: (noun) Anstoß, Anregung
+D: (noun) Antrieb, innere Regung
+D: (noun) Strom- oder Spannungsstoß von relativ kurzer Dauer
+D: (noun) Anstoß, Erregung, die von den Nerven auf entsprechende Zellen, Muskeln o. Ä. übertragen wird
+D: (noun) Produkt aus Kraft und Dauer eines Stoßes
+D: (noun) Produkt aus Masse und Geschwindigkeit eines Körpers
+
+## vorziehen
+T: (verb) предпочитать (vorziehen, bevorzugen)
+T: (verb) задергивать (zuziehen, vorziehen)
+T: (verb) подтягивать (anziehen, aufziehen, heranziehen, heraufziehen, hochziehen, vorziehen)
+T: (verb) выдвинуть (aufschieben, emporbringen, vorziehen, befördern)
+D: (verb) nach vorn ziehen
+D: (verb) vor etwas ziehen
+D: (verb) hervorziehen
+D: (verb) etwas für später Vorgesehenes früher ansetzen, beginnen, erledigen
+D: (verb) eine größere Vorliebe für jemanden, etwas haben als für eine andere Person oder Sache; lieber mögen
+D: (verb) lieber mögen, besser behandeln als andere (und diese dadurch zurücksetzen)
+D: (verb) jemanden, etwas wählen, sich aussuchen; sich für jemanden, etwas entscheiden
+D: (verb) zunächst im Frühbeet, Treibhaus o. Ä. bis zu einer gewissen Größe wachsen lassen
+
+## verschließen
+T: (verb) запирать (schließen, zuschließen, abschließen, sperren, zusperren, verschließen)
+T: (verb) заделывать (zumachen, zustopfen, verschließen, einbetten)
+T: (verb) укупоривать (verschließen)
+D: (verb) mit einem Schloss o. Ä. zumachen, schließen, sichern; durch Zuschließen unzugänglich machen
+D: (verb) mithilfe eines Gegenstandes, einer Vorrichtung o. Ä. bewirken, dass etwas nach außen hin fest zu ist
+D: (verb) in etwas hineinlegen und es abschließen
+D: (verb) (für sich) behalten, niemandem mitteilen, nicht offenbaren
+D: (verb) (jemandem, der Meinung eines anderen o. Ä.) nicht zugänglich sein
+
+## Invasion
+T: (noun) вторжение (Eindringung, Invasion, Einbruch, Einfall)
+T: (noun) инвазия (Invasion)
+T: (noun) внедрение (Eindringung, Intrustion, Einführung, Invasion, Einsatz, Einbeziehung)
+T: (noun) нашествие (Invasion, Einfall)
+D: (noun) feindliches Einrücken von militärischen Einheiten in fremdes Gebiet
+
+## Spezialität
+T: (noun) специальность (Spezialität, Fachrichtung, Fachbereich, Beruf, Fach)
+T: (noun) фирменное блюдо (Hausspezialität, Spezialität)
+T: (noun) конек (Spezialität, Schlittschuh, Pferdchen, Steckenpferd, Hobby)
+
+## Anordnung
+T: (noun) расположение (Anordnung, Bauweise, Inklination, Aufstellung, Stationierung, Lage)
+T: (noun) расстановка (Aufstellung, Anordnung, Einordnung)
+T: (noun) размещение (Unterbringung, Verteilung, Anlage, Anordnung, Allocation, Einordnung)
+T: (noun) приведение в порядок (Ordnung, Anordnung)
+T: (noun) группировка (Gruppierung, Interessengruppe, Anordnung, Gruppensortierung, Bündelung, Gruppenverteilung)
+T: (noun) предписание (Vorschrift, Anordnung, Verordnung, Ordination, Erlass, Richtlinie)
+T: (noun) распоряжение (Anordnung, Maßregel, Verordnung, Verfügung, Anweisung, Veranlassung)
+T: (noun) постановление (Anordnung, Verfügung, Ratschluss, Bestimmung, Beschluss)
+T: (noun) распорядок (Geschäftsordnung, Ordnung, Anordnung, Routine, Regime)
+T: (noun) приказание (Anordnung, Geheiß, Befehl, Gebot)
+T: (noun) блок (Baugruppe, Baukörper, Rolle, Einzelbau, Block, Anordnung)
+T: (noun) приказ (Ordonnanz, Ordonanz, Order, Befehl, Gebot, Anordnung)
+T: (noun) структура (Gefüge, Strukturaufbau, Struktur, Beschaffenheit, Gliederung, Anordnung)
+T: (noun) форма (Form, Bau, Gestalt, Verlauf, Montur, Anordnung)
+D: (noun) das Anordnen (1)
+D: (noun) Äußerung, mit der etwas angeordnet, verfügt wird AO
+
+## spirituell
+T: духовный
+D: (adjective) geistig
+D: (adjective) geistlich
+
+## Pest
+T: (noun) чума (Pest, Pestilenz)
+T: (noun) зараза (Infektion, Pest, Seuche)
+D: (noun) Stadtteil von Budapest
+D: (noun) epidemisch auftretende, mit hohem Fieber und eitrigen Entzündungen verbundene ansteckende Krankheit, die oft tödlich verläuft
+
+## fortgehen
+T: (verb) уходить (abschwimmen, von dannen gehen, gehen, davonziehen, weggehen, fortgehen)
+T: (verb) удаляться (sich entfernen, fortgehen, sich zurückziehen)
+T: (verb) продолжаться (dauern, fortdauern, anhalten, sich erstrecken, fortgehen, fortlaufen)
+D: (verb) sich von einem Ort, von jemandem entfernen; weggehen
+D: (verb) ohne Unterbrechung weiterhin geschehen, verlaufen; andauern
+
+## unglücklicherweise
+T: (adverb) к несчастью (unglücklicherweise, leider)
+T: (adverb) на беду (unglücklicherweise)
+
+## Geschäftsführer
+T: (noun) администратор (Empfangsdame, Administrator, Verwalter, Geschäftsführer, Empfangschef)
+T: (noun) директор-распорядитель (Geschäftsführer)
+T: (noun) управляющий делами (Geschäftsführer)
+T: (noun) заведующий (Leiter, Verwalter, Vorsteher, Geschäftsführer)
+T: (noun) менеджер (Manager, Geschäftsführer, Verwalter)
+T: (noun) коммерческий директор (Geschäftsführer)
+
+## Zwischenfall
+T: (noun) инцидент (Zwischenfall, Vorfall)
+T: (noun) происшествие (Begebenheit, Geschichte, Vorfall, Zwischenfall, Fall, Vorgang)
+T: (noun) случай (Fall, Vorfall, Zufall, Ereignis, Geschehnis, Zwischenfall)
+D: (noun) unerwartet eintretendes (häufig unangenehm berührendes, peinliches) Vorkommnis, das den Ablauf der Ereignisse unterbricht
+D: (noun) Unruhen, Tumulte
+
+## gierig
+T: (adjective) жадный (rangig, gierig, begierig, begehrlich, habgierig, habsüchtig)
+T: (adjective) алчный (gierig, begehrlich, begierig, habgierig, geizig)
+T: (adjective) жаждущий (durstig, begehrlich, begierig, gierig, lechzend)
+T: (adverb) жадно (gierig)
+D: (adjective) von Gier erfüllt
+
+## spendieren
+T: пожертвовать
+D: (verb) (für jemanden) bezahlen; (jemanden) zu etwas einladen
+
+## Zoll
+T: (noun) дюйм (Daumenbreite, Zoll)
+T: (noun) пошлина (Abgabe, Gebühr, Zoll, Douane)
+T: (noun) таможня (Zoll, Zollamt, Zollabfertigung, Zollabfertigungsstelle, Zollbehörde, Zollstelle)
+D: (noun) veraltete Längeneinheit unterschiedlicher Größe (2,3 bis 3 cm;  Zeichen: ″)
+D: (noun) Inch
+D: (noun) Abgabe, die für bestimmte Waren beim Transport über die Grenze zu zahlen ist
+D: (noun) Abgabe für die Benutzung bestimmter Straßen, Brücken o. Ä.
+D: (noun) Behörde, die den Zoll (1a) erhebt
+
+## hinkommen
+T: (verb) деваться (hinkommen, abbleiben)
+D: (verb) an einen bestimmten Ort kommen
+D: (verb) an einer bestimmten Stelle seinen Platz erhalten
+D: (verb) mit etwas, was für eine bestimmte Zeit oder für die Herstellung von etwas reichen soll, auch auskommen
+D: (verb) in Ordnung kommen
+D: (verb) stimmen; richtig, ausreichend sein, das Richtige, das richtige [Aus]maß treffen, aufweisen
+
+## zuliebe
+T: ради этого
+
+## Gipfel
+T: (noun) вершина (Nonplusultra, Spitze, Höhe, Ecke, Gipfel, Wipfel)
+T: (noun) верхушка (Spitze, Gipfel, Wipfel, Bekrönung, Koppe, Kuppe)
+T: (noun) высь (Höhe, Gipfel)
+T: (noun) верх (Nonplusultra, Höhe, Gipfel, Dach, Verdeck)
+T: (noun) апогей (Höhepunkt, Gipfelpunkt, Gipfel, Nonplusultra, Apogäum)
+T: (noun) высшая точка (Kulmination, Gipfelpunkt, Höhepunkt, Gipfel)
+T: (noun) встреча в верхах (Gipfel)
+T: (noun) конференция на высшем уровне (Gipfelkonferenz, Gipfel)
+T: (noun) амплитуда (Spannweite, Gipfel, Scheitelwert)
+T: (noun) пик (Spitze, Gipfel, Pik, Spitzenwert)
+D: (noun) höchste Spitze eines [steil emporragenden, hohen] Berges
+D: (noun) Wipfel
+D: (noun) höchstes denkbares, erreichbares Maß von etwas; das Äußerste; Höhepunkt
+D: (noun) Gipfeltreffen,Gipfelkonferenz
+D: (noun) Hörnchen (2), Croissant
+
+## Jammer
+T: (noun) плач (Klage, Wehklage, Jammer, Klagelied, Weinen, Geheul)
+T: (noun) вопль (Klage, Wehklage, Schrei, Aufschrei, Geschrei, Jammer)
+T: (noun) стенание (Klage, Jammer, Gestöhne, Stöhnen)
+T: (noun) горе (Trübsal, Kummer, Gram, Jammer, Schmerz, Elend)
+T: (noun) беда (Zores, Kalamität, Not, Jammer, Unglück, Unheil)
+T: (noun) бедствие (Kalamität, Not, Katastrophe, Drangsal, Jammer, Unglück)
+D: (noun) [lautes] weinerliches Klagen; Wehklage
+D: (noun) mitleiderregender, beklagenswerter Zustand
+
+## Tinte
+T: (noun) чернила (Tinte)
+D: (noun) intensiv gefärbte Flüssigkeit zum Schreiben, Zeichnen
+D: (noun) Färbung, Farbe
+
+## nötigen
+T: (verb) принуждать (müßigen, zwingen, nötigen, erzwingen, pressen)
+T: (verb) вынуждать (müßigen, abnötigen, erzwingen, bequemen, zwingen, nötigen)
+T: (verb) заставлять (anpeitschen, zwingen, nötigen, veranlassen, lassen, machen)
+T: (verb) понуждать (nötigen, zwingen)
+T: (verb) настойчиво упрашивать (nötigen)
+
+## ausweichen
+T: (verb) уступать (abtreten, zurückstehen, nachstehen, sich entäußern, überlassen, ausweichen)
+T: (verb) давать дорогу (ausweichen)
+T: (verb) сторониться (sich fern halten, meiden, ausweichen)
+T: (verb) отстраняться (ausweichen, beiseitestehen, sich zurückziehen)
+T: (verb) уклоняться (abarten, abweichen, ausweichen, abschweifen, sich entziehen, vermeiden)
+T: (verb) уворачиваться (ausweichen, beiseite springen, sich herausreden)
+T: (verb) увиливать (ausweichen, Ausflüchte machen)
+T: (verb) отвиливать (ausweichen)
+T: (verb) избегать (meiden, vermeiden, ausweichen, umgehen, herumgehen, sich entziehen)
+T: (verb) миновать (vorübergehen, vorüberfahren, vergehen, verstreichen, vorbei sein, ausweichen)
+T: (verb) отступать (zurücktreten, zurückgehen, abziehen, sich zurückziehen, ausweichen, zurückweichen)
+T: (verb) прибегать (herbeilaufen, seine Zuflucht nehmen, greifen, ausweichen)
+D: (verb) aus der Bahn eines anderen gehen [und Platz machen]
+D: (verb) vor etwas zur Seite weichen, zu entgehen versuchen
+D: (verb) aus dem Weg gehen; jemanden, etwas meiden
+D: (verb) (gezwungenermaßen oder aus guten Gründen) etwas anderes wählen
+D: (verb) eine andere als in der Spielanlage vorgesehene Position einnehmen
+
+## nachgeben
+T: (verb) додавать (nachgeben, dazugeben)
+T: (verb) поддаваться (nachgeben)
+T: (verb) ослабевать (erschlaffen, ermatten, erlahmen, sich lockern, nachlassen, nachgeben)
+T: (verb) уступать (abtreten, zurückstehen, nachstehen, sich entäußern, überlassen, nachgeben)
+D: (verb) jemandem noch mehr von etwas geben
+D: (verb) dem Willen oder den Forderungen eines anderen nach anfänglichem Widerstand entsprechen; schließlich doch zustimmen
+D: (verb) einer Stimmung o. Ä. erliegen, sich ihr überlassen
+D: (verb) einem Druck nicht standhalten
+D: (verb) hinter jemandem, einer Sache zurückstehen (meist mit »nichts« verneint)
+D: (verb) im Wert geringer werden
+
+## bösartig
+T: (adjective) злой (oll, böse, böslich, erbost, bösartig, arg)
+T: (adjective) злостный (böslich, böswillig, boshaft, bösartig)
+T: (adjective) коварный (dämonenhaft, heimtückisch, hinterlistig, hinterhältig, arglistig, bösartig)
+T: (adjective) ехидный (boshaft, bösartig, böswillig, giftig)
+T: (adjective) злокачественный (bösartig, böse)
+
+## involvieren
+T: вовлекать
+D: (verb) einbegreifen, einschließen
+D: (verb) an etwas beteiligen, in etwas verwickeln
+
+## Kristall
+T: (noun) кристалл (Kristall)
+T: (noun) хрусталь (Kristall, Kristallglas)
+D: (noun) stark glänzendes, meist geschliffenes Glas (von bestimmter chemischer Zusammensetzung)
+D: (noun) Gesamtheit von Gegenständen aus Kristall (1)
+D: (noun) (chemisch einheitlich zusammengesetzter) fester, regelmäßig geformter, von gleichmäßig angeordneten ebenen Flächen begrenzter Körper
+
+## effektiv
+T: (adjective) эффективный (effektiv, leistungsfähig, wirksam, wirkungsvoll)
+T: (adjective) действенный (wirksam, effektiv)
+T: (adjective) наличный (vorhanden, erhältlich, verfügbar, vorrätig, effektiv, bar)
+T: (adjective) фактический (effektiv, tatsächlich, wirklich)
+D: (adjective) wirksam, wirkungsvoll
+D: (adjective) lohnend, nutzbringend
+D: (adjective) sich tatsächlich feststellen lassend, wirklich
+D: (noun) Verb des Verwandelns (z. B. knechten = zum Knecht machen)
+
+## obdachlos
+T: (adjective) бездомный (obdachlos, streunend)
+T: (adjective) бесприютный (obdachlos)
+D: (adjective) [vorübergehend] ohne Wohnung
+
+## Retter
+T: (noun) спаситель (Retter, Erlöser, Heiland)
+T: (noun) избавитель (Erlöser, Befreier, Retter)
+D: (noun) jemand, der jemanden, etwas rettet
+
+## fördern
+T: (verb) способствовать (begünstigen, beitragen, fördern, unterstützen, helfen, vermitteln)
+T: (verb) содействовать (nachhelfen, beitragen, fördern, unterstützen, helfen, Beihilfe leisten)
+T: (verb) благоприятствовать (begünstigen, fördern)
+T: (verb) поощрять (aufmuntern, ermuntern, ermutigen, antreiben, anspornen, fördern)
+T: (verb) продвигать (vorrücken, vorschieben, durchschieben, fördern, voranbringen, lancieren)
+T: (verb) протежировать (begünstigen, fördern, lancieren)
+T: (verb) поддерживать (halten, stützen, unterstützen, befürworten, eintreten für, fördern)
+T: (verb) транспортировать (transportieren, befördern, fördern)
+T: (verb) перемещать (dislozieren, umsetzen, versetzen, verlagern, verschieben, fördern)
+T: (verb) добывать (erwerben, beschaffen, verschaffen, auftreiben, ermitteln, fördern)
+T: (verb) подавать (zutragen, durchgeben, reichen, hereingeben, hinhalten, fördern)
+
+## Festnahme
+T: (noun) задержание (Festnahme, Verhaftung, Gefangennahme, Zurückhaltung)
+T: (noun) арест (Festnahme, Gefangennahme, Haft, Inhaftierung, Verhaftung, Arrest)
+D: (noun) vorläufige Gefangennahme, Verhaftung
+
+## Falke
+T: (noun) сокол (Falke)
+D: (noun) (in vielen Arten vorkommender) Greifvogel mit schlankem Körper, spitz zulaufenden Flügeln und langem Schwanz, mit hakig gebogenem Schnabel und graubraunem, an der Unterseite meist heller gefärbtem Gefieder
+D: (noun) Vertreter eines harten politischen Kurses [gegenüber dem Gegner, besonders in der Außenpolitik]
+
+## preisen
+T: (verb) хвалить (loben, preisen, rühmen)
+T: (verb) восхвалять (loben, lobsingen, lobpreisen, preisen)
+T: (verb) превозносить (lobpreisen, preisen, rühmen, erhöhen, erheben)
+D: (verb) die Vorzüge einer Person oder Sache begeistert hervorheben, rühmen, loben
+
+## beitragen
+T: (verb) содействовать (nachhelfen, beitragen, fördern, unterstützen, helfen, Beihilfe leisten)
+T: (verb) способствовать (begünstigen, beitragen, fördern, unterstützen, helfen, vermitteln)
+T: (verb) вносить (eintragen, hineintragen, einbringen, hereinbringen, einreichen, beitragen)
+D: (verb) einen Beitrag zu einer Sache leisten, bei etwas mithelfen
+D: (verb) als seinen Beitrag zu einer Sache beisteuern; als seinen Anteil bei der Verwirklichung von etwas dazutun
+
+## Schwindel
+T: (noun) головокружение (Schwiemel, Schwindel, Taumel)
+T: (noun) дурнота (Schwindel, Übelkeit)
+T: (noun) надувательство (Prellerei, Betrügerei, Schwindelei, Übervorteilung, Betrug, Schwindel)
+T: (noun) мошенничество (Betrügerei, Gaunerei, Hochstapelei, Schwindel, Betrug, Schufterei)
+T: (noun) обман (Betrügerei, Betrug, Irrtum, Täuschung, Machelei, Schwindel)
+D: (noun) benommener, taumeliger Zustand mit dem Gefühl, als drehe sich alles um einen, als schwanke der Boden o. Ä.
+
+## Araber
+T: (noun) араб (Araber)
+T: (noun) аравиец (Araber)
+T: (noun) арабская лошадь (Araber)
+D: (noun) Einwohnerbezeichnung zu Arabien
+D: (noun) Pferd einer bestimmten von der Arabischen Halbinsel stammenden Rasse
+
+## Debatte
+T: (noun) прения (Debatte, Diskussion)
+T: (noun) дебаты (Debatte, Meinungsstreit)
+D: (noun) lebhafte Diskussion, Auseinandersetzung, Streitgespräch
+D: (noun) Erörterung eines Themas im Parlament
+
+## streben
+T: (verb) стремиться (sich sehnen, abgezielt sein auf, streben, sich befleißigen, trachten, erstreben)
+T: (verb) устремляться (zustreben, sich richten, sich wenden, stürzen, sich stürzen, streben)
+T: (verb) добиваться (abgewinnen, erlangen, sich bewerben, erreichen, erfechten, streben)
+T: (verb) желать (gönnen, wünschen, begehren, verlangen, streben, trachten)
+T: (verb) домогаться (sich bewerben, streben, erstreben, hinarbeiten, werben um, belästigen)
+D: (verb) sich zielbewusst, unbeirrt auf möglichst kurzem Weg und ohne sich ablenken zu lassen an einen bestimmten Ort begeben
+D: (verb) sich unter Anstrengung aller Kräfte, unbeirrt um etwas bemühen
+
+## grässlich
+T: (adjective) мерзкий (abscheulich, grässlich, Ekel erregend, ekelhaft, mies, miserabel)
+T: (adjective) кошмарный (grauenhaft, grässlich, schauderhaft)
+T: (adjective) ужасный (mordsmäßig, entsetzlich, heillos, schrecklich, furchtbar, grässlich)
+T: (adjective) вызывающий ужас (grässlich)
+T: (adjective) отвратительный (abstoßend, widerlich, abscheulich, Ekel erregend, ekelhaft, grässlich)
+T: (adjective) омерзительный (abscheulich, ekelhaft, Ekel erregend, Grauen erregend, grässlich, widerwärtig)
+T: (adjective) гнусный (schimpflich, hündisch, schändlich, niederträchtig, verrucht, grässlich)
+T: (adjective) ужасающий (entsetzlich, schrecklich, Grauen erregend, grässlich, gruselig, erschreckend)
+T: (adjective) страшный (mordsmäßig, fürchterlich, heillos, furchtbar, schrecklich, grässlich)
+T: (adjective) чудовищный (damisch, ungeheuer, ungeheuerlich, scheußlich, monströs, grässlich)
+T: (adjective) жестокий (grausam, brutal, hart, heftig, roh, grässlich)
+T: (adjective) пакостный (grässlich, garstig, zotig, unflätig, lästerlich)
+
+## homosexuell
+T: (adjective) гомосексуальный (homosexuell, schwul, warm)
+T: (adjective) педерастический (schwul, warm, homosexuell)
+D: (adjective) in seinem sexuellen Empfinden und Verhalten zum eigenen Geschlecht hinneigend oder von einem solchen Empfinden und Verhalten zeugend homo
+D: (adjective) für Homosexuelle und deren Interessen bestimmt
+
+## Fahrkarte
+T: (noun) билет для проезда (Fahrkarte)
+D: (noun) kleine Karte, die (gegen Entrichtung eines bestimmten Geldbetrags) zum Fahren mit einem öffentlichen Verkehrsmittel berechtigt Karte (4a)
+
+## Abgrund
+T: (noun) пропасть (Ungrund, Kluft, Schlucht, Tiefe, Abgrund, Schlund)
+T: (noun) бездна (Ungrund, Kluft, Tiefe, Abgrund, Schlund)
+T: (noun) пучина (Ungrund, Tiefe, Untiefe, Strudel, Wasserwirbel, Abgrund)
+D: (noun) unermessliche, gefährliche Tiefe
+D: (noun) unergründlicher Bereich
+D: (noun) unvorstellbares Ausmaß von etwas
+D: (noun) Untergang, Verderben
+D: (noun) unüberbrückbare Kluft, Gegensatz
+
+## Gastgeber
+T: (noun) хозяин дома (Gastgeber, Hausvater, Hausherr, Hauswirt)
+T: (noun) принимающий гостей (Gastgeber)
+D: (noun) jemand, der jemanden bei sich zu Gast (1) hat
+D: (noun) Mannschaft, die den Gegner auf eigenem [Wettkampf]platz, vor eigenem Publikum empfängt
+
+## Kalender
+T: (noun) календарь (Kalender, Zeitweiser)
+T: (noun) альманах (Almanach, Kalender)
+D: (noun) Verzeichnis der Tage, Wochen, Monate eines Jahres in Form eines Blocks, Hefts, Blatts o. Ä.
+D: (noun) Zeitrechnung mithilfe astronomischer Zeiteinheiten
+
+## Ärmel
+T: (noun) рукав (Ärmel, Arm, Schlauch)
+
+## Überstunde
+T: (noun) сверхурочный час (Überstunde)
+
+## Sünder
+T: (noun) грешник (Sünder)
+
+## beschränken
+T: (verb) ограничивать (begrenzen, einschränken, konfinieren, beschränken, eingrenzen, einengen)
+T: (verb) стеснять (stremmen, zusammendrängen, einengen, einschränken, beschränken, beeinträchtigen)
+
+## zerquetschen
+T: (verb) раздавливать (zerdrücken, zerquetschen, erdrücken, zertreten, zermalmen, überfahren)
+T: (verb) задавить (erdrücken, zerdrücken, zerquetschen, totfahren, überfahren, ersticken)
+T: (verb) расплющивать (plattdrücken, plätten, zerquetschen)
+T: (verb) разминать (durchkneten, zerdrücken, zerquetschen)
+T: (verb) размозжить (zerschmettern, zermalmen, zerquetschen)
+D: (verb) durch heftig einwirkenden Druck völlig zerdrücken
+
+## wackeln
+T: (verb) шататься (müßig umhergehen, strunzen, wanken, schwanken, taumeln, wackeln)
+T: (verb) качаться (gaukeln, schaukeln, sich wiegen, pendeln, schwingen, wackeln)
+T: (verb) покачиваться (taumeln, wanken, schwanken, wackeln, wippen, schlingern)
+T: (verb) трястись (schlappern, sich schütteln, schütteln, zittern, beben, wackeln)
+T: (verb) дрожать (nachschwingen, zittern, beben, schauern, schaudern, wackeln)
+T: (verb) болтаться (lottern, baumeln, wackeln, schlottern, schlabbern, schlackern)
+T: (verb) дергаться (zucken, wackeln, zappeln)
+T: (verb) шатать (schütteln, rütteln, schaukeln, wackeln)
+T: (verb) качать (schaukeln, schwingen, wiegen, wippen, wackeln, schütteln)
+T: (verb) трясти (beuteln, schütteln, rütteln, schlackern, wackeln)
+T: (verb) расшатывать (lockern, ruinieren, untergraben, wackeln, zerrütten)
+T: (verb) покачивать (schaukeln, wiegen, wackeln)
+T: (verb) вилять (fickfacken, wedeln, schwänzeln, wackeln, schlingern)
+D: (verb) nicht fest auf etwas stehen, nicht fest sitzen [und sich daher hin und her bewegen]
+D: (verb) sich schwankend, zitternd, bebend hin und her bewegen
+D: (verb) rütteln
+D: (verb) mit etwas eine hin und her gehende Bewegung ausführen, etwas in eine hin und her gehende Bewegung versetzen
+D: (verb) sich mit unsicheren Bewegungen, schwankenden Schritten, watschelndem o. ä. Gang irgendwohin bewegen
+D: (verb) wackelig (3) sein
+
+## töricht
+T: (adjective) безрассудный (unvernünftig, unbesonnen, vernunftlos, unsinnig, besinnungslos, töricht)
+T: (adjective) безумный (verrückt, irrsinnig, wahnsinnig, sinnlos, töricht, toll)
+T: (adjective) взбалмошный (unberechenbar, töricht, verdreht, verschroben)
+T: (adjective) глупый (dumm, doof, albern, töricht, dusselig, läppisch)
+T: (adjective) дурацкий (dumm, närrisch, töricht, albern, blöd, blödsinnig)
+
+## Autobahn
+T: (noun) автострада (Autobahn, Landstraße, Schnellstraße, Verkehrstrakt)
+T: (noun) автомагистраль (Autobahn, Fernverkehrsstraße, Schnellstraße)
+T: (noun) автотрасса (Autobahn)
+T: (noun) автобан (Autobahn)
+T: (noun) шоссе (Chaussee, Heerstraße, Autobahn, Landstraße, Straße)
+D: (noun) für Kraftfahrzeuge gebaute Straße mit mehreren Fahrbahnen
+
+## umzingeln
+T: (verb) окружать (umgrenzen, umfangen, umwogen, einsäumen, umgeben, umzingeln)
+T: (verb) оцеплять (absperren, umzingeln, umstellen, abriegeln)
+D: (verb) (einen Feind oder Fliehenden) auf allen Seiten umgeben und ein Entweichen verhindern
+
+## Effekt
+T: (noun) эффект (Wirkung, Nachwirkung, Effekt, Gegenioneneffekt)
+T: (noun) впечатление (Eindruck, Effekt)
+T: (noun) результат (Auswirkung, Folge, Leistung, Wirkung, Effekt, Erfolg)
+T: (noun) следствие (Folgerung, Folge, Wirkung, Untersuchung, Ermittlung, Effekt)
+T: (noun) явление (Erscheinung, Szene, Auftritt, Effekt)
+D: (noun) bezweckte oder auch nicht bezweckte [überraschende, beeindruckende] Wirkung, Auswirkung
+D: (noun) etwas, was aufgrund der Anwendung eines Verfahrens, einer Technik, eines Tricks [überraschend und] beeindruckend wirken soll
+
+## Ermordung
+T: убийство
+D: (noun) das Ermorden; das Ermordetwerden
+
+## Schuft
+T: (noun) подлец (Aas, Schuft, Schurke)
+T: (noun) негодяй (Schurke, Schuft, Ganove, Bösewicht, Bube, Halunke)
+T: (noun) мошенник (Gauner, Spitzbube, Schurke, Schuft, Schelm, Ganove)
+T: (noun) мерзавец (Schurke, Schuft, Halunke, Saukerl, Scheißkerl)
+D: (verb) (durch schöpferische Arbeit, schöpferisches Gestalten) neu entstehen lassen; hervorbringen
+D: (verb) entstehen, zustande kommen lassen; zustande bringen
+D: (verb) erfolgreich zum Abschluss bringen, bewerkstelligen; bewältigen
+D: (verb) sehr anstrengen, mitnehmen, erschöpfen
+D: (verb) bringen, tragen, transportieren, befördern
+D: (verb) arbeiten (1a)
+D: (verb) arbeiten (1b)
+D: (verb) sich (in bestimmter Weise) arbeiten lassen
+D: (verb) sich (in einen bestimmten Zustand) arbeiten
+D: (verb) arbeiten (4b)
+D: (verb) sich plagen, anstrengen, arbeiten
+D: (verb) sich arbeiten (3b)
+D: (verb) sich in einem Prozess der Veränderung befinden
+
+## reinfallen
+T: (verb) попадаться (geraten, reinfallen, begegnen, unterlaufen, sich fangen)
+T: (verb) вляпаться (hineinschlittern, reinfallen)
+T: (verb) вляпываться (hineingeraten, reinfallen)
+T: (verb) влипать (klebenbleiben, hineingeraten, reinfallen)
+D: (verb) hinein-, hereinfallen
+
+## hinüber
+T: (adverb) на ту сторону (hinüber)
+
+## Zauberei
+T: (noun) колдовство (Zauberei, Zauberkunst, Hexerei, Magie, Zauber)
+T: (noun) волшебство (Zauberei, Zauberkunst, Magie, Hexerei)
+T: (noun) чародейство (Zauberei, Hexerei, Magie)
+T: (noun) магия (Magie, Zauberei, Hexerei)
+T: (noun) фокус (Zauberei, Brennpunkt, Fokus, Kunststück, Strudelpunkt)
+D: (noun) das Zaubern
+D: (noun) (von einem Zauberkünstler, einer Zauberkünstlerin vorgeführtes) Zauberkunststück
+
+## Kröte
+T: (noun) жаба (Kröte)
+
+## Techniker
+T: (noun) техник (Techniker)
+D: (noun) Fachmann auf dem Gebiet der Technik
+D: (noun) jemand, der die Technik (2) auf einem bestimmten Gebiet beherrscht
+
+## Budget
+T: (noun) бюджет (Haushalt, Etat, Budget, Finanzen)
+
+## Seemann
+T: (noun) моряк (Seemann)
+T: (noun) матрос (Matrose, Seemann)
+D: (noun) männliche Person, die auf einem Schiff arbeitet, zur See fährt (Berufsbezeichnung)
+
+## lästig
+T: (adjective) надоедливый (langweilig, lästig, belästigend, zudringlich, ermüdend)
+T: (adjective) назойливый (aufdringlich, lästig, zudringlich)
+T: (adjective) докучливый (belästigend, lästig, aufdringlich)
+T: (adjective) тягостный (lästig, peinlich, beschwerlich, mühsam, mühselig, schwer)
+T: (adjective) обременительный (beschwerlich, lästig, belästigend, bedrückend)
+T: (adjective) стеснительный (gehemmt, beklommen, schüchtern, hinderlich, lästig, unbequem)
+T: (adjective) хлопотный (mühevoll, umständlich, lästig)
+T: (adjective) досадный (ärgerlich, verdrießlich, bedauerlich, bedauernswert, bescheuert, lästig)
+T: (adjective) раздражающий (aufreizend, ärgerlich, irritierend, lästig)
+
+## Hotelzimmer
+T: (noun) номер (Numero, Nummer, Größe, Darbietung, Heft, Hotelzimmer)
+D: (noun) Zimmer für Gäste in einem Hotel
+
+## Delta
+T: (noun) дельта (Delta)
+D: (noun) vierter Buchstabe des griechischen Alphabets (Δ, δ)
+D: (noun) Gebiet an der Mündung eines Flusses, das durch die verschiedenen Arme dieses Flusses wie ein Dreieck geformt ist
+
+## Diät
+T: (noun) диета (Diät, Diäten, Diätengelder, Krankenkost)
+T: (noun) режим питания (Diät)
+
+## Ministerium
+T: (noun) министерство (Department, Ministerium)
+D: (noun) höchste Verwaltungsbehörde eines Landes mit einem bestimmten Aufgabenbereich
+D: (noun) Gebäude, in dem sich ein Ministerium (1) befindet
+
+## verkraften
+T: (verb) одолеть (verkraften)
+T: (verb) справиться (gewältigen, verkraften)
+T: (verb) использовать электрическую энергию (verkraften)
+T: (verb) моторизовать (verkraften)
+D: (verb) mit seinen Kräften, Mitteln in der Lage sein, etwas zu bewältigen
+D: (verb) auf Kraftfahrzeugverkehr (z. B. mit Bussen) umstellen
+
+## einführen
+T: (verb) ввозить (einführen, importieren)
+T: (verb) импортировать (einführen, importieren)
+T: (verb) вводить (einführen, verhängen, einleiten, spritzen)
+T: (verb) внедрять (einführen, durchsetzen, einbürgern, praktizieren)
+T: (verb) насаждать (einführen, einpflanzen)
+T: (verb) знакомить (bekannt machen, vorstellen, einführen)
+T: (verb) ознакомлять (bekannt machen, einführen, heranführen, vermitteln)
+T: (verb) посвящать (weihen, widmen, einweihen, einführen, einsegnen, initiieren)
+T: (verb) учреждать (gründen, instituieren, begründen, stiften, bilden, einführen)
+T: (verb) заводить (hinführen, einführen, einleiten, anknüpfen, gründen, anlegen)
+T: (verb) устанавливать (aufstellen, einstellen, einbauen, montieren, statuieren, einführen)
+D: (verb) in etwas [hinein]fahren; fahrend in etwas gelangen
+D: (verb) (als Ernte) in die Scheune bringen
+D: (verb) erzielen, erwirtschaften
+D: (verb) durch heftiges Darauffahren beschädigen, zerstören
+D: (verb) sich an ein bestimmtes Fahrzeug gewöhnen
+D: (verb) durch entsprechende Fahrweise allmählich zu voller Leistungsfähigkeit bringen
+D: (verb) an das Ziehen eines Wagens gewöhnen
+D: (verb) zur Gewohnheit werden, sich einspielen
+D: (verb) (den einziehbaren Teil eines Apparates o. Ä.) mithilfe einer Mechanik nach innen bringen
+D: (verb) (von Fuchs, Dachs, Kaninchen o. Ä.) in den Bau [hinein]kriechen
+
+## vorbeischauen
+T: зайти
+D: (verb) vorbeikommen (3)
+D: (verb) vorbeiblicken
+
+## defekt
+T: (adjective) дефектный (defekt, schadhaft)
+T: (adjective) неисправный (defekt, schadhaft)
+D: (adjective) einen Mangel, Schaden o. Ä. aufweisend; nicht in Ordnung
+D: (noun) Schaden, Fehler
+D: (noun) Fehlen eines Organs oder Organteils
+D: (noun) Fehlen einer Sinnesfunktion
+D: (noun) Fehlen oder Ausfall einer körperlichen oder psychischen Funktion
+D: (noun) ausgegangene Buchstaben, die nachgegossen werden müssen
+D: (noun) fehlende Blätter, Bogen oder Beilagen in [antiquarischen] Büchern
+
+## suspendieren
+T: (verb) освободить от должности (suspendieren)
+T: (verb) откладывать (verschieben, weglegen, beiseite legen, zurücklegen, ablegen, suspendieren)
+T: (verb) приостанавливать (suspendieren, unterbrechen, anhalten, abfangen, aussetzen, stoppen)
+D: (verb) [einstweilen] des Dienstes entheben; aus einer Stellung entlassen
+D: (verb) von einer Verpflichtung befreien
+D: (verb) zeitweilig aufheben
+D: (verb) Teilchen eines festen Stoffes in einer Flüssigkeit so fein verteilen, dass sie schweben
+D: (verb) (Glieder) aufhängen, hochhängen, hochlagern
+
+## Komitee
+T: (noun) комитет (Ausschuss, Komitee)
+D: (noun) gewählte Gruppe von Personen, die eine besondere Aufgabe zu erfüllen hat
+
+## andeuten
+T: (verb) намекать (andeuten, hindeuten, anspielen, hinweisen)
+T: (verb) давать понять (andeuten, bedeuten, nahe legen)
+T: (verb) предвещать (vorhersagen, voraussagen, ankündigen, andeuten, deuten, hindeuten)
+T: (verb) намечать (aufzeichnen, entwerfen, skizzieren, andeuten, abstecken, vorsehen)
+T: (verb) обрисовывать (umreißen, beschreiben, skizzieren, andeuten)
+D: (verb) vorsichtig, durch einen leisen Hinweis, eine Bemerkung o. Ä. durchblicken lassen, zu verstehen geben
+D: (verb) ahnen lassen, ankündigen
+D: (verb) etwas nur skizzenhaft, nur in wenigen Grundzügen o. Ä. darstellen, nicht ausführen
+D: (verb) sich abzeichnen, sich bemerkbar machen
+
+## Superheld
+T: Супергерой
+D: (noun) mit übernatürlichen Kräften ausgestatteter Held (1b) (in Filmen und Comics)
+
+## Geier
+T: (noun) коршун (Geier)
+D: (noun) großer Greifvogel mit nacktem Kopf und Hals, starkem, nach unten gebogenem Schnabel und kräftigen, gebogenen, spitzen Krallen, der sich besonders von Aas ernährt
+
+## Philosophie
+T: (noun) философия (Philosophie)
+D: (noun) Streben nach Erkenntnis über den Sinn des Lebens, das Wesen der Welt und die Stellung des Menschen in der Welt; Lehre, Wissenschaft von der Erkenntnis des Sinns des Lebens, der Welt und der Stellung des Menschen in der Welt
+D: (noun) persönliche Art und Weise, das Leben und die Dinge zu betrachten
+
+## Raubüberfall
+T: (noun) разбойное нападение (Raubüberfall)
+T: (noun) ограбление (Beraubung, Plünderung, Raub, Raubüberfall)
+
+## fällig
+T: (adjective) подлежащий исполнению (fällig)
+T: (adjective) подлежащий оплате (unfrei, zahlbar, fällig)
+T: (adjective) очередной (folgend, ordentlich, fällig)
+
+## Monitor
+T: (noun) монитор (Monitor, Bildschirm, Folgekontrolleinheit, Kontrolleinrichtung, Überwacher)
+D: (noun) Bildschirm zur direkten Kontrolle, Kommentierung oder Weitergabe von Bildern
+D: (noun) Kontrollgerät zur Überwachung elektronischer Anlagen
+D: (noun) Kontrollgerät zur Überwachung der Herztätigkeit, Temperatur usw. bei gefährdeten Patienten
+D: (noun) Bildschirm eines Personal Computers o. Ä.
+D: (noun) Gerät zur Messung radioaktiver Strahlen
+
+## Scharfschütze
+T: (noun) снайпер (Scharfschütze, Heckenschütze)
+
+## versäumen
+T: (verb) пропускать (vorbeilassen, überlesen, durchlassen, auslassen, übersehen, versäumen)
+T: (verb) прогуливать (spazieren führen, bummeln, verbummeln, versäumen, schwänzen, blaumachen)
+T: (verb) манкировать (schwänzen, unterlassen, vernachlässigen, versäumen)
+T: (verb) просрочивать (versäumen, überschreiten)
+T: (verb) опаздывать (sich verspäten, versäumen, zu spät kommen, nachgehen)
+T: (verb) запаздывать (sich verspäten, sich verzögern, versäumen)
+T: (verb) упускать (loslassen, versäumen, verpassen, sausen lassen, auslassen, übersehen)
+T: (verb) проворонить (verpassen, versäumen, verschlafen)
+
+## einheimisch
+T: (adjective) отечественный (inländisch, heimisch, einheimisch)
+T: (adjective) местный (landschaftlich, bodenständig, lokal, örtlich, hiesig, einheimisch)
+T: (adjective) туземный (eingeboren, einheimisch)
+D: (adjective) aus einem bestimmten Ort, Land, einer bestimmten Gegend stammend und dort lebend, ansässig
+D: (adjective) aus dem eigenen Land stammend, dort vorkommend, wachsend, entstanden, üblich
+D: (adjective) auf dem eigenen Platz, vor eigenem Publikum spielend, laufend o. Ä.
+
+## wiedererkennen
+T: распознавать
+D: (verb) am Angesicht einer Person oder Sache erkennen, dass man die Person/Sache bereits früher gekannt, schon einmal gesehen o. Ä. hat
+
+## Paar
+T: (noun) пара (Doppelstunde, Paar)
+T: (noun) чета (Paar)
+D: einige
+D: wenige, nicht viele
+D: (adjective) paarig
+D: (noun) zwei zusammengehörende oder eng miteinander verbundene Menschen
+D: (noun) zwei [als Männchen und Weibchen] zusammengehörende Tiere
+D: (noun) zwei zusammengehörende Dinge
+
+## aufladen
+T: (verb) нагружать (auflasten, beladen, einladen, aufladen, verladen, belasten)
+T: (verb) взваливать (aufhängen, auflasten, aufladen, aufpacken)
+T: (verb) наваливать (aufhäufen, aufladen, auftürmen)
+T: (verb) навьючивать (aufladen, aufpacken, belasten)
+T: (verb) заряжать (laden, aufladen)
+D: (verb) (Ladegut) auf ein Transportmittel laden
+D: (verb) eine Last auf den Rücken o. Ä. packen
+D: (verb) elektrisch laden
+D: (verb) sich elektrisch laden
+D: (verb) die Leistung eines Motors durch Einbringen verdichteter Luft erhöhen
+
+## Gegenzug
+T: (noun) противодействие (Gegendruck, Rückwirkung, Gegenwirkung, Gegenwehr, Opposition, Gegenzug)
+D: (noun) gegnerischer Zug (5) beim Brettspiel
+D: (noun) auf derselben Strecke in der Gegenrichtung verkehrender Zug
+D: (noun) Gegenangriff (2)
+
+## unruhig
+T: (adjective) беспокойный (fahrig, unruhig, ruhelos, kribbelig, rastlos, bange)
+T: (adjective) неспокойный (unruhig)
+T: (adjective) взволнованный (aufgeregt, unruhig)
+T: (adjective) озабоченный (besorgt, sorgenvoll, bekümmert, gedankenvoll, unruhig)
+T: (adjective) вертлявый (beweglich, unruhig, zappelig)
+T: (adjective) суетливый (geschäftig, betriebsam, eilig, fieberhaft, hastig, unruhig)
+D: (adjective) in einem Zustand ständiger, unsteter [die Ruhe störender] Bewegung befindlich
+D: (adjective) von die Ruhe störenden Geräuschen, von Lärm erfüllt; laut
+D: (adjective) nicht gleichförmig, gleichmäßig, sondern häufig unterbrochen, gestört
+D: (adjective) von Unruhe (4a) erfüllt
+D: (adjective) von Unruhe (4b) erfüllt
+
+## Auszeichnung
+T: (noun) отметка (Notiz, Marke, Bezeichnung, Auszeichnung, Note, Zensur)
+T: (noun) выделение (Ausscheidung, Abgabe, Absonderung, Ausfällung, Auszeichnung, Aussonderung)
+T: (noun) награждение (Belohnung, Auszeichnung, Verleihung, Prämierung)
+T: (noun) награда (Belohnung, Auszeichnung, Prämie, Lohn, Preis)
+T: (noun) отличие (Distinktion, Unterscheidung, Abweichung, Auszeichnung, Unterschied)
+T: (noun) премия (Prämie, Prämienzahlung, Auszeichnung, Vergütung, Preis, Bonus)
+T: (noun) маркировка (Markierung, Kennzeichnung, Bezeichnung, Auszeichnung, Beschriftung, Etikettierung)
+D: (noun) das Auszeichnen (1)
+D: (noun) Orden, Medaille, Preis
+
+## Parade
+T: (noun) парад (Parade)
+T: (noun) смотр (Inspektion, Parade, Schau, Truppenbesichtigung)
+T: (noun) парадный костюм (Fulldress, Gala, Parade)
+T: (noun) праздничный наряд (Gala, Parade)
+T: (noun) отражение удара (Parade)
+T: (noun) отбивание мяча (Parade, Rückschlag)
+T: (noun) натягивание поводьев (Parade)
+T: (noun) представление лошади (Parade)
+D: (noun) das Anhalten eines Pferdes oder Gespanns bzw. der Wechsel des Tempos oder der Dressurlektionen
+D: (noun) großer [prunkvoller] Aufmarsch militärischer Einheiten, Verbände
+D: (noun) Abwehr eines Angriffs durch einen abdrängenden Schlag, Stich o. Ä. oder durch Ausweichen mit dem Körper
+D: (noun) Abwehr durch den Torhüter
+D: (noun) Abwehr eines Angriffs [besonders eines Angriffs, bei dem Schach geboten wird]
+D: (noun) das Parieren (2)
+
+## ausüben
+T: (verb) исполнять (effektuieren, erfüllen, ausführen, exekutieren, durchführen, ausüben)
+T: (verb) заниматься (treiben, betreiben, nachgehen, ausüben, behandeln, besorgen)
+T: (verb) осуществлять (verwirklichen, durchführen, ausführen, ausüben, durchsetzen, erfüllen)
+T: (verb) использовать (ausnutzen, exploitieren, verwenden, anwenden, nutzen, ausüben)
+T: (verb) оказывать (bezeigen, leisten, erweisen, erzeigen, ausüben, tun)
+
+## Altar
+T: (noun) алтарь (Altar, Traualtar)
+T: (noun) жертвенник (Opferstätte, Altar)
+D: (noun) erhöhter, einem Tisch ähnlicher Aufbau für gottesdienstliche Handlungen in christlichen Kirchen
+D: (noun) heidnische [Brand]opferstätte
+
+## präzise
+T: (adjective) точный (genau, pünktlich, präzise, exakt, bestimmt, fein)
+T: (adjective) педантичный (ordnungsliebend, eklig, pedantisch, peinlich, genau, präzise)
+T: (adverb) точно (genau, just, justament, pünktlich, präzise, punkt)
+
+## kritisieren
+T: (verb) критиковать (kritisieren, bemängeln)
+D: (verb) als Kritiker, Kritikerin 2 nach bestimmten sachlichen Gesichtspunkten fachlich beurteilen, besprechen
+D: (verb) mit jemandem, etwas nicht einverstanden sein und dies in tadelnden Worten zum Ausdruck bringen
+
+## Drogendealer
+T: Торговцы наркотиками
+D: (noun) Rauschgifthändler, Dealer (1)
+
+## rumsitzen
+T: сидеть без дела
+D: (verb) herumsitzen
+
+## Chauffeur
+T: (noun) шофер (Chauffeur, Fahrer, Autofahrer, Automobillenker, Kraftfahrer)
+T: (noun) водитель (Fahrer, Autofahrer, Führer, Automobillenker, Chauffeur, Kraftfahrer)
+D: (noun) Person, die berufsmäßig andere in einem Auto fährt
+
+## Absatz
+T: (noun) осадок (Inkrustation, Trübe, Niederschlag, Rückstand, Bodensatz, Absatz)
+T: (noun) уступ (Stufe, Terrasse, Absatz, Staffel)
+T: (noun) отступ (Absatz, Einzug)
+T: (noun) каблук (Absatz, Hacke, Hacken)
+T: (noun) абзац (Absatz)
+T: (noun) сбыт (Absatz, Vertrieb, Verkauf, Abgang, Markt, Absatztätigkeit)
+T: (noun) продажа (Feilbietung, Veräußerung, Verkauf, Absatz, Vertrieb, Absetzung)
+D: (noun) erhöhter Teil der Schuhsohle unter der Ferse
+D: (noun) Unterbrechung in einem fortlaufend gedruckten oder geschriebenen Text (nach der mit einer neuen Zeile begonnen wird)
+D: (noun) Abschnitt eines Textes auf einer gedruckten oder geschriebenen Seite Abs.
+D: (noun) Verkauf
+D: (noun) Unterbrechung einer Fläche, von etwas Fortlaufendem
+D: (noun) Ablagerung
+
+## vergießen
+T: (verb) проливать (umschütten, beschütten, vergießen, verschütten)
+T: (verb) разливать (vergießen, ausgeben, verschütten, füllen, abfüllen)
+T: (verb) заливать (beschütten, überschwemmen, überfluten, überfließen, überströmen, vergießen)
+D: (verb) versehentlich neben das eigentliche Ziel gießen
+D: (verb) verschütten
+D: (verb) hervordringen und fließen lassen (in bestimmten Verbindungen)
+D: (verb) (etwas Verflüssigtes) in eine bestimmte Form gießen
+D: (verb) durch Vergießen (2a) herstellen
+
+## Ironie
+T: (noun) ирония (Gegensinn, Ironie, Spott, Hohn)
+T: (noun) насмешка (Verhöhnung, Verspottung, Spöttelei, Ironie, Hohn, Spott)
+D: (noun) feiner, verdeckter Spott, mit dem jemand etwas dadurch zu treffen sucht, dass er es unter dem augenfälligen Schein der eigenen Billigung lächerlich macht
+D: (noun) paradoxe Konstellation, die einem als Spiel einer höheren Macht erscheint
+
+## anderthalb
+T: полтора
+D: eineinhalb
+
+## Erlösung
+T: (noun) избавление (Erlösung, Befreiung, Errettung, Rettung)
+T: (noun) освобождение (Befreiung, Freigabe, Freilassung, Freistellung, Entlassung, Erlösung)
+T: (noun) спасение (Rettung, Errettung, Bergung, Erlösung)
+
+## Küsschen
+T: Поцелуи
+
+## ihretwegen
+T: из-за нее
+D: (adverb) aus Gründen, die sie (1) betreffen; ihr zuliebe
+D: (adverb) aus Gründen, die sie (2) betreffen; ihnen zuliebe
+D: (adverb) aus Gründen, die Sie betreffen
+
+## Limonade
+T: (noun) лимонад (Limonade, Limo, Brause)
+D: (noun) alkoholfreies [kohlensäurehaltiges] Erfrischungsgetränk aus Wasser, Zucker und Fruchtsäften oder Aromastoffen Limo
+
+## einstecken
+T: (verb) всовывать (einschieben, hineinstecken, einstecken)
+T: (verb) совать (stecken, einstecken)
+T: (verb) прикарманивать (einsacken, einstecken, kassieren, mitgehen lassen, klauen)
+T: (verb) сносить (einreißen, hintragen, hinunterbringen, zusammentragen, abreißen, einstecken)
+T: (verb) проглатывать (schlucken, hinteressen, herunterschlucken, verschlucken, verschlingen, einstecken)
+T: (verb) упрятать в тюрьму (einstecken, spünden)
+T: (verb) заткнуть за пояс (in die Tasche stecken, einstecken, abhängen)
+T: (verb) заправлять (zurichten, anrichten, anmachen, einstecken, tanken, betanken)
+T: (verb) вставлять (dazwischenfügen, einschieben, einsetzen, einstecken, einweben, einfügen)
+T: (verb) засовывать (hineinstecken, einstecken, stopfen, verlegen)
+D: (verb) in etwas dafür Vorgesehenes [hinein]stecken
+D: (verb) durch Hineinstecken an einer bestimmten Stelle befestigen
+D: (verb) in den Briefkasten einwerfen
+D: (verb) in die Tasche o. Ä. stecken, um es bei sich zu haben
+D: (verb) hinnehmen, ohne sich zu wehren; hinunterschlucken (2a)
+D: (verb) jemandem überlegen sein, ihn mühelos übertreffen
+D: (verb) ins Gefängnis bringen, zu einer Freiheitsstrafe verurteilen
+
+## auszahlen
+T: (verb) выплачивать (auszahlen, abbezahlen)
+T: (verb) выплатить (auszahlen)
+T: (verb) рассчитывать (errechnen, berechnen, veranschlagen, ausrechnen, kalkulieren, auszahlen)
+D: (verb) jemandem einen ihm zustehenden Geldbetrag zahlen, aushändigen
+D: (verb) entlohnen
+D: (verb) abfinden (1)
+D: (verb) sich bezahlt machen; sich lohnen
+
+## Schlachtfeld
+T: (noun) поле битвы (Schlachtfeld)
+D: (noun) Schauplatz einer Schlacht
+
+## gemäß
+T: (adjective) соответственный (entsprechend, verhältnismäßig, angemessen, gemäß)
+T: (adjective) соответствующий (entsprechend, jedesmalig, angemessen, zuständig, einschlägig, gemäß)
+T: (adjective) подобающий (gebührend, angemessen, anständig, gemäß, gemessen, passend)
+T: (adjective) свойственный (eigen, eigentümlich, charakteristisch, gemäß)
+T: (preposition) согласно (besage, laut, entsprechend, zufolge, gemäß, nach)
+T: (preposition) по (auf, besage, über, entlang, in, gemäß)
+T: (preposition) в соответствии с (entsprechend, gemäß, laut, nach, im Einklang mit)
+T: (preposition) сообразно с (gemäß)
+
+## trommeln
+T: (verb) бить в барабан (trommeln)
+T: (verb) барабанить (trommeln, dreschen, prasseln)
+T: (verb) отбивать (abschlagen, zurückschlagen, abwehren, parieren, abjagen, trommeln)
+T: (verb) дубасить (prügeln, dreschen, hauen, losschlagen, trommeln)
+D: (verb) die Trommel (1) schlagen
+D: (verb) trommelnd (1a) spielen
+D: (verb) in kurzen [rhythmischen] Abständen [heftig] (an, auf, gegen etwas) schlagen, klopfen
+D: (verb) durch Trommeln (1a) erreichen, dass jemand [aufwacht und] herauskommt
+D: (verb) etwas durch Trommeln (2a) hören, vernehmen lassen
+D: (verb) mit einem Geräusch wie beim Trommeln (1a) auftreffen
+D: (verb) heftig klopfen (2)
+D: (verb) heftig mit den Vorderläufen schlagen
+
+## schütten
+T: (verb) сыпать (schütten, streuen)
+T: (verb) насыпать (auffüllen, aufschütten, schütten, aufwerfen, sacken, unterstreuen)
+T: (verb) посыпать (beschütten, bestreuen, schütten, streuen, bestäuben)
+T: (verb) лить (gießen, schütten, fließen)
+T: (verb) наливать (eingießen, einschenken, einfüllen, füllen, schütten, zapfen)
+
+## ausfindig
+T: расположен
+
+## Fledermaus
+T: (noun) летучая мышь (Fledermaus)
+
+## christlich
+T: (adjective) христианский (christlich)
+D: (adjective) auf Christus, dessen Lehre zurückgehend
+D: (adjective) der Lehre Christi entsprechend
+D: (adjective) sich zum Christentum bekennend
+D: (adjective) im Christentum verwurzelt, verankert
+D: (adjective) der christlichen Kirche entsprechend; kirchlich
+
+## Motto
+T: (noun) мотто (Motto)
+T: (noun) девиз (Devise, Spruch, Wahlspruch, Motto)
+T: (noun) лозунг (Losung, Parole, Devise, Leitsatz, Spruch, Motto)
+D: (noun) Wahlspruch
+D: (noun) Satz mit einer bestimmten zusammenfassenden Aussage, der einem Buch, Kapitel o. Ä. zur Kennzeichnung des Inhalts oder der Absicht, die der Verfasser verfolgt, vorangestellt wird
+
+## roh
+T: (adjective) сырой (unverarbeitet, feucht, nass, roh, neu, blutig)
+T: (adjective) необработанный (unbearbeitet, unbehandelt, roh, unverarbeitet)
+T: (adjective) грубый (flapsig, grob, hart, rau, roh, ruppig)
+T: (adjective) валовой (brutto, gesamt, roh)
+T: (adjective) жестокий (grausam, brutal, hart, heftig, roh, gewaltig)
+D: (adjective) ungekocht oder ungebraten
+D: (adjective) nicht bearbeitet, nicht verarbeitet
+D: (adjective) ohne genaue, ins Einzelne gehende Be-, Verarbeitung, Ausführung; grob (2)
+D: (adjective) von der Haut entblößt, blutig
+
+## schwedisch
+T: (adjective) шведский (schwedisch)
+D: (adjective) Schweden, die Schweden betreffend; von den Schweden stammend, zu ihnen gehörend
+D: (adjective) in der Sprache der Schweden
+D: (noun) die schwedische Sprache
+
+## Eintritt
+T: (noun) вход (Eingang, Einfahren, Eintritt, Einströmung, Zutritt, Zugang)
+T: (noun) вступление (Übernahme, Einführung, Einleitung, Eintritt, Antritt, Beitritt)
+T: (noun) поступление (Einnahme, Einrückung, Einsendung, Eintritt, Eingang, Einlauf)
+T: (noun) наступление (Offensive, Angriff, Anfang, Beginn, Anbruch, Eintritt)
+D: (noun) das Eintreten (1)
+D: (noun) [mit der Entrichtung einer Gebühr verbundener] Zugang zu etwas
+D: (noun) Eintrittsgeld
+D: (noun) Teilnahmeberechtigung, Qualifikation für die einzelnen Runden eines Wettbewerbs
+
+## misstrauisch
+T: (adjective) недоверчивый (misstrauisch, ungläubig, argwöhnisch, skeptisch)
+T: (adjective) подозрительный (verdächtig, argwöhnisch, misstrauisch, fragwürdig, dunkel, obskur)
+T: (adjective) настороженный (misstrauisch, stutzig, sprungbereit, sprungfertig)
+T: (adjective) мнительный (ängstlich, argwöhnisch, misstrauisch)
+T: (adverb) с подозрением (misstrauisch)
+T: (adverb) недоверчиво (misstrauisch)
+T: (adverb) настороженно (misstrauisch)
+D: (adjective) voller Misstrauen
+
+## fortfahren
+T: (verb) уезжать (wegziehen, abfahren, davonziehen, verreisen, fortfahren, abreisen)
+T: (verb) отправляться (sich begeben, aufbrechen, losgehen, abgehen, abreisen, fortfahren)
+T: (verb) продолжать (fortmachen, fortsetzen, fortfahren, weitermachen)
+D: (verb) mit einem Fahrzeug einen Ort verlassen; abreisen, wegfahren
+D: (verb) mit einem Fahrzeug wegbringen; abtransportieren, wegfahren
+D: (verb) ein Tun [nach einer Unterbrechung] fortsetzen
+
+## vorsehen
+T: (verb) предусматривать (voraussehen, vorhersehen, vorsorgen, vorsehen, vorausberechnen)
+T: (verb) планировать (planen, vorsehen, gleiten, segeln)
+T: (verb) намечать (aufzeichnen, entwerfen, skizzieren, andeuten, abstecken, vorsehen)
+D: (verb) (aus einem Versteck o. Ä.) in eine bestimmte Richtung blicken
+D: (verb) (von etwas, was länger ist als das darüber Befindliche) sichtbar sein
+D: (verb) [zu einer bestimmten Zeit] in der Zukunft durchzuführen beabsichtigen
+D: (verb) zu einem bestimmten Zweck verwenden, einsetzen wollen
+D: (verb) festsetzen, festlegen, bestimmen
+D: (verb) sich in Acht nehmen, sich hüten
+D: (verb) sich mit etwas versehen, Vorsorge tragen
+
+## klarmachen
+T: (verb) объяснять (verdeutlichen, erklären, erläutern, klarmachen, aufklären, darlegen)
+T: (verb) разъяснять (erklären, klarmachen, aufklären, belehren, erläutern, verdeutlichen)
+T: (verb) растолковывать (klarmachen, erläutern)
+D: (verb) zu einem bestimmten Zweck fertig, einsatzbereit machen
+D: (verb) bezahlen
+D: (verb) deutlich machen, vor Augen führen
+
+## Kapelle
+T: (noun) часовня (Kapelle)
+T: (noun) капелла (Kapelle, Chor)
+D: (noun) kleine Kirche
+D: (noun) abgeteilter Raum in einer größeren Kirche oder einem größeren profanen Gebäude (z. B. Schloss, Krankenhaus) für Gottesdienste, Taufen o. Ä.
+D: (noun) Tiegel aus Knochenasche zum Untersuchen von silberhaltigem Blei, in dem das Silber nach dem Schmelzen des Bleis zurückbleibt
+D: (noun) (im Mittelalter) Sängerchor in der Kirche, der die reine Gesangsmusik pflegt
+D: (noun) kleineres Orchester, das besonders Unterhaltungs- und Tanzmusik spielt
+
+## Geige
+T: (noun) скрипка (Geige, Violine)
+D: (noun) hell klingendes Streichinstrument mit vier (in Quinten gestimmten) Saiten, das beim Spielen auf der Schulter ruht
+
+## bedauerlich
+T: (adjective) прискорбный (bedauerlich, bedauernswert, beklagenswert, schändlich, trostlos, schmerzhaft)
+T: (adjective) досадный (ärgerlich, verdrießlich, bedauerlich, bedauernswert, bescheuert, lästig)
+D: (adjective) zu bedauern
+
+## Verbündeter
+T: Союзник
+
+## Kinn
+T: (noun) подбородок (Kinn)
+D: (noun) unterster, vorspringender Teil in der Mitte des Unterkiefers
+
+## widerfahren
+T: случаться
+D: (verb) (wie etwas Schicksalhaftes) zuteilwerden, (von jemandem) erlebt, erfahren werden
+
+## Körperverletzung
+T: (noun) увечье (Versehrtheit, Körperverletzung, Verstümmelung)
+T: (noun) телесное повреждение (Körperverletzung)
+
+## Mechaniker
+T: (noun) механик (Mechaniker, Maschinist)
+D: (noun) Person, die berufsmäßig Maschinen, technische Geräte o. Ä. zusammenbaut, prüft, instand hält und repariert
+
+## Chemikalie
+T: химический
+D: (noun) industriell hergestellter chemischer Stoff
+
+## befriedigen
+T: (verb) удовлетворять (befriedigen, zufrieden stellen, genügen, erfüllen, stattgeben, ausfüllen)
+T: (verb) утолять (stillen, lindern, mildern, befriedigen, löschen)
+D: (verb) zufriedenstellen; bewirken, dass jemand Zufriedenheit erreicht, jemandes Verlangen, Erwartung erfüllt wird
+D: (verb) innerlich ausfüllen
+D: (verb) zufriedenstellend sein; den Ansprüchen entsprechen
+D: (verb) jemandes sexuelles Verlangen stillen
+
+## anfahren
+T: (verb) подвозить (anfahren, zuführen, mitnehmen)
+T: (verb) привозить (anfahren, anliefern, bringen, holen, einbringen, herführen)
+T: (verb) наезжать (hinauffahren, anfahren, auffahren, umfahren, überrollen)
+T: (verb) накричать (anbrüllen, anfauchen, anschreien, anfahren)
+T: (verb) накидываться (anfahren, herfallen, herfallen über, losstürzen, sich hermachen über)
+T: (verb) трогаться (anfahren, sich bewegen, sich rühren, überschnappen)
+T: (verb) вводить в действие (in Betrieb setzen, einsetzen, anfahren)
+D: (verb) (von Fahrzeugen) zu fahren beginnen, losfahren, starten
+D: (verb) (mit einem Fahrzeug) heranfahren, fahrend näher kommen
+D: (verb) bei einer Fahrt einen bestimmten Ort als Ziel haben
+D: (verb) fahrend auf etwas zusteuern; sich in seiner Fahrweise auf ein kommendes Hindernis einstellen
+D: (verb) unter Überwindung einer entgegengerichteten Kraft fahren
+D: (verb) mit einem Fahrzeug herbeibringen
+D: (verb) beim Fahren durch das Fahrzeug verletzen; mit einem Fahrzeug streifen
+D: (verb) in heftigem Ton zurechtweisen
+D: (verb) eine technische Anlage in Betrieb nehmen, die Produktion von etwas beginnen
+D: (verb) zur Arbeit unter Tage fahren
+D: (verb) eine Lagerstätte durch einen Grubenbau für den Abbau zugänglich machen
+
+## schnattern
+T: (verb) гоготать (gackeln, gackern, schnattern)
+T: (verb) крякать (schnattern, quaken, quarren)
+T: (verb) трещать (knarren, knacken, knallen, krachen, knattern, schnattern)
+T: (verb) судачить (klatschen, quasseln, schnattern)
+D: (verb) (besonders von Enten und Gänsen) schnell aufeinanderfolgende, helle, harte, fast klappernde Laute von sich geben
+D: (verb) eifrig, hastig [und aufgeregt] über allerlei [unwichtige und alberne] Dinge reden
+
+## rammen
+T: (verb) забивать (einschlagen, rammen, voll stopfen, zuschlagen, verstopfen, vernageln)
+T: (verb) заколачивать (zuschlagen, einschlagen, verschlagen, rammen)
+T: (verb) трамбовать (schlegeln, rammen, stampfen)
+T: (verb) сбивать (niederstoßen, zusammenstauchen, abschlagen, herabdrücken, herunterschlagen, rammen)
+T: (verb) таранить (rammen)
+D: (verb) etwas mit Wucht irgendwohin stoßen
+D: (verb) mit Wucht auf, gegen etwas stoßen
+D: (verb) einem Fahrzeug in die Seite fahren und es dabei beschädigen
+
+## Überdosis
+T: (noun) сверхдоза (Überdosis)
+
+## Ferse
+T: (noun) пята (Ferse, Endzapfen)
+T: (noun) пятка (Ferse, Hacke, Hacken)
+T: (noun) задник (Ferse, Hintergrund)
+D: (noun) hinterer Teil des Fußes
+D: (noun) den hinteren Teil des Fußes bedeckender Teil des Strumpfes
+
+## Klippe
+T: (noun) утес (Klippe, Fels, Felsen)
+T: (noun) скала (Klippe, Felsen, Fels)
+T: (noun) подводный камень (Klippe)
+D: (noun) für die Schifffahrt gefährlicher Felsen (an einer Steilküste, in einem Fluss)
+
+## vollenden
+T: (verb) завершать (vollenden, beenden, abschließen, abwickeln)
+T: (verb) завершить (vollenden, beenden, abschließen)
+T: (verb) заканчивать (beenden, schließen, abschließen, erledigen, vollenden, fertig werden)
+T: (verb) доводить до конца (durchkämpfen, vollenden)
+T: (verb) кончать (enden, beenden, vollenden, schließen, aufhören, durchmachen)
+T: (verb) доканчивать (beenden, vollenden)
+T: (verb) закончить (beenden, vollenden, abschließen)
+D: (verb) (etwas Begonnenes) beenden, zu Ende bringen, führen, zum Abschluss bringen
+D: (verb) seinen Abschluss [und seine letzte Erfüllung] finden
+
+## Mail
+T: Электронная почта
+D: (noun) E-Mail (1),E-Mail (2)
+
+## Comic
+T: (noun) комикс (Comic, Comic Strip, Comicstrip)
+D: (noun) in einer Reihe von Bildern mit wenig Text dargestellte Geschichte meist abenteuerlichen oder komischen Inhalts Comicstrip
+
+## beschlagnahmen
+T: (verb) конфисковать (beschlagnahmen, einziehen, sicherstellen)
+T: (verb) реквизировать (requirieren, beitreiben, beschlagnahmen, einziehen)
+T: (verb) задерживать (nachbehalten, aufhalten, zurückhalten, verzögern, verschleppen, beschlagnahmen)
+T: (verb) изымать (entnehmen, beschlagnahmen, sicherstellen, einziehen)
+T: (verb) описывать имущество (beschlagnahmen, pfänden)
+D: (verb) in amtlichem Auftrag wegnehmen
+D: (verb) für sich in Anspruch nehmen, mit Beschlag belegen
+
+## dauerhaft
+T: (adjective) прочный (haltbar, dauerhaft, dauernd, gebrauchstüchtig, strapazierfähig, fest)
+T: (adjective) долговечный (langlebig, dauerhaft, haltbar)
+T: (adjective) стойкий (standhaft, widerstandsfähig, beständig, standfest, dauerhaft, nachhaltig)
+T: (adjective) устойчивый (standfest, widerstandsfähig, stabil, dauerhaft, fest, gefestigt)
+T: (adjective) добротный (haltbar, dauerhaft, qualitativ, gediegen, solide)
+T: (adjective) крепкий (fest, hochgradig, dauerhaft, kernfest, haltbar, hart)
+D: (adjective) einen langen Zeitraum überdauernd
+
+## Handschrift
+T: (noun) почерк (Duktus, Handschrift, Schrift)
+T: (noun) рукопись (Handschrift, Manuskript)
+D: (noun) die einem Menschen eigene, für ihn charakteristische Schrift, die er, mit der Hand schreibend, hervorbringt Hand (2)
+D: (noun) charakteristisches Gepräge, das jemand seinen [künstlerischen] Hervorbringungen, seinen Taten aufgrund seiner persönlichen Eigenart verleiht
+D: (noun) handgeschriebener Text aus der Zeit vor der Erfindung des Buchdrucks, besonders aus der Zeit des Mittelalters Hs., Plural: Hss.
+
+## zäh
+T: (adjective) жесткий (hart, rau, streng, schroff, starr, zäh)
+T: (adjective) вязкий (dickbreng, zäh, zähflüssig, schlammig, matschig, teigig)
+T: (adjective) тягучий (dickflüssig, zähflüssig, dehnbar, zäh, gedehnt, schleimig)
+T: (adjective) липкий (klebrig, kleisterig, leimig, zäh, schleimig, klitschig)
+T: (adjective) густой (dicht, hochgradig, dick, dickflüssig, zäh, zähflüssig)
+T: (adjective) упорный (hartnäckig, beharrlich, nachhaltig, ausdauernd, konsequent, zäh)
+T: (adjective) стойкий (standhaft, widerstandsfähig, beständig, standfest, dauerhaft, zäh)
+T: (adjective) выносливый (widerstandsfähig, zäh, ausdauernd, abgehärtet, robust, wetterfest)
+T: (adjective) цепкий (festhaltend, kletternd, hartnäckig, zäh)
+
+## Klaviermusik
+T: Фортепианная музыка
+D: (noun) Musik für Klavier
+D: (noun) auf einem Klavier gespielte Musik
+D: (noun) Klavierstück
+
+## Mischung
+T: (noun) смешивание (Mischung, Verschnitt, Manscherei, Mengung)
+T: (noun) смесь (Mischung, Gemisch, Gemenge, Gemansche, Manscherei, Miszellaneen)
+D: (noun) das Mischen (1)
+D: (noun) Gemischtes, Gemisch
+D: (noun) etwas, was [noch deutlich erkennbare] Bestandteile, Elemente, Eigenschaften von Verschiedenem, Gegensätzlichem, normalerweise nicht zusammen Vorkommendem enthält, aus Gegensätzlichem besteht
+
+## Luxus
+T: (noun) роскошь (Opulenz, Pracht, Üppigkeit, Luxus, Prunk)
+D: (noun) kostspieliger, verschwenderischer, den üblichen Rahmen (der Lebenshaltung) stark übersteigender, nur dem Genuss und Vergnügen dienender Aufwand
+
+## vorsprechen
+T: (verb) заходить (untersinken, hineingehen, besuchen, aufsuchen, vorbeikommen, vorsprechen)
+T: (verb) посещать (besuchen, aufsuchen, vorsprechen, maien)
+T: (verb) обращаться (sich wenden, sich richten, sich zuwenden, vorsprechen, ansprechen, sprechen zu)
+D: (verb) (jemandem gegenüber) deutlich sprechen, damit er es sofort richtig wiederholen kann
+D: (verb) (um eine Probe seiner schauspielerischen o. ä. Fähigkeiten zu geben) vortragen
+D: (verb) (jemandem, den man eigens zu diesem Zweck aufgesucht hat) ein bestimmtes Anliegen vortragen
+
+## Landschaft
+T: (noun) край (Querrippe, Bram, Kante, Grenze, Gau, Landschaft)
+T: (noun) местность (Gegend, Ortschaft, Landschaft, Ort, Gelände, Terrain)
+T: (noun) ландшафт (Landschaft)
+T: (noun) пейзаж (Landschaft)
+D: kennzeichnet in Bildungen mit Substantiven die Gesamtheit von etwas (in seiner Vielfalt)
+D: kennzeichnet in Bildungen mit Substantiven den Bereich von etwas (in seiner Vielfalt)
+D: kennzeichnet in Bildungen mit Substantiven oder Verben (Verbstämmen) einen Raum oder Räumlichkeiten, die bestimmten Erfordernissen entsprechend ausgestattet sind
+D: (noun) hinsichtlich des äußeren Erscheinungsbildes (der Gestalt des Bodens, des Bewuchses, der Bebauung, Besiedelung o. Ä.) in bestimmter Weise geprägter Teil, Bereich der Erdoberfläche; Gebiet der Erde, das sich durch charakteristische äußere Merkmale von anderen Gegenden unterscheidet
+D: (noun) künstlerische Darstellung, besonders Gemälde einer Landschaft (1)
+
+## Schwung
+T: (noun) взмах (Schwung)
+T: (noun) полет (Flug, Schwung)
+T: (noun) размах (Ausschub, Schwingung, Hübe, Wucht, Spannweite, Schwung)
+T: (noun) бросок (Wurf, Schwung, Sprung)
+T: (noun) мах (Schwingung, Schritt, Schwung)
+T: (noun) подъем (Aufhebung, Hübe, Steigung, Begeisterung, Aufwärtsbewegung, Schwung)
+T: (noun) воодушевление (Begeisterung, Ermutigung, Enthusiasmus, Schwung, Elan, Auftrieb)
+T: (noun) порыв (Anwandlung, Aufwallung, Stoß, Ausbruch, Anfall, Schwung)
+T: (noun) темп (Geschwindigkeit, Rate, Schwung, Tempo)
+T: (noun) изгиб (Beuge, Krümmung, Biegung, Durchbiegung, Windung, Schwung)
+D: (noun) kraftvolle, rasche, einen Bogen beschreibende Bewegung
+D: (noun) geschwungene Linienführung
+D: (noun) kraftvolle, rasche Bewegung, in der sich jemand, etwas befindet
+D: (noun) Drang, sich zu betätigen, aktiv zu sein; Elan
+D: (noun) einer Sache innewohnende, mitreißende Kraft
+D: (noun) größere Menge, Anzahl
+
+## schlicht
+T: (adjective) простой (einfach, frugal, gewöhnlich, schlicht, bescheiden, bloß)
+T: (adjective) скромный (bescheiden, frugal, einfach, anspruchslos, schlicht, dezent)
+T: (adjective) гладкий (glatt, eben, schlicht)
+T: (adjective) незатейливый (einfach, schlicht)
+T: (adjective) незамысловатый (einfach, schlicht, simpel)
+T: (adjective) невзрачный (unansehnlich, einfach, schlicht)
+D: ganz einfach, einfach nur; unverblümt gesagt
+D: (adjective) auf das Nötigste, das Wesentliche beschränkt, sich beschränkend; in keiner Weise aufwendig, ohne Zierrat oder überflüssiges Beiwerk; einfach und bescheiden
+D: (adjective) nicht besonders gebildet, geistig nicht sehr aufgeschlossen
+D: (adjective) bloß (2), rein (2a)
+
+## Grippe
+T: (noun) грипп (Grippe)
+D: (noun) [mit Kopfschmerzen und Fieber verbundene] Erkältungskrankheit
+D: (noun) Virusgrippe
+D: (noun) Grippeepidemie
+
+## Bonbon
+T: (noun) конфета (Konfekt, Bonbon)
+T: (noun) леденец (Lutscher, Kandiszucker, Bonbon, Fruchtbonbon, Lutschbonbon)
+
+## Uhrzeit
+T: время
+D: (noun) die durch die Uhr angezeigte Zeit
+
+## klammern
+T: (verb) скреплять скобой (klammern)
+T: (verb) скреплять скрепкой (klammern)
+T: (verb) прикреплять прищепками (klammern)
+D: (verb) jemanden, etwas mit den Fingern oder Armen [und Beinen] fest umschließen und sich so festzuhalten suchen
+D: (verb) (die Finger, die Hand) wie eine Klammer (1) um etwas legen
+D: (verb) mit einer Klammer (1) zusammenhalten
+D: (verb) an etwas mit einer Klammer (1) befestigen
+D: (verb) die Arme um den Gegner legen und ihn an sich ziehen
+
+## Vollmond
+T: Полная луна
+D: (noun) Mond, der als runde Scheibe leuchtet
+D: (noun) Phase des voll, als runde Scheibe leuchtenden Mondes
+D: (noun) Glatzkopf
+
+## zurückschicken
+T: (verb) посылать обратно (zurückschicken)
+
+## ausrasten
+T: взбеситься
+D: (verb) sich aus einer ineinandergreifenden Befestigung lösen, herausspringen
+D: (verb) die Nerven verlieren
+D: (verb) [sich] ausruhen
+
+## Spende
+T: (noun) пожертвование (Darbringung, Spende, Beitrag, Opfer)
+T: (noun) добровольный взнос (Spende)
+T: (noun) дар (Gabe, Schenkung, Spende, Begabung, Fähigkeit, Geschenk)
+T: (noun) взнос (Erlag, Zahlung, Einlage, Rate, Gebühr, Spende)
+D: (noun) etwas, was zur Hilfe, Unterstützung, Förderung einer Person oder Sache gegeben wird, beitragen soll
+
+## Mumm
+T: (noun) энергичность (Energie, Tatkraft, Spannkraft, Betriebsamkeit, Mumm)
+D: (noun) Entschlossenheit und Tatkraft, wenn es darum geht, sich zu einem Wagnis aufzuraffen
+D: (noun) körperliche Kraft
+
+## Mythos
+T: миф
+D: (noun) überlieferte Dichtung, Sage, Erzählung aus der Vorzeit eines Volkes
+D: (noun) Person, Sache, Begebenheit, die legendären Charakter hat
+
+## schleifen
+T: (verb) точить (schärfen, wetzen, schleifen, drechseln, drehen)
+T: (verb) шлифовать (schleifen, polieren, schmirgeln)
+T: (verb) гранить (metzen, facettieren, fassettieren, schleifen)
+T: (verb) муштровать (dressieren, drillen, schleifen, exerzieren, bimsen, trimmen)
+T: (verb) тащить (fortschleppen, schleppen, schleifen, zerren, ziehen)
+T: (verb) тянуть (ziehen, dehnen, schleifen, schleppen, zögern, wiegen)
+T: (verb) волочить (schroten, schleppen, schleifen, ziehen)
+T: (verb) волочиться (mieseln, schurren, sich schleppen, schleifen)
+D: (verb) durch gleichmäßiges Reiben der Oberfläche an etwas Rauem (z. B. an einem Schleifstein, Wetzstahl o. Ä.) schärfen
+D: (verb) die Oberfläche von Glas, Edelsteinen o. Ä. mit einem Werkzeug oder einer Maschine bearbeiten, sodass eine bestimmte Form entsteht; glätten
+D: (verb) hart ausbilden, [aus Schikane] drillen
+D: (verb) auf einer Schleife schlittern
+D: (verb) [gewaltsam, mit Mühe] über den Boden oder eine Fläche hinwegziehen
+D: (verb) (von Sachen) in der Bewegung den Boden oder eine Fläche reibend berühren
+D: (verb) schlurfen (1)
+D: (verb) niederreißen, dem Erdboden gleichmachen
+
+## gigantisch
+T: (adjective) гигантский (gigantisch, riesengroß, enorm, kolossal)
+D: (adjective) sehr, riesig groß; gewaltige, imposante Ausmaße aufweisend
+D: (adjective) ungeheuer, gewaltig, riesig, außerordentlich
+
+## Dom
+T: (noun) собор (Kathedrale, Konzil, Dom, Rüstzeit)
+T: (noun) свод (Wölbung, Bogen, Dom, Gewölbe, Kuppe)
+T: (noun) купол (Kappe, Kuppel, Zwiebel, Dom, Gewölbe)
+D: (noun) in Verbindung mit dem Vornamen gebrauchte portugiesische Bezeichnung für: Herr
+D: (noun) große, meist künstlerisch ausgestaltete Kirche [eines Bischofs] mit ausgedehntem Chor
+D: (noun) gewölbeartige Struktur einer Gesteinsfalte von geringer Länge mit kreisförmiger oder ovaler Grundform
+D: (noun) gewölbter Aufsatz eines Dampfkessels oder Destillierapparats
+D: (noun) Angehöriger einer niedrigen Kaste Indiens
+
+## Vermisste
+T: (verb) недосчитываться (vermissen)
+T: (verb) замечать отсутствие (vermissen)
+T: (verb) скучать (sich langweilen, sich sehnen, vermissen)
+T: (verb) считать пропавшим без вести (vermissen)
+D: (noun) weibliche Person, die vermisst (2) wird
+
+## Länge
+T: (noun) длина (Länge)
+T: (noun) протяжение (Ausdehnung, Strecke, Weite, Dauer, Länge)
+T: (noun) продолжительность (Dauer, Länge, Nachhaltigkeit, Laufzeit, Zeitdauer)
+T: (noun) долгота (Dauer, Länge)
+
+## identisch
+T: (adjective) идентичный (identisch, gleichbedeutend, gleich)
+T: (adjective) тождественный (gleichsinnig, identisch, gleich, gleichbedeutend, übereinstimmend)
+T: (adjective) тот же самый (identisch)
+T: (adjective) равнозначащий (gleichbedeutend, gleichsinnig, identisch)
+D: (adjective) völlig übereinstimmend; vollkommen gleich
+D: (adjective) dasselbe wie jemand, etwas bedeutend
+D: (adjective) innerlich übereinstimmend, wesensgleich
+
+## bezeugen
+T: (verb) свидетельствовать (zeugen, bezeugen, bekunden, bescheinigen, beglaubigen)
+T: (verb) засвидетельствовать (testieren, bezeugen, bescheinigen, bestätigen, belegen, ausweisen)
+T: (verb) подтверждать (obsignieren, behärten, bestätigen, bekräftigen, belegen, bezeugen)
+T: (verb) удостоверять (bestätigen, bescheinigen, beglaubigen, bezeugen, verifizieren)
+T: (verb) проявлять (bezeigen, zeigen, bekunden, erzeigen, äußern, bezeugen)
+T: (verb) выказывать (äußern, bezeigen, bekunden, beweisen, bezeugen)
+D: (verb) über, für etwas Zeugnis ablegen; etwas als Zeuge, Zeugin erklären; durch Zeugenaussage, Zeugnis beglaubigen, bestätigen, bekräftigen
+D: (verb) bezeigen (1)
+
+## absuchen
+T: (verb) обыскивать (durchsuchen, absuchen, visitieren)
+D: (verb) suchend durchstreifen
+D: (verb) den Blick suchend über etwas gleiten lassen
+D: (verb) gründlich durchsuchen
+D: (verb) suchend ablesen
+D: (verb) durch gründliches Untersuchen, Absammeln von etwas befreien
+
+## konkret
+T: (adjective) конкретный (konkret, greifbar, positiv)
+D: (adjective) als etwas sinnlich, anschaulich Gegebenes erfahrbar
+D: (adjective) auf einen infrage stehenden Einzelfall bezogen
+D: (adjective) gerade anstehend, im Augenblick so gegeben
+D: (adjective) bestimmt und dabei präzise; deutlich
+
+## Perspektive
+T: (noun) перспектива (Perspektive, Aussicht, Sicht, Ausblick)
+T: (noun) позиция (Stellung, Position, Lage, Stelle, Einstellung, Perspektive)
+D: (noun) Darstellung räumlicher Verhältnisse in der Ebene eines Bildes
+D: (noun) Standpunkt, von dem aus etwas gesehen wird
+D: (noun) Aussicht für die Zukunft
+
+## plündern
+T: (verb) грабить (brandschatzen, berauben, rauben, plündern)
+T: (verb) мародерствовать (marodieren, plündern, rauben)
+T: (verb) обирать (pflücken, rupfen, berauben, plündern, leeren)
+T: (verb) опустошать (öden, verheeren, verwüsten, zerstören, leeren, plündern)
+
+## Bildung
+T: (noun) образование (Bildung, Ausbildung, Gestaltung, Entstehung, Zusammensetzung, Formation)
+T: (noun) формирование (Formierung, Bildung, Gestaltung, Formation, Aufstellung, Zusammenstellung)
+T: (noun) возникновение (Entstehung, Bildung, Genesis, Aufkommen, Auftreten, Werden)
+T: (noun) создание (Schaffung, Schöpfung, Bildung, Herstellung, Entwicklung, Erzeugung)
+T: (noun) учреждение (Etablierung, Gründung, Begründung, Stiftung, Bildung, Errichtung)
+T: (noun) воспитание (Ziehe, Benehmigte, Erziehung, Benehmität, Bildung, Heranbildung)
+T: (noun) просвещение (Aufklärung, Bildung)
+T: (noun) зарождение (Entstehung, Bildung, Keimen)
+D: (noun) das Bilden (5); Erziehung
+D: (noun) das Gebildetsein; das Ausgebildetsein; erworbenes Allgemeinwissen
+D: (noun) gutes Benehmen
+D: (noun) das Bilden (1a); das Formen
+D: (noun) das Bilden (2a)
+D: (noun) das Bilden (2b); Schaffung
+D: (noun) das Bilden (2c)
+D: (noun) das Sichbilden (3b); Entstehung
+D: (noun) Form, Gestalt (4)
+D: (noun) Gebildetes (besonders von jemandem gebildetes Wort)
+
+## Bildschirm
+T: (noun) экран (Leinwand, Schirm, Bildschirm, Projektionsschirm)
+T: (noun) дисплей (Anzeige, Datensichtstation, Bildschirm, Bildschirmeinheit)
+T: (noun) монитор (Monitor, Bildschirm, Folgekontrolleinheit, Kontrolleinrichtung, Überwacher)
+D: (noun) Teil des Fernsehapparats, auf dem das Bild erscheint, Teil eines Computers, auf dem Daten angezeigt werden können Schirm (4)
+
+## Gerichtsmediziner
+T: Коронер
+D: (noun) Gerichtsarzt
+
+## Spanier
+T: (noun) испанец (Spanier)
+D: (noun) Einwohnerbezeichnung
+
+## Volltreffer
+T: Прямое попадание
+D: (noun) Treffer mitten ins Ziel; Schuss, Schlag, Wurf o. Ä., der voll getroffen hat
+D: (noun) großer Erfolg
+
+## unverzüglich
+T: (adjective) немедленный (unverzüglich, sofortig, prompt, umgehend)
+T: (adjective) безотлагательный (dringlich, eindringlich, dringend, prompt, sofortig, unverzüglich)
+T: (adjective) незамедлительный (unverzüglich, prompt)
+T: (adverb) сразу (sofort, gleich, gleichzeitig, prompt, unverzüglich, zugleich)
+T: (adverb) немедленно (unverzüglich, sofort, augenblicklich, gleich, prompt, sogleich)
+T: (adverb) безотлагательно (ohne Verschub, unverzüglich, umgehend, prompt)
+T: (adverb) незамедлительно (unverzüglich, umgehend, prompt)
+
+## Bösewicht
+T: (noun) злодей (Bösewicht, Missetäter, Übeltäter, Schächer, Ganove, Wüterich)
+T: (noun) негодяй (Schurke, Schuft, Ganove, Bösewicht, Bube, Halunke)
+T: (noun) сорванец (Irrwisch, Wildfang, Schlingel, Bengel, Bösewicht, Range)
+T: (noun) проказник (Eulenspiegel, Schalk, Schäker, Schlingel, Kobold, Bösewicht)
+
+## entfernt
+T: (adjective) отдаленный (entfernt, fern, entlegen, abgelegen)
+T: (adjective) далекий (weit, entfernt, fern, entlegen)
+T: (adjective) удаленный (entfernt, entlegen)
+T: (adjective) дальний (weitläufig, fern, entfernt, abgelegen, entlegen, weit)
+D: (adjective) fern, in größerer Entfernung [gelegen]
+D: (adjective) in einer bestimmten Entfernung [gelegen]
+D: (adjective) weitläufig
+D: (adjective) gering, schwach, undeutlich
+
+## durchsetzen
+T: (verb) проводить (durchsteuern, führen, geleiten, durchführen, leiten, durchsetzen)
+T: (verb) осуществлять (verwirklichen, durchführen, ausführen, ausüben, durchsetzen, erfüllen)
+T: (verb) внедрять (einführen, durchsetzen, einbürgern, praktizieren)
+T: (verb) настаивать (bestehen auf, insistieren, beharren, drängen, pochen auf, durchsetzen)
+T: (verb) пропитывать (durchtränken, tränken, imprägnieren, durchsetzen)
+T: (verb) перемежать (abwechseln, durchsetzen)
+D: (verb) (etwas Angestrebtes, Erwünschtes o. Ä.) unter Überwindung von Hindernissen verwirklichen
+D: (verb) Widerstände überwinden und sich Geltung verschaffen
+D: (verb) nach und nach die Zustimmung, Anerkennung einer Mehrheit und dadurch Gültigkeit gewinnen
+D: (verb) einen bestimmten Durchsatz haben
+D: (verb) (in etwas) in größerer Anzahl einstreuen, verteilen
+
+## Distanz
+T: (noun) дистанция (Piste, Distanz, Entfernung, Strecke, Abstand, Abschnitt)
+T: (noun) расстояние (Entfernung, Distanz, Strecke, Abstand, Zwischenraum)
+D: (noun) räumlicher Abstand, Zwischenraum, Entfernung
+D: (noun) Zurückhaltung, innerer Abstand (2) im Umgang mit anderen Menschen
+D: (noun) zurückzulegende Strecke
+D: (noun) durch die Reichweite der Arme bestimmter Abstand zwischen den Boxern im Kampf
+D: (noun) vorgesehene Anzahl von Runden eines Kampfes
+
+## indisch
+T: (adjective) индийский (indisch)
+T: (adjective) индусский (hinduistisch, indisch)
+D: (adjective) zu Indien
+
+## Abkommen
+T: (noun) соглашение (Übereinkunft, Konvention, Vereinbarung, Übereinstimmung, Verständigung, Abkommen)
+T: (noun) конвенция (Konvention, Abkommen)
+T: (noun) договор (Übereinkunft, Vertrag, Kontrakt, Pakt, Abkommen, Übereinkommen)
+D: (verb) sich, ohne es zu merken, ohne es verhindern zu können, von einer eingeschlagenen Richtung entfernen
+D: (verb) abschweifen (2)
+D: (verb) etwas aufgeben
+D: (verb) einen Wettkampf, eine sportliche Übung in bestimmter Weise beginnen
+D: (verb) bei der Abgabe des Schusses eine bestimmte Zielrichtung haben
+D: (verb) eine Tätigkeit unterbrechen
+D: (verb) außer Gebrauch, aus der Mode kommen
+D: (noun) Vereinbarung (besonders zwischen Institutionen)
+
+## Kreuzung
+T: (noun) пересечение (Durchquerung, Überschneidung, Überquerung, Kreuzung, Überlagerung)
+T: (noun) скрещение (Kreuzung, Schere, Verschränkung)
+T: (noun) перекресток (Kreuzung, Straßenkreuzung, Wegekreuz)
+T: (noun) скрещивание (Kreuzung)
+T: (noun) помесь (Kreuzung, Hybride, Mischling, Bastard)
+T: (noun) гибрид (Hybride, Kreuzung, Mischling, Bastard)
+D: (noun) Stelle, wo sich zwei oder mehrere Straßen treffen
+D: (noun) das Kreuzen, Paaren bei Pflanzen oder Tieren
+D: (noun) züchterisches Ergebnis des Kreuzens
+
+## punkten
+T: (noun) точка (Punkt, Tüpfel, Tüpfelchen)
+T: (noun) пункт (Stelle, Position, Ziffer, Punkt, Ort, Artikel)
+T: (noun) статья (Artikel, Aufsatz, Beitrag, Paragraph, Paragraf, Posten)
+T: (noun) момент (Moment, Augenblick, Punkt, Zeitpunkt)
+T: (noun) место (Stelle, Stellung, Position, Platz, Ort, Punkt)
+T: (noun) очко (Point, Punkt, Auge, Zähler, Klobrille, Arsch)
+T: (noun) балл (Note, Zensur, Punkt, Grad, Zähler)
+D: (verb) mit Punkten (5a) bewerten
+D: (verb) Punkte (5a) sammeln
+
+## DVD
+T: (abbreviation) DVD (DVD)
+T: (abbreviation) DVD диск (DVD)
+D: (noun) Digital versatile Disc einer CD ähnlicher Datenträger mit sehr viel höherer Speicherkapazität Disc
+
+## Grieche
+T: (noun) грек (Grieche)
+D: (noun) Einwohnerbezeichnung
+
+## letztens
+T: наконец
+D: (adverb) kürzlich (mit Bezug auf die Gegenwart des Sprechenden)
+D: (adverb) als Letztes, an letzter Stelle
+
+## umhauen
+T: взорвать тебе мозг
+D: (verb) mit der Axt o. Ä. fällen
+D: (verb) mit einem kräftigen Schlag umwerfen, niederstrecken
+D: (verb) so in der Widerstandskraft o. Ä. beeinträchtigen, dass jemand, etwas einer Sache nicht mehr standhalten kann
+D: (verb) sehr beeindrucken, erstaunen, verblüffen, erschüttern, sprachlos machen
+
+## Rendezvous
+T: (noun) свидание (Verabredung, Zusammenkunft, Wiedersehen, Rendezvous, Stelldichein)
+D: (noun) Verabredung von Verliebten
+D: (noun) Begegnung von Raumfahrzeugen im Weltraum
+
+## Lebenslauf
+T: резюме
+D: (noun) der individuelle Verlauf eines Lebens, Lebensgeschichte
+D: (noun) schriftliche Darstellung, Zusammenfassung der (besonders für die Berufslaufbahn) wichtigsten Daten und Ereignisse des eigenen Lebens
+
+## anstoßen
+T: (verb) толкать (blotzen, stoßen, anstoßen, einen Ruck geben, schieben, schubsen)
+T: (verb) подталкивать (anstoßen, anspornen, schieben, stupsen)
+T: (verb) давать толчок (anstoßen, anregen)
+T: (verb) начинать игру (anspielen, anstoßen)
+T: (verb) ударяться (anprallen, sich stoßen, anstoßen, aufprallen, aufschlagen, auftreffen)
+T: (verb) наскакивать (anprallen, anstoßen, auflaufen, prallen, prellen)
+T: (verb) чокаться (anstoßen, mit den Gläsern zusammenklingen)
+T: (verb) граничить (grenzen, angrenzen, anstoßen, stoßen an)
+T: (verb) примыкать (sich anschließen, anstoßen, beitreten, stoßen an, angrenzen, grenzen)
+T: (verb) прилегать (anliegen, sich schmiegen, sich anschmiegen, angrenzen, anstoßen)
+T: (verb) вызывать недовольство (anstoßen, Missvergnügen bereiten)
+D: (verb) einen kleinen Stoß geben
+D: (verb) den Anstoß (2) ausführen
+D: (verb) an etwas stoßen, prallen
+D: (verb) lispeln
+D: (verb) die gefüllten Gläser leicht gegeneinanderstoßen (um auf etwas zu trinken)
+D: (verb) jemandes Unwillen hervorrufen, Anstoß (4) erregen
+D: (verb) angrenzen
+
+## Literatur
+T: (noun) литература (Literatur, Lektüre, Informationsmaterial)
+D: (noun) [gesamtes] Schrifttum, veröffentlichte [gedruckte] Schriften
+D: (noun) [fachliches] Schrifttum über ein Thema, Gebiet
+D: (noun) in Form von Notentexten vorliegende Werke für Instrumente oder Gesang
+D: (noun) künstlerisches Schrifttum; Belletristik
+
+## Kompromiss
+T: (noun) компромисс (Kompromiss, Vergleich, Einigung, Konzession, Zwischenlösung)
+D: (noun) Übereinkunft, Einigung durch gegenseitige Zugeständnisse
+
+## lokalisieren
+T: (verb) локализовать (lokalisieren, örtlich festlegen, eingrenzen, eindämmen)
+D: (verb) örtlich bestimmen, festlegen, zuordnen
+D: (verb) auf einen bestimmten Punkt oder Bereich begrenzen, eingrenzen
+D: (verb) übersetzen und an die Konventionen angleichen, die im Gebiet der Zielsprache gelten
+
+## Psycho
+T: Психо
+D: (Bestimmungswort in Zusammensetzungen mit der Bedeutung) die Psyche, das Psychische betreffend (z. B. Psychogramm, psychotherapeutisch, Psychagoge)
+
+## europäisch
+T: (adjective) европейский (europäisch)
+
+## abwenden
+T: (verb) отворачивать (abwenden, wegdrehen)
+T: (verb) предотвращать (vorbeugen, verhüten, verhindern, abwenden, abwehren, möten)
+D: (verb) (sich, etwas) nach der anderen Seite wenden, von etwas wegwenden
+D: (verb) ablenken, ableiten
+D: (verb) verhindern, von jemandem fernhalten
+
+## Zuhälter
+T: (noun) сутенер (Zuhälter)
+
+## zutiefst
+T: глубоко
+D: (adverb) aufs Tiefste; äußerst
+
+## wimmeln
+T: (verb) кишеть (wimmeln, kribbeln)
+T: (verb) роиться (wimmeln, schwärmen, schwirren)
+T: (verb) копошиться (puddeln, wimmeln, hantieren, krabbeln, kribbeln, herumtrödeln)
+D: (verb) sich [in großer Menge] rasch, lebhaft durcheinanderbewegen, irgendwohin bewegen
+D: (verb) voll, erfüllt sein von einer sich rasch, lebhaft durcheinanderbewegenden Menge
+
+## Clan
+T: (noun) клан (Sippe, Clan, Stamm)
+D: (noun) schottischer Sippen- oder Stammesverband
+D: (noun) durch gemeinsame Interessen oder verwandtschaftliche Beziehungen verbundene Gruppe
+
+## solide
+T: (adjective) солидный (solide, gesetzt, fundiert, gediegen, massiv, seriös)
+T: (adjective) надежный (zuverlässig, sicher, verlässlich, berechenbar, bewährt, solide)
+T: (adjective) добротный (haltbar, dauerhaft, qualitativ, gediegen, solide)
+T: (adjective) прочный (haltbar, dauerhaft, dauernd, gebrauchstüchtig, strapazierfähig, solide)
+T: (adjective) деловитый (sachlich, tüchtig, geschäftig, solide)
+D: (adjective) in Bezug auf das Material so beschaffen, dass es fest, massiv, haltbar, gediegen ist
+D: (adjective) gut fundiert
+D: (adjective) maßvoll (in seiner Lebensweise)
+
+## entfliehen
+T: (verb) бежать (nacheilen, berennen, laufen, entfliehen, rennen, rinnen)
+T: (verb) убегать (entfliehen, weglaufen, entweichen, fortlaufen, flüchten, fliehen)
+T: (verb) спасаться бегством (entfliehen, fliehen, flüchten)
+T: (verb) сбежать (entfliehen)
+D: (verb) die Flucht ergreifen, sich fliehend entfernen
+
+## viert
+T: четвертый
+
+## Maschinenraum
+T: (noun) цех (Abteilung, Werkhalle, Werkstatt, Zunft, Maschinenraum, Betriebsstätte)
+D: (noun) Raum, z. B. auf Schiffen, in dem sich die Maschinen (1a) befinden
+
+## Inspiration
+T: (noun) вдохновение (Begeisterung, Eingebung, Inspiration, Elan)
+T: (noun) инспирация (Inspiration)
+T: (noun) подстрекательство (Aufhetzung, Hetzerei, Anstiftung, Anzettelung, Wühlerei, Inspiration)
+T: (noun) внушение (Beibringung, Suggestion, Eingebung, Inspiration, Einpflanzung)
+T: (noun) вдыхание (Einatmung, Inspiration)
+T: (noun) вдох (Inspiration, Atemzug, Einatmen)
+D: (noun) schöpferischer Einfall, Gedanke; plötzliche Erkenntnis; erhellende Idee, die jemanden, besonders bei einer geistigen Tätigkeit, weiterführt; Erleuchtung, Eingebung
+D: (noun) das Einatmen
+
+## Same
+T: Семя
+D: (noun) norwegische und schwedische Bezeichnung für: Lappe
+D: (noun) Samen (1a)
+
+## improvisieren
+T: (verb) импровизировать (improvisieren, extemporieren)
+T: (verb) выступать экспромтом (extemporieren, improvisieren)
+T: (verb) наскоро устроить (improvisieren)
+D: (verb) etwas ohne Vorbereitung, aus dem Stegreif tun
+D: (verb) Improvisationen (2) spielen
+D: (verb) frei Erfundenes von der Bühne sprechen, seinem Rollentext hinzufügen
+
+## Hinterhalt
+T: (noun) засада (Lauerstellung, Lauer, Hinterhalt, Versteck)
+D: (noun) Ort, an dem jemand in feindlicher Absicht auf jemand anderen lauert
+
+## Gewahrsam
+T: (noun) сохранение (Erhaltung, Beibehaltung, Aufrechterhaltung, Verwahrung, Aufbewahrung, Gewahrsam)
+T: (noun) сохранность (Gewahrsam)
+D: (noun) Obhut, Schutz
+D: (noun) Haft
+
+## Eingriff
+T: (noun) операция (Operation, Arbeitsgang, Eingriff, Unternehmen, Vorgang)
+T: (noun) вмешательство (Einmischung, Intervention, Eingriff)
+T: (noun) посягательство (Angriff, Anschlag, Eingriff, Attentat)
+T: (noun) зацепление (Verzahnung, Eingriff)
+D: (noun) [unrechtmäßiges, unberechtigtes] Eingreifen (1)
+D: (noun) Operation, besonders an inneren Organen [die an jemandem vorgenommen werden muss]
+D: (noun) Hosenschlitz der Herrenunterhose
+
+## sinnvoll
+T: (adjective) осмысленный (sinnvoll)
+T: (adjective) рациональный (rational, rationell, sinnvoll)
+T: (adjective) толковый (gescheit, einsichtig, verständig, schlau, sinnvoll, klar)
+D: (adjective) durchdacht und zweckmäßig; vernünftig
+D: (adjective) für jemanden einen Sinn (5) habend, eine Befriedigung bedeutend
+D: (adjective) einen Sinn (4) ergebend
+
+## Parfüm
+T: (noun) духи (Parfüm)
+T: (noun) парфюм (Parfüm)
+
+## Erzähler
+T: (noun) рассказчик (Erzähler)
+T: (noun) писатель-новеллист (Erzähler)
+T: (noun) сказитель (Erzähler)
+
+## einfrieren
+T: (verb) замерзать (einfrieren, gefrieren, frieren, erfrieren, vereisen)
+T: (verb) замораживать (gefrieren lassen, einfrosten, tiefkühlen, vereisen, einfrieren, blockieren)
+D: (verb) durch Frosteinwirkung unbenutzbar, unbrauchbar werden
+D: (verb) festfrieren, zu Eis werden
+D: (verb) von Eis umgeben sein und festgehalten werden
+D: (verb) durch Kälteeinwirkung haltbar machen
+D: (verb) auf dem augenblicklichen Stand belassen; nicht weiterführen
+
+## ausländisch
+T: (adjective) иностранный (ausländisch, fremd, welsch)
+T: (adjective) зарубежный (ausländisch)
+T: (adjective) заграничный (ausländisch)
+T: (adjective) иноземный (ausländisch, landfremd)
+
+## Todesstrafe
+T: (noun) смертная казнь (Exekution, Todesstrafe)
+D: (noun) Strafe, die darin besteht, dass die zu bestrafende Person getötet wird
+
+## Hauch
+T: (noun) легкое дыхание (Hauch)
+T: (noun) дуновение (Brodem, Luft, Hauch)
+T: (noun) налет (Inkrustation, Überfall, Einbruch, Anflug, Ausschlag, Hauch)
+T: (noun) оттенок (Schattierung, Nuance, Tönung, Abtönung, Abstufung, Hauch)
+T: (noun) помутнение (Trübung, Hauch)
+D: (noun) sichtbarer oder fühlbarer Atem
+D: (noun) leichter Luftzug
+D: (noun) kaum wahrnehmbarer Geruch, leichter Duft
+D: (noun) sehr dünne, schleierartige o. ä. Schicht
+D: (noun) besondere Atmosphäre; entstehender, sich ausbreitender Eindruck; Flair
+D: (noun) zaghafte Regung von etwas, Anflug, leise Spur
+D: (noun) geringstes Anzeichen, Andeutung, Schimmer
+
+## teuflisch
+T: (adjective) дьявольский (teuflisch, satanisch, höllisch, verdammt)
+T: (adjective) сатанинский (satanisch, teuflisch)
+T: (adjective) чертовский (teuflisch, verdammt, verflixt)
+T: (adjective) бесовский (teuflisch)
+T: (adjective) адский (höllisch, satanisch, teuflisch, entsetzlich, mordsmäßig)
+D: (adjective) äußerst bösartig und grausam; den Schaden, das Leid eines anderen bewusst, boshaft herbeiführend und sich daran freuend; diabolisch; satanisch
+D: (adjective) sehr groß, stark, mächtig
+D: (adjective) sehr, überaus
+
+## Taktik
+T: (noun) тактика (Taktik)
+D: (noun) im Hinblick auf Zweckmäßigkeit, Erfolg festgelegtes, planmäßiges Vorgehen oder Verhalten
+
+## Routine
+T: (noun) навык (Fertigkeit, Gewohnheit, Geübtheit, Routine, Können)
+T: (noun) опыт (Erfahrung, Routine, Versuch, Experiment, Erkenntnisse)
+T: (noun) сноровка (Fertigkeit, Kunstfertigkeit, Geschicklichkeit, Routine, Geschick)
+T: (noun) рутина (Routine, Schlendrian)
+T: (noun) заведенный порядок (Routine)
+T: (noun) распорядок (Geschäftsordnung, Ordnung, Anordnung, Routine, Regime)
+T: (noun) бездушный автоматизм (Routine)
+T: (noun) программа (Sendung, Programm, Programmfolge, Routine)
+D: (noun) durch längere Erfahrung erworbene Fähigkeit, eine bestimmte Tätigkeit sehr sicher, schnell und überlegen auszuführen
+D: (noun) Zeiteinteilung für den Dienst an Bord
+D: (noun) meist kleineres Programm (4) oder Teil eines Programms (4) mit einer bestimmten, gewöhnlich häufiger benötigten Funktion
+
+## Umkreis
+T: (verb) кружить (drehen, herumfliegen, kreisen, umkreisen, wirbeln, schwenken)
+D: (noun) umgebendes Gebiet, [nähere] Umgebung
+D: (noun) Kreis, der durch alle Ecken eines Vielecks geht
+
+## verriegeln
+T: замок
+D: (verb) mit einem Riegel verschließen
+
+## zerren
+T: (verb) дергать (ziepen, rupfen, zupfen, ziehen, zausen, zerren)
+T: (verb) рвать (reißen, zerreißen, raufen, zerren, pflücken, rupfen)
+T: (verb) тащить (fortschleppen, schleppen, schleifen, zerren, ziehen)
+T: (verb) трепать (zausen, zerren, strapazieren)
+T: (verb) теребить (nesteln, ziepen, zerren, zupfen, raufen)
+T: (verb) тормошить (aufrütteln, zerren, zupfen)
+D: (verb) mühsam oder mit Gewalt, gegen einen Widerstand, meist ruckartig ziehen, ziehend fortbewegen
+D: (verb) (aus Widerstreben, Unmut, Ungeduld o. Ä.) heftig reißen, ruckartig ziehen
+D: (verb) zu stark dehnen, durch Überdehnen verletzen
+
+## Limousine
+T: (noun) лимузин (Limousine)
+D: (noun) Personenwagen mit festem Verdeck oder Schiebedach im Unterschied zum Kombi, Coupé oder Cabrio
+
+## Beamte
+T: (noun) чиновник (Verwaltungsbeamte, Beamte, Staatsbeamte, Büroangestellte, Bedienstete, Funktionär)
+T: (noun) служащий (Angestellte, Bedienstete, Beamte, Gehaltsempfänger, Amtmann, Dienstnehmer)
+T: (noun) должностное лицо (Amtsperson, Beamte)
+
+## schneien
+T: (verb) сыпаться (streuen, abfallen, hinunterrollen, schneien)
+T: (verb) снежить (schneien)
+D: (verb) (von Niederschlag) als Schnee zur Erde fallen
+D: (verb) in großer Menge, wie Schnee herabfallen
+D: (verb) schneien (2a) lassen
+D: (verb) hereinschneien (2)
+
+## austricksen
+T: (verb) обводить (herumführen, umgeben, umreißen, umspielen, austricksen)
+T: (verb) перехитрить (beluchsen, überlisten, überspielen, austricksen)
+D: (verb) (einen Gegner) mit einem Trick geschickt aus-, umspielen
+D: (verb) geschickt, durch List [als Konkurrenten] ausschalten
+
+## berauben
+T: (verb) грабить (brandschatzen, berauben, rauben, plündern)
+T: (verb) обирать (pflücken, rupfen, berauben, plündern, leeren)
+T: (verb) отнимать (wegraffen, abzwacken, wegnehmen, abnehmen, fortnehmen, berauben)
+T: (verb) лишать (aberkennen, entziehen, abnehmen, berauben, rauben, bringen um)
+D: (verb) jemanden ausrauben, etwas ausplündern; jemandem etwas [gewaltsam] entwenden
+D: (verb) wegnehmen, entziehen
+
+## Tausch
+T: (noun) обмен (Austausch, Eintausch, Umtausch, Tausch, Wechsel, Vertauschung)
+T: (noun) мена (Tausch, Wechsel)
+T: (noun) бартер (Tausch, Warenaustausch)
+D: (noun) das Tauschen
+
+## Schlaganfall
+T: (noun) апоплексический удар (Apoplexie, Schlaganfall)
+T: (noun) кровоизлияние в мозг (Schlaganfall)
+D: (noun) plötzlicher Ausfall bestimmter Funktionen des Gehirns, durch den Störungen des Bewusstseins und Lähmungen auftreten können Schlag (4)
+
+## Popcorn
+T: (noun) поп-корн (Puffmais, Popcorn)
+T: (noun) воздушная кукуруза (Puffmais, Popcorn)
+D: (noun) Puffmais
+
+## Gärtner
+T: (noun) садовник (Gärtner)
+T: (noun) огородник (Gärtner, Krauter)
+
+## Rudel
+T: (noun) свора (Maatschaft, Maatschapp, Koppel, Meute, Pack, Rudel)
+T: (noun) стая (Horde, Menge, Schar, Schwarm, Zug, Rudel)
+T: (noun) стадо (Herde, Horde, Rudel)
+D: (noun) Gruppe (von zusammengehörenden Tieren)
+
+## Amateur
+T: (noun) любитель (Liebhaber, Freund, Amateur, Dilettant)
+T: (noun) дилетант (Dilettant, Amateur, Laie)
+D: (noun) jemand, der eine Tätigkeit aus Liebhaberei, als Hobby betreibt
+D: (noun) jemand, der eine Aufgabe ohne die nötigen Fachkenntnisse zu bewältigen versucht
+D: (noun) Aktiver in einem Sportverein, der seinen Sport regelmäßig, aber nicht gegen Entgelt betreibt
+D: drückt in Bildungen mit Substantiven aus, dass jemand eine bestimmte Tätigkeit nicht berufsmäßig, sondern aus Spaß an der Sache selbst (und deshalb weniger perfekt) ausübt
+
+## Anstand
+T: (noun) приличие (Anständigkeit, Konvenienz, Anstand)
+T: (noun) манеры (Anstand, Benehmen, Manieren, Sitten)
+T: (noun) промедление (Zögerung, Verschub, Verzögerung, Verschleppung, Verzug, Anstand)
+T: (noun) возражение (Monitum, Einwendung, Erwiderung, Entgegnung, Widerrede, Anstand)
+D: (noun) gute Sitte, schickliches Benehmen
+D: (noun) Schwierigkeit, Ärger
+D: (noun) Ansitz (1)
+
+## Zitrone
+T: (noun) лимон (Zitrone)
+D: (noun) gelbe, länglich runde Zitrusfrucht mit saftigem, sauer schmeckendem Fruchtfleisch und dicker Schale, die reich an Vitamin C ist
+D: (noun) Zitronenbaum
+
+## anstecken
+T: (verb) прикалывать (anstecken, anheften)
+T: (verb) запалить (anzünden, anstecken)
+T: (verb) накалывать (anstecken, anstechen, aufstecken, aufstechen, aufspießen)
+T: (verb) закалывать (erstechen, abstechen, schlachten, zustecken, zuheften, anstecken)
+T: (verb) надевать (anziehen, aufsetzen, umlegen, anlegen, anstecken, aufstecken)
+T: (verb) поджигать (anstecken, anzünden, anbrennen, entzünden)
+T: (verb) зажигать (anzünden, anstecken, entzünden, anbrennen, anfeuern)
+T: (verb) подпалять (anstecken, versengen)
+T: (verb) заражать (infizieren, anstecken, verseuchen, verpesten)
+T: (verb) инфицировать (infizieren, anstecken)
+D: (verb) [mit einer Nadel] befestigen; an etwas stecken
+D: (verb) (einen Ring) an den Finger stecken
+D: (verb) anzünden
+D: (verb) anbrennen
+D: (verb) in Brand stecken
+D: (verb) (eine Krankheit) auf jemanden übertragen
+D: (verb) sich (durch Kontakt mit einem Kranken) eine Krankheit zuziehen
+D: (verb) sich übertragen; leicht auf andere übergehen
+D: (verb) anstechen (2)
+
+## Vati
+T: (noun) папа (Papa, Papi, Vati)
+D: (noun) Vater (1a)
+
+## Begleiter
+T: (noun) сопровождающий (Begleiter, Betreuer, Kondukteur)
+T: (noun) провожатый (Begleiter, Geleiter)
+T: (noun) проводник (Cicerone, Führer, Fremdenführer, Schaffner, Begleiter, Geleiter)
+T: (noun) кондуктор (Schaffner, Begleiter, Konduktor, Billeteur)
+T: (noun) спутник (Gefährte, Begleiter, Gesellschafter, Satellit, Trabant)
+T: (noun) аккомпаниатор (Begleiter)
+D: (noun) jemand, der jemanden, etwas begleitet (1a)
+D: (noun) jemand, der einen Solisten auf einem Instrument begleitet (2)
+D: (noun) Pronomen, das zusammen mit einem Substantiv eine Nominalphrase bildet; Artikelwort
+
+## Blüte
+T: (noun) цветок (Blume, Blüte)
+T: (noun) цвет (Farbe, Flor, Blüte)
+T: (noun) цветение (Blüte, Flor, Blühen)
+T: (noun) расцвет (Blüte, Entfaltung, Aufschwung, Aufstieg)
+T: (noun) процветание (Blüte, Prosperität, Gedeihen)
+T: (noun) сыпь (Blüte, Ausschlag, Hautausschlag)
+T: (noun) фальшивая купюра (Blüte)
+
+## Chemie
+T: (noun) химия (Chemie, Dauerwelle)
+D: (noun) Naturwissenschaft, die die Eigenschaften, die Zusammensetzung und die Umwandlung der Stoffe und ihrer Verbindungen erforscht
+D: (noun) (als schädlich, ungesund o. ä. abgelehnte) Chemikalien (die sich in etwas befinden)
+
+## speichern
+T: (verb) складывать в амбар (einspeichern, speichern)
+T: (verb) хранить на складе (einlagern, lagern, speichern)
+T: (verb) накапливать (ansammeln, sammeln, anhäufen, häufen, aufhäufen, speichern)
+T: (verb) аккумулировать (akkumulieren, speichern)
+T: (verb) записывать в память (speichern)
+T: (verb) сохранять (erhalten, beibehalten, aufrechterhalten, behalten, aufbewahren, speichern)
+T: (verb) запоминать (behalten, sich merken, sich einprägen, speichern)
+D: (verb) ansammeln und aufbewahren
+D: (verb) (Daten) in einem elektronischen Speicher aufbewahren
+
+## geradezu
+T: (adverb) просто (einfach, geradezu, bloß, nur, ja)
+T: (adverb) прямо-таки (geradezu, direkt, regelrecht, einfach, dreist)
+T: (adverb) прямо (gerade, geradeaus, aufrecht, direkt, geradezu, geradeheraus)
+D: (adverb) direkt, sogar; man kann sogar, fast sagen …
+D: (adverb) geradeheraus, offen, unverblümt
+
+## Klimaanlage
+T: (noun) кондиционер (Klimaanlage)
+D: (noun) Anlage (4) zur Regelung des Klimas in [größeren] Räumen oder Fahrzeugen
+
+## Investor
+T: (noun) инвестор (Investor, Kapitalanleger, Anleger, Kapitalgeber)
+T: (noun) вкладчик (Deponent, Kontoinhaber, Investor, Hinterleger, Beiträger, Einlagegläubiger)
+D: (noun) Person, Firma o. Ä., die investiert, Kapital anlegt; Anleger (2)
+
+## dahinten
+T: там сзади
+D: (adverb) an jenem entfernten Ort
+
+## Serienmörder
+T: Серийные убийцы
+
+## Berührung
+T: (noun) прикосновение (Berührung, Bestreichung, Strich)
+T: (noun) касание (Berührung, Bestreichung)
+T: (noun) соприкосновение (Berührung, Fühlung, Oskulation)
+T: (noun) контакт (Berührung, Anfahrt, Verbindung, Kontaktsubstanz, Beziehung, Kontakt)
+T: (noun) затрагивание (Berührung)
+
+## Festplatte
+T: жесткий диск
+D: (noun) fest im Computer eingebaute Magnetplatte als Speichermedium
+
+## Gorilla
+T: (noun) горилла (Gorilla)
+D: (noun) (in den Wäldern Äquatorialafrikas lebender) großer Menschenaffe mit stark vorspringender Schnauze, kleinen Augen, langen Armen und dichtem, [braun]schwarzem Fell
+D: (noun) Leibwächter
+
+## raffiniert
+T: (adjective) рафинированный (raffiniert, verfeinert)
+T: (adjective) очищенный (gereinigt, raffiniert)
+T: (adjective) изысканный (auserlesen, ausgesucht, gesucht, fein, erlesen, raffiniert)
+T: (adjective) утонченный (fein, verfeinert, raffiniert, überfein, superfein, sublim)
+T: (adjective) изощренный (geübt, verfeinert, raffiniert, spitzfindig, ausgeklügelt, subtil)
+T: (adjective) коварный (dämonenhaft, heimtückisch, hinterlistig, hinterhältig, arglistig, raffiniert)
+T: (adjective) хитрый (smart, schlau, listig, verschmitzt, hinterlistig, raffiniert)
+D: (adjective) bis ins Einzelne ausgeklügelt
+D: (adjective) voller Raffinesse (1), Raffinesse besitzend
+D: (adjective) von höchster [ästhetischer] Verfeinerung, Feinheit
+
+## Matrose
+T: (noun) матрос (Matrose, Seemann)
+D: (noun) Seemann der Handelsschifffahrt mit mehrjähriger Ausbildung (Berufsbezeichnung)
+D: (noun) niedrigster Mannschaftsdienstgrad bei der Marine
+D: (noun) Soldat des Dienstgrades Matrose (2a)
+
+## Gramm
+T: (noun) грамм (Gramm)
+D: in Zusammenbildungen, z. B. Autogramm, Elektrokardiogramm
+D: (noun) tausendster Teil eines Kilogramms (Grundeinheit des metrischen Gewichtssystems) g
+
+## Laken
+T: (noun) простыня (Laken, Bettlaken, Betttuch, Bett-Tuch)
+D: (noun) großes Tuch, das als Unterlage für den im Bett Liegenden dient
+
+## Lastwagen
+T: (noun) грузовой автомобиль (Lastkraftwagen, Lastwagen)
+T: (noun) грузовик (Lastkraftwagen, Lastwagen, Laster, Lastauto)
+D: (noun) Lastkraftwagen
+
+## sofern
+T: предоставил
+D: vorausgesetzt, dass
+
+## Privatdetektiv
+T: Частный детектив
+D: (noun) freiberuflich tätiger, in privatem (3b) Auftrag handelnder Detektiv
+
+## Pfadfinder
+T: (noun) скаут (Pfadfinder)
+T: (noun) бойскаут (Pfadfinder)
+D: (noun) Angehöriger bzw. Angehörige einer internationalen Organisation von Jugendlichen
+
+## Hausarrest
+T: Домашний арест
+D: (noun) Strafe, bei der dem Bestraften verboten ist, das Haus zu verlassen
+
+## Lebewesen
+T: (noun) живое существо (Kreatur, Lebewesen, Geschöpf)
+D: (noun) Wesen mit organischem Leben, besonders Mensch oder Tier
+
+## Lösegeld
+T: (noun) выкуп (Auslösung, Ablösung, Loskauf, Lösegeld)
+
+## Dinosaurier
+T: (noun) динозавр (Dinosaurus, Dinosaurier)
+D: (noun) nach dem Mesozoikum ausgestorbenes, oft riesiges Reptil Dino
+
+## Pub
+T: (noun) пивная (Böttcherei, Budike, Kneipe, Bierlokal, Bierstube, Pub)
+D: (noun) englische Bezeichnung für: Kneipe, Wirtshaus
+
+## Kapsel
+T: (noun) капсула (Kapsel)
+T: (noun) капсюль (Kapsel, Zündhütchen)
+T: (noun) коробка (Schachtel, Kapsel, Gerüst, Gehäuse)
+T: (noun) кожух (Kapsel, Haube, Mantel, Schoner, Gehäuse, Abdeckhaube)
+T: (noun) футляр (Montur, Hülse, Kassette, Hülle, Futteral, Kapsel)
+D: (noun) kleiner, runder oder ovaler Behälter
+D: (noun) Arzneimittel, dessen feste oder flüssige Bestandteile von einer Masse aus verdaulichem Stoff (z. B. Gelatine) umschlossen sind
+D: (noun) aus zwei oder mehr miteinander verwachsenen Fruchtblättern gebildete Hülle, die nach der Reife aufspringt, sodass die Samenkörner herausfallen
+D: (noun) durch körpereigene Abwehrstoffe entstandene Umhüllung eines Fremdkörpers, fremden Gewebes o. Ä., die deren Ausbreitung verhindern soll
+
+## Millionär
+T: (noun) миллионер (Millionär)
+
+## runterfallen
+T: падать вниз
+D: (verb) herunter-, hinunterfallen
+
+## verfallen
+T: (adjective) разрушенный (zerstört, verfallen)
+T: (adjective) обветшалый (baufällig, hinfällig, verfallen, morsch)
+T: (adjective) обшарпанный (verfallen, schäbig, ruppig)
+T: (verb) разрушаться (einstürzen, verfallen, zusammenbrechen, zugrunde gehen, zu Grunde gehen)
+T: (verb) хиреть (siechen, eingehen, kränkeln, verfallen, verkümmern)
+T: (verb) приходить в упадок (verfallen, verkommen)
+T: (verb) истекать (verrinnen, ausfließen, inveterieren, ablaufen, verstreichen, verfallen)
+T: (verb) доставаться (zukommen, kommen auf, zufallen, entfallen, verfallen)
+T: (verb) впадать (einmünden, münden, zufließen, geraten, einfallen, verfallen)
+D: (verb) baufällig werden und allmählich zusammenfallen
+D: (verb) seine körperliche [und geistige] Kraft verlieren
+D: (verb) eine Epoche des Niedergangs durchmachen; sich auflösen
+D: (verb) nach einer bestimmten Zeit wertlos oder ungültig werden
+D: (verb) in einen bestimmten [negativen] Zustand, eine bestimmte [negative] Verhaltensweise geraten
+D: (verb) in eine andere Art (innerhalb einer Abstufung) übergehen, hineingeraten
+D: (verb) in einen Zustand der Abhängigkeit von jemandem, etwas geraten
+D: (verb) auf etwas kommen, sich etwas Merkwürdiges, Ungewöhnliches ausdenken
+D: (verb) jemandem, einer Institution zufallen
+D: (verb) von der Wirksamkeit einer Sache betroffen werden
+D: (adjective) baufällig
+D: (adjective) seiner körperlichen [und geistigen] Kraft verlustig gegangen
+D: (adjective) eine Epoche des Niedergangs durchgemacht habend
+D: (adjective) wertlos oder ungültig geworden
+D: (adjective) von jemandem oder etwas abhängig; jemandem hörig
+D: (adjective) sehr verliebt in jemanden
+D: (adjective) suchtkrank
+
+## Kuppel
+T: (noun) купол (Kappe, Kuppel, Zwiebel, Dom, Gewölbe)
+T: (noun) башенка (Zinne, Kuppel, Türmchen)
+T: (noun) маковка (Kuppel, Zwiebelhaube, Mohnkopf)
+D: (noun) Wölbung, meist in Form einer Halbkugel, über einem Raum
+
+## herhören
+T: слушать
+
+## Provinz
+T: (noun) провинция (Provinz)
+T: (noun) губерния (Provinz)
+D: (noun) größeres Gebiet, das eine staatliche oder kirchliche Verwaltungseinheit bildet Prov.
+D: (noun) (im alten Rom) außerhalb Italiens liegender Verwaltungsbezirk unter römischer Herrschaft
+
+## Bindung
+T: (noun) связывание (Verkoppelung, Bindung, Fesselung, Knebelung, Kopplung, Bündeln)
+T: (noun) вязка (Bindung, Stricken)
+T: (noun) скрепление (Zementierung, Befestigung, Bindung)
+T: (noun) связь (Verbindung, Kohärenz, Bindung, Nachrichtentechnik, Beziehung, Nachrichtenübermittlung)
+T: (noun) привязанность (Anhänglichkeit, Bindung)
+T: (noun) обязательство (Obligatorium, Verpflichtung, Obligation, Bindung, Schuld, Zusage)
+T: (noun) крепление (Befestigung, Verankerung, Zurrung, Bindung, Verfestigung, Absteifung)
+T: (noun) коммуникация (Kommunikation, Bindung, Verkehr, Kopplung)
+T: (noun) объединение (Maatschaft, Maatschapp, Verkoppelung, Einung, Vereinigung, Bindung)
+D: (noun) bindende Beziehung; Gebundensein, Verpflichtung
+D: (noun) innere Verbundenheit
+D: (noun) Skibindung
+D: (noun) Verbindung von Kett- und Schussfäden eines Gewebes
+D: (noun) festes Verbundensein, feste Fügung (z. B. von Balken)
+D: (noun) Zusammenhalt von Atomen im Molekül
+D: (noun) Zusammenhalt der Kernbestandteile im Atomkern
+
+## hinzu
+T: (adverb) кроме того (außerdem, hinzu, überdies, sonst, weiterhin, zudem)
+T: (adverb) к (hinzu)
+T: (adverb) к этому (dazu, hinzu)
+D: (adverb) (noch) dazu
+
+## Hausfrau
+T: (noun) домохозяйка (Hausfrau, Hauswirtin)
+T: (noun) домашняя хозяйка (Hausfrau)
+D: (noun) einen Haushalt führende [Ehe]frau
+D: (noun) Vermieterin besonders eines möblierten Zimmers
+
+## silbern
+T: (adjective) серебряный (silbern)
+T: (adjective) серебристый (silbern, silbrig)
+D: (adjective) aus Silber
+D: (adjective) hell, weiß schimmernd; silberfarben
+D: (adjective) hell, hoch und wohltönend
+
+## ehrenwert
+T: (adjective) достойный (würdig, wert, verdienstlich, ehrenwert, ehrwürdig)
+T: (adjective) почтенный (ehrbar, ehrenhaft, ehrenwert, ehrwürdig, angesehen, geschätzt)
+T: (adjective) достопочтенный (ehrenwert, ehrwürdig)
+D: (adjective) (bürgerlich) ehrbar, achtbar
+
+## Treibstoff
+T: (noun) горючее (Brennstoff, Treibstoff, Heizmaterial, Schnaps, Kraftstoff)
+T: (noun) топливо (Brennstoff, Hausbrand, Treibstoff, Heizmaterial, Kraftstoff)
+D: (noun) Kraftstoff
+
+## hoppla
+T: упс
+D: Ausruf, mit dem man innehaltend auf etwas aufmerksam machen möchte
+
+## selig
+T: (adjective) блаженный (selig, glückselig, verzückt, wonnevoll, wonnig)
+T: (adjective) счастливый (glücklich, selig, wonnig)
+T: (adjective) покойный (beschaulich, ruhig, friedlich, behaglich, bequem, selig)
+D: (adjective) [von allen irdischen Übeln erlöst und] des ewigen Lebens, der himmlischen Wonnen teilhaftig
+D: (adjective) verstorben
+D: (adjective) seliggesprochen
+D: (adjective) einem tiefen [spontanen] Glücksgefühl hingegeben
+D: (adjective) leicht betrunken
+D: (weil die betreffende Person es gernhat, gern tut, sich gern so verhält) in dem im Basiswort Genannten [zu sehr] schwelgend, von dem damit verbundenen oder dadurch ausgelösten Gefühl freudig, angenehm erfüllt
+
+## digital
+T: (adjective) цифровой (Zahlen-, nummerisch, digital)
+D: (adjective) mithilfe des Fingers erfolgend
+D: (adjective) in Stufen erfolgend; in Einzelschritte aufgelöst
+D: (adjective) auf Digitaltechnik, Digitalverfahren beruhend
+D: (adjective) in Ziffern darstellend; in Ziffern dargestellt
+
+## Waisenhaus
+T: (noun) дом для сирот (Waisenhaus)
+T: (noun) сиротский приют (Waisenhaus)
+D: (noun) Heim für elternlose Kinder
+
+## bitteschön
+T: пожалуйста
+
+## Alter
+T: (noun) возраст (Alter)
+T: (noun) старость (Senilität, Alter, hohes Alter)
+T: (noun) древность (Altertum, Alter)
+T: (noun) давность (Verjährung, Alter)
+D: (noun) höhere Anzahl von Lebensjahren; Bejahrtheit; letzter Lebensabschnitt
+D: (noun) letzter Lebensabschnitt
+D: (noun) lange Zeit des Bestehens, des Vorhandenseins
+D: (noun) Anzahl der Lebensjahre, Lebenszeit; Lebensabschnitt
+D: (noun) Zeit des Bestehens, Vorhandenseins
+D: (noun) alte Menschen
+D: (noun) bestimmte Altersstufe, in der sich Menschen befinden
+D: (noun) jemand, der alt (1) ist
+D: (noun) Vater
+D: (noun) Ehemann, Freund
+D: (noun) [junge] männliche Person (besonders als Anrede)
+D: (noun) Vorgesetzter, Arbeitgeber, Meister, Chef
+D: (noun) Eltern
+D: (noun) Wein aus einem vergangenen Jahr, bereits ausgegorener Wein
+D: (noun) Tiereltern
+
+## Kanzler
+T: (noun) канцлер (Kanzler)
+D: (noun) Bundeskanzler (1),Bundeskanzler (2)
+D: (noun) Reichskanzler (2a),Reichskanzler (1),Reichskanzler (2b)
+D: (noun) Beamter einer diplomatischen Vertretung, der für die Abwicklung administrativer Angelegenheiten zuständig ist
+D: (noun) leitender Beamter in der Verwaltung einer Hochschule
+D: (noun) hoher geistlicher Würdenträger, der mit der Ausfertigung öffentlicher Urkunden eines Herrschers betraut war
+
+## Gabel
+T: (noun) вилка (Gabel, Stecker)
+T: (noun) развилка (Verzweigung, Gabelung, Gabel, Micke, Verzweiger)
+T: (noun) разветвление (Verzweigung, Gabelung, Gabel, Zwiesel, Verästelung, Zwieselbeere)
+T: (noun) рычаг (Gabel, Hebel, Arm, Spake, Handhebel)
+
+## Gleis
+T: (noun) рельсовый путь (Strecke, Gleis)
+T: (noun) колея (Fahrrinne, Spur, Autospur, Gleis, Spurweite)
+D: (noun) aus zwei in gleichbleibendem Abstand voneinander laufenden [auf Schwellen verlegten] Metallschienen bestehende Fahrspur für Schienenfahrzeuge
+D: (noun) einzelne Schiene des Gleises (a)
+
+## türkisch
+T: (adjective) турецкий (türkisch)
+
+## Quarantäne
+T: (noun) карантин (Quarantäne)
+
+## Stiftung
+T: (noun) учреждение (Etablierung, Gründung, Begründung, Stiftung, Bildung, Errichtung)
+T: (noun) основание (Unterbau, Piedestal, Gründung, Begründung, Stiftung, Errichtung)
+T: (noun) фонд (Stiftung, Fonds, Bestand)
+D: (noun) Schenkung, die an einen bestimmten Zweck gebunden ist, durch die etwas gegründet, gefördert wird
+D: (noun) Institution, Anstalt o. Ä., die durch eine Stiftung (1a) finanziert, unterhalten wird
+D: (noun) das Stiften (2a)
+
+## Gestapo
+T: (noun) гестапо (Gestapo)
+D: (noun) politische Polizei des nationalsozialistischen Regimes
+
+## kurzfristig
+T: (adjective) краткосрочный (kurzfristig)
+T: (adverb) в короткий срок (kurzfristig)
+T: (adverb) внезапно (jählings, plötzlich, kurzfristig, unerwartet)
+T: (adverb) неожиданно (unerwartet, unvermutet, kurzfristig)
+D: (adjective) ohne vorherige Ankündigung [erfolgend]
+D: (adjective) nur für kurze Zeit Geltung habend; nur kurze Zeit dauernd
+D: (adjective) in [möglichst] kurzer Zeit [erfolgend]
+
+## überholen
+T: (verb) переправлять (schleusen, übersetzen, überfahren, überholen)
+T: (verb) обгонять (überholen, zuvorkommen, hinter sich lassen, voreilen)
+T: (verb) перегонять (überholen, überflügeln)
+T: (verb) опережать (voreilen, zuvorkommen, überholen, überflügeln, vorgreifen, vorwegnehmen)
+T: (verb) ремонтировать (instand setzen, wieder herrichten, reparieren, ausbessern, renovieren, überholen)
+
+## erwerben
+T: (verb) приобретать (ankaufen, einhandeln, erstreiten, erwerben, erlangen, sich etw anschaffen)
+T: (verb) заслужить (verdienen, erwerben)
+T: (verb) покупать (einhandeln, kaufen, einkaufen, ankaufen, besorgen, erwerben)
+T: (verb) получать (abgewinnen, bekommen, erhalten, kriegen, empfangen, erwerben)
+T: (verb) добывать (erwerben, beschaffen, verschaffen, auftreiben, ermitteln, gewinnen)
+T: (verb) доставать (erreichen, hervorholen, verschaffen, beschaffen, schaffen, erwerben)
+T: (verb) снискать (erwerben, ernten)
+T: (verb) наживать (erwerben, sich holen, sich zuziehen, verdienen)
+T: (verb) зарабатывать (verdienen, erarbeiten, erwerben, anspringen, sich einhandeln, anlaufen)
+T: (verb) заслуживать (verdienen, erwerben, gewinnen, würdig sein)
+D: (verb) durch Arbeit, Tätigsein erlangen, in seinen Besitz bringen
+D: (verb) sich durch Übung, Lernen o. Ä. aneignen
+D: (verb) durch Kauf, Verhandlungen erlangen
+D: (verb) allmählich herausbilden, sich aneignen
+
+## halleluja
+T: (noun) аллилуйя (Halleluja)
+D: lobet den Herrn
+D: (noun) liturgischer Freudengesang
+
+## Nachforschung
+T: (noun) расследование (Exploration, Untersuchung, Nachforschung, Ermittlung)
+T: (noun) розыск (Ermittelung, Suche, Suchaktion, Fahndung, Ermittlung, Nachforschung)
+T: (noun) поиск (Suche, Suchaktion, Recherche, Nachforschung, Sucharbeit)
+T: (noun) экспертиза (Begutachtung, Expertise, Gutachten, Nachforschung)
+D: (noun) das Nachforschen
+
+## konfrontieren
+T: (verb) устраивать очную ставку (gegenüberstellen, konfrontieren)
+T: (verb) сопоставлять (gegenüberstellen, nebeneinander stellen, konfrontieren, vergleichen, messen)
+T: (verb) противопоставлять (gegenüberstellen, konfrontieren)
+D: (verb) jemanden jemandem gegenüberstellen, besonders um etwas aufzuklären
+D: (verb) in eine Situation bringen, die zur Auseinandersetzung mit etwas [Unangenehmem] zwingt
+D: (verb) als Kontrast, zum Vergleich einer anderen Sache gegenüberstellen
+
+## Mais
+T: (noun) кукуруза (Mais, Korn)
+D: (noun) hochwachsende Pflanze mit breiten, langen Blättern und einem großen, als Kolben wachsenden Fruchtstand mit leuchtend gelben Körnern
+D: (noun) Frucht des Maises (a)
+
+## mindest
+T: (adjective) самый меньший (mindest)
+T: (adjective) минимальный (minimal, wenigste, mindest)
+T: (adjective) ничтожный (mindest, winzig, geringfügig, gering, nichtig, elend)
+T: (adjective) предельно малый (mindest)
+
+## abliefern
+T: (verb) сдавать (abgeben, übergeben, aufgeben, abtreten, abliefern, einliefern)
+T: (verb) отдавать (abgeben, geben, hingeben, erteilen, abliefern, schmecken)
+T: (verb) выдавать (abliefern, erteilen, verklatschen, übergeben, aushändigen, zustellen)
+T: (verb) вручать (aushändigen, insinuieren, überreichen, übergeben, geben, abliefern)
+D: (verb) pflichtgemäß [einem zuständigen Empfänger] übergeben, aushändigen
+D: (verb) an einen vereinbarten Ort bringen, einer zuständigen Stelle übergeben
+
+## Rathaus
+T: (noun) ратуша (Rathaus)
+D: (noun) Gebäude als Sitz des Bürgermeisters und der Gemeindeverwaltung
+
+## Semester
+T: (noun) семестр (Semester)
+T: (noun) полугодие (Halbjahr, Semester)
+D: (noun) Studienhalbjahr an einer Universität, Hochschule
+D: (noun) Person, die in einem bestimmten Semester ihres Studiums steht
+
+## sonderbar
+T: (adjective) странный (schnurrig, absonderlich, einschürig, seltsam, merkwürdig, sonderbar)
+T: (adjective) чудной (schnurrig, wunderlich, absonderlich, sonderbar, komisch, ulkig)
+T: (adjective) чудаковатый (einschürig, sonderbar, verschroben, absonderlich, ulkig, wunderlich)
+T: (adjective) мудреный (überwissenschaftlich, kniffelig, wunderlich, sonderbar, ausgeklügelt, verwickelt)
+T: (adverb) странно (seltsamerweise, sonderbar)
+D: (adjective) vom Üblichen, Erwarteten abweichend; merkwürdig, eigenartig
+
+## Wanne
+T: (noun) ванна (Wanne, Badewanne, Bad)
+D: (noun) größeres, tieferes, längliches, offenes Gefäß, besonders zum Baden
+D: (noun) etwas, was die Form einer Wanne (1a) hat, einer Wanne ähnliches Gefäß
+D: (noun) wannenartige Vertiefung, Mulde
+D: (noun) wannenartige Kabine für einen Pförtner o. Ä.
+
+## Taschenlampe
+T: (noun) карманный фонарик (Taschenlampe)
+D: (noun) kleine Lampe, die mit Batterie funktioniert
+
+## Dauer
+T: (noun) продолжительность (Dauer, Länge, Nachhaltigkeit, Laufzeit, Zeitdauer)
+T: (noun) длительность (Nachhaltigkeit, Dauer, Zeit)
+T: (noun) протяжение (Ausdehnung, Strecke, Weite, Dauer, Länge)
+T: (noun) долгота (Dauer, Länge)
+T: (noun) время (Zeit, Zeitspanne, Dauer, Frist, Stunde, Zeitform)
+T: (noun) срок (Frist, Dauer, Zeit, Termin, Sicht)
+D: (noun) Zeitspanne von bestimmter Länge; Zeitraum
+D: (noun) das Andauern, Fortbestehen; unbegrenzte Zeit
+
+## verärgern
+T: (verb) сердить (ärgern, erzürnen, verärgern, verdrießen, mopsen)
+T: (verb) рассердить (verärgern, erbosen, erzürnen)
+T: (verb) раздосадовать (verärgern, verdrießen, reizen)
+T: (verb) разозлить (erzürnen, verärgern)
+
+## ernten
+T: (verb) убирать урожай (einbringen, einheimsen, ernten, abernten)
+T: (verb) собирать урожай (ernten)
+T: (verb) жать (drücken, pressen, quetschen, spannen, kneifen, ernten)
+T: (verb) пожинать плоды (ernten, lesen)
+T: (verb) снискать (erwerben, ernten)
+D: (verb) (die reifen Feld- und Gartenfrüchte) durch Pflücken, Mähen usw. einbringen
+D: (verb) erhalten; jemandem zuteilwerden
+
+## Scan
+T: сканировать
+D: (noun) gescanntes Dokument
+D: (noun) Scanning
+
+## jämmerlich
+T: (adjective) жалкий (mickerig, mierig, popelig, kläglich, kodderig, jämmerlich)
+T: (adjective) жалостный (kläglich, jämmerlich, mitfühlend)
+T: (adjective) ничтожный (mindest, winzig, geringfügig, gering, nichtig, jämmerlich)
+T: (adjective) плачевный (kläglich, erbärmlich, jammervoll, jämmerlich, elend)
+T: (adjective) убогий (mickerig, mierig, armselig, ärmlich, dürftig, jämmerlich)
+T: (adverb) жалко (jämmerlich, elend)
+
+## Kragen
+T: (noun) ворот (Trülle, Winde, Haspel, Kragen, Blockwinde)
+T: (noun) воротник (Kragen)
+T: (noun) воротничок (Kragen, Bündchen)
+T: (noun) бортик (Kragen)
+D: (noun) den Hals teilweise oder ganz umschließender Teil der Kleidung
+D: (noun) einzelner, nicht fest an ein Kleidungsstück genähter Kragen (1a)
+D: (noun) (meist von Geflügel) Hals
+D: (noun) Hals einer Flasche
+D: (noun) gegen das übrige Fell oder Gefieder abstechender Streifen um den, am Hals von Tieren
+
+## hinreißend
+T: (adjective) увлекательный (hinreißend, spannend, fesselnd, packend, mitreißend)
+T: (adjective) пленительный (fesselnd, bezaubernd, hinreißend, reizend)
+T: (adjective) восхитительный (scharmant, entzückend, hinreißend, wunderschön, herrlich, bewundernswert)
+T: (adjective) чарующий (zauberhaft, traumhaft schön, hinreißend, reizend)
+D: (adjective) begeisternd, bezaubernd
+
+## tanken
+T: (verb) заправлять (zurichten, anrichten, anmachen, einstecken, tanken, betanken)
+T: (verb) заправить (tanken, zurichten)
+T: (verb) накачивать (aufpumpen, tanken, voll pumpen)
+T: (verb) заправляться (tanken, auftanken)
+T: (verb) накачиваться (sich voll pumpen, sich besaufen, tanken)
+D: (verb) Treibstoff o. Ä. in einen Tank füllen [lassen]
+
+## mitkriegen
+T: ладить
+D: (verb) mitbekommen
+
+## Valentinstag
+T: День святого Валентина
+D: (noun) als Tag der Liebenden gefeierter Tag (14. Februar), an dem man kleine Geschenke, Kartengrüße o. Ä. austauscht
+
+## anstelle
+T: (preposition) вместо (anstatt, statt, anstelle, an Stelle, an Stelle von)
+D: stellvertretend für; statt
+D: (adverb) statt
+
+## Ehrenwort
+T: (noun) честное слово (Ehrenwort)
+D: (noun) jemandes feierliche [sich auf seine Ehre stützende] Versicherung, die mit dem Ziel abgegeben wird, eine Aussage oder ein Versprechen zu bekräftigen
+
+## Hauptrolle
+T: Главная роль
+D: (noun) wichtigste Rolle in Schauspiel, Oper oder Film
+
+## Schlamm
+T: (noun) ил (Schlamm, Schlick, Modder)
+T: (noun) тина (Modder, Schlamm, Schlick)
+T: (noun) грязь (Modder, Gemansche, Schmutz, Dreck, Kot, Schlamm)
+T: (noun) шлам (Trübe, Schlamm)
+T: (noun) месиво (Suppe, Matsch, Schlamm, Brei, Mengfutter, Mansch)
+D: (noun) feuchter, breiiger Schmutz; schmierige, aufgeweichte Erde
+D: (noun) weiche, schmierige Ablagerung aus Sand, Erde und organischen Stoffen am Grund von Gewässern
+
+## Klassiker
+T: (noun) классик (Klassiker, Vormeister)
+D: (noun) Vertreter der Klassik (1)
+D: (noun) Künstler oder Wissenschaftler, dessen Werk sich als wegweisend, mustergültig erwiesen hat
+D: (noun) klassisches (3) Werk; etwas, was klassisch (3) geworden ist
+
+## Eigentümer
+T: (noun) собственник (Besitzer, Eigentümer, Inhaber, Gesellschafter, Eigner)
+T: (noun) владелец (Besitzer, Eigentümer, Gesellschafter, Herr, Halter, Inhaber)
+D: (noun) jemandem Gehörendes; Sache, über die jemand die Verfügungs- und Nutzungsgewalt, die rechtliche (aber nicht unbedingt die tatsächliche) Herrschaft hat
+D: (noun) Recht oder Verfügungs- und Nutzungsgewalt des Eigentümers, rechtliche (aber nicht unbedingt tatsächliche) Herrschaft über etwas
+
+## Archiv
+T: (noun) архив (Archiv, Ablage)
+D: (noun) Einrichtung zur systematischen Erfassung, Erhaltung und Betreuung von Schriftstücken, Dokumenten, Urkunden, Akten, insbesondere soweit sie historisch, rechtlich oder politisch von Belang sind
+D: (noun) geordnete Sammlung von [historisch, rechtlich, politisch belangvollen] Schriftstücken, Dokumenten, Urkunden, Akten
+D: (noun) Raum, Gebäude für ein Archiv (a)
+
+## Begräbnis
+T: (noun) похороны (Beerdigung, der letzte Gang, Leichenbestattung, Beisetzung, Leichenzug, Begräbnis)
+T: (noun) погребение (Beerdigung, Leichenbestattung, Beisetzung, Begräbnis, Leichenbegängnis)
+T: (noun) могила (Grab, Begräbnis, Grabmal)
+
+## meinerseits
+T: с моей стороны
+D: (adverb) von mir aus, von meiner Seite aus
+
+## Dienstmädchen
+T: (noun) служанка (Dienerin, Dienstmädchen)
+T: (noun) горничная (Duena, Raumpflegerin, Duenja, Zimmermädchen, Dienstmädchen, Duenna)
+T: (noun) прислуга (Mamsell, Hausangestellte, Dienerin, Bedienung, Dienerschaft, Dienstmädchen)
+T: (noun) домработница (Hausangestellte, Haushaltshilfe, Dienstmädchen)
+
+## Center
+T: центр
+D: (noun) Großeinkaufsanlage [mit Selbstbedienung]
+D: (noun) Einkaufszentrum
+D: (noun) zentraler Angriffsspieler
+
+## Bemühung
+T: (noun) усилие (Bemühung, Mühe, Anstrengung, Kraft, Kraftaufwand, Überwindung)
+T: (noun) труд (Arbeit, Berufsleben, Mühe, Bemühung, Werk)
+T: (noun) старание (Bemühung, Bestreben, Mühe, Anstrengung, Bestrebung, Fleiß)
+T: (noun) хлопоты (Masematten, Betreibung, Mühe, Bemühung, Schererei, Sorgen)
+
+## DJ
+T: диджей
+D: (noun) Discjockey
+
+## aufwärmen
+T: (verb) подогревать (aufwärmen, vorwärmen)
+T: (verb) разогревать (aufwärmen, erhitzen)
+T: (verb) согревать (aufwärmen, erwärmen)
+
+## unklar
+T: (adjective) мутный (matt, trübe, verschleiert, undurchsichtig, unklar)
+T: (adjective) неясный (dämmerhaft, unklar, undeutlich, verschwommen, vage, unbestimmt)
+T: (adjective) непонятный (unklar, unverständlich, unbegreiflich, rätselhaft)
+T: (adjective) невнятный (undeutlich, unklar, dunkel)
+T: (adjective) смутный (unklar, verworren, wirr, undeutlich, unbestimmt, vage)
+T: (adjective) туманный (neblig, nebelig, nebelhaft, dämmerig, dunstig, unklar)
+D: (adjective) (mit dem Auge) nicht klar zu erkennen; verschwommen
+D: (adjective) nicht deutlich, unbestimmt, vage
+D: (adjective) nicht verständlich
+D: (adjective) nicht geklärt, ungewiss, fraglich
+
+## aufschlitzen
+T: (verb) распарывать (auftrennen, aufschlitzen)
+T: (verb) делать разрез (aufschlitzen)
+T: (verb) прорезать щель (schlitzen, aufschlitzen)
+D: (verb) durch Schlitzen öffnen
+
+## zugleich
+T: (adverb) одновременно (gleichzeitig, zugleich)
+T: (adverb) разом (auf einmal, gleichzeitig, plötzlich, zugleich, auf den Schlump)
+T: (adverb) сразу (sofort, gleich, gleichzeitig, prompt, unverzüglich, zugleich)
+T: (adverb) заодно (im Einverständnis, unter der Hand, zugleich)
+D: (adverb) im selben Augenblick, zur gleichen Zeit
+D: (adverb) in gleicher Weise; gleichzeitig
+
+## Schöpfer
+T: (noun) черпак (Schöpfkelle, Kelle, Schaufel, Schöpfer, Becher, Schöpfpolle)
+T: (noun) ковш (Kelle, Schöpfkelle, Schaufel, Schöpfer, Löffel, Becher)
+T: (noun) создатель (Schöpfer, Gestalter, Gründer, Urheber, Vater)
+T: (noun) творец (Schöpfer, Gestalter, Vater)
+
+## Patrone
+T: (noun) патрон (Patrone, Fassung, Einsatz, Patron, Schirmherr, Gönner)
+T: (noun) кассета (Audiokassette, Kassette, Patrone, Spule, Cartridge)
+T: (noun) узор (Dekor, Musterung, Muster, Ornament, Model, Patrone)
+D: (noun) Metallhülse mit Treibladung und Geschoss (als Munition für Feuerwaffen)
+D: (noun) wasserdicht abgepackter Sprengstoff zum Einführen in Bohrlöcher für Sprengungen
+D: (noun) Behälter aus Kunststoff für Tinte, Tusche, Toner o. Ä. zum Einlegen in einen Füllfederhalter, ein Kopiergerät, einen Drucker (2) o. Ä.
+D: (noun) fest schließende, lichtundurchlässige Kapsel mit einem Film, die in die Kleinbildkamera eingelegt wird
+D: (noun) Zeichnung (auf kariertem Papier) für das Muster in der Bindung eines Gewebes
+D: (noun) (gefettetes) Papier, das zum Schutz vor zu starker Hitze über Speisen gedeckt wird
+
+## Wecker
+T: (noun) будильник (Wecker, Signaluhr)
+T: (noun) звонок (Klingel, Glocke, Wecker, Klingelzeichen)
+D: (noun) Uhr, die zu einer gewünschten Zeit ein Klingelzeichen ertönen lässt
+
+## Weltall
+T: (noun) вселенная (Welt, Weltall, All, Universum)
+T: (noun) космос (Kosmos, Weltraum, Weltall, All, Universum)
+T: (noun) мироздание (Weltall)
+D: (noun) der ganze Weltraum und alle darin existierenden materiellen Dinge, Systeme
+
+## Hypothek
+T: (noun) ипотека (Hypothek)
+T: (noun) закладная (Hypothek, Pfandschein, Belehnungsbrief, Grundschuldbrief)
+D: (noun) (zu den Grundpfandrechten gehörendes) Recht an einem Grundstück, einem Wohnungseigentum o. Ä. zur Sicherung einer Geldforderung, das (im Gegensatz zur Grundschuld) mit dieser Forderung rechtlich verknüpft ist
+D: (noun) durch eine Hypothek (1a) entstandene finanzielle Belastung eines Grundstücks, eines Wohnungseigentums o. Ä.
+D: (noun) durch eine Hypothek (1a) gesicherte Geldsumme, die jemandem zur Verfügung gestellt wird
+D: (noun) belastender, negativer Umstand; große, ständige Belastung, Bürde
+
+## überstürzen
+T: торопиться
+
+## pumpen
+T: (verb) качать (schaukeln, schwingen, wiegen, wippen, wackeln, pumpen)
+T: (verb) выкачивать (auspumpen, die Luft auslassen, pumpen, anzapfen)
+D: (verb) mit einer Pumpe (1) befördern
+D: (verb) als Pumpe (1b) in Betrieb sein, arbeiten
+D: (verb) Liegestütze ausführen
+D: (verb) zur schnelleren Vorwärtsbewegung des Boots die Schot des Großsegels abwechselnd kurz heranholen und wieder locker lassen
+D: (verb) durch Licht- oder Elektroneneinstrahlung die Atome eines Lasers auf ein höheres Energieniveau bringen
+D: (verb) jemandem leihen, borgen
+D: (verb) bei, von jemandem borgen, leihen
+
+## Lobby
+T: (noun) лобби (Lobby, Interessengruppe)
+T: (noun) кулуары (Wandelgänge, Lobby)
+D: (noun) Wandelhalle im [britischen, amerikanischen] Gebäude des Parlaments, in der die Abgeordneten mit Wählern und Interessengruppen zusammentreffen
+D: (noun) Interessengruppe, die [in der Lobby (1)] versucht, die Entscheidung von Abgeordneten zu beeinflussen [und die diese ihrerseits unterstützt]
+D: (noun) Vestibül, Hotelhalle
+
+## losfahren
+T: (verb) отъезжать (losfahren)
+T: (verb) трогаться в путь (losfahren)
+T: (verb) стартовать (losfahren, abschwimmen, starten)
+D: (verb) sich fahrend in Bewegung setzen; abfahren, starten
+D: (verb) auf etwas zufahren
+D: (verb) gegen jemanden drohend oder handgreiflich vorgehen
+
+## blenden
+T: (verb) слепить (blenden)
+T: (verb) ослеплять (blenden, verblenden)
+T: (verb) отсвечивать (reflektieren, zurückstrahlen, blenden, schimmern, spiegeln)
+T: (verb) очаровывать (bezaubern, verzaubern, entzücken, blenden, faszinieren, verhexen)
+D: (verb) durch übermäßige Helligkeit das Sehvermögen bei jemandem zeitweise beeinträchtigen
+D: (verb) so stark beeindrucken, jemandes Sinne so gefangen nehmen, dass er bzw. sie [für kurze Zeit] nichts anderes mehr wahrnimmt
+D: (verb) durch äußere Vorzüge sehr für sich einnehmen und dadurch über negative Eigenschaften o. Ä. hinwegtäuschen
+D: (verb) [vorübergehend] das Sehvermögen nehmen
+D: (verb) jemandem die Augen ausstechen, -brennen o. Ä.
+D: (verb) dunkel färben
+
+## Orgasmus
+T: (noun) оргазм (Orgasmus)
+D: (noun) Höhepunkt der sexuellen Erregung
+
+## übernatürlich
+T: (adjective) сверхъестественный (überirdisch, übernatürlich, übersinnlich)
+
+## Campus
+T: (noun) территория университета (Campus, Universitätsgelände)
+D: (noun) Gesamtanlage einer Hochschule; Universitätsgelände
+
+## Herd
+T: (noun) плита (Platte, Tafel, Herd)
+T: (noun) очаг (Feuerstelle, Herd)
+T: (noun) горн (Trompete, Herd, Horn, Bügelhorn)
+T: (noun) под (Ofensohle, Etage, Herd)
+D: (noun) Vorrichtung zum Kochen, Backen und Braten, bei der die Töpfe auf kleinen runden, elektrisch beheizten Platten, auf Gasbrennern oder auf einer über einem Holz- oder Kohlefeuer angebrachten großen Herdplatte (b) erwärmt werden und in die meist auch ein Backofen eingebaut ist
+D: (noun) Stelle, von der aus sich etwas Übles weiterverbreitet
+D: (noun) im Körper genau lokalisierter Ausgangspunkt für eine Krankheit
+D: (noun) Ausgangspunkt von Erdbeben oder vulkanischen Schmelzen
+D: (noun) Teil des Hochofens, der das einzuschmelzende Gut aufnimmt
+
+## Hospital
+T: (noun) госпиталь (Spittel, Hospital, Krankenhaus)
+T: (noun) больница (Spittel, Krankenhaus, Hospital)
+D: (noun) [kleineres] Krankenhaus
+
+## Aufsicht
+T: (noun) надзор (Aufsicht, Überwachung, Beaufsichtigung, Beobachtung, Inspektion, Kontrolle)
+T: (noun) инспекция (Aufsicht, Inspektion, Kontrolle, Besichtigung)
+T: (noun) контроль (Kontrolle, Überwachung, Aufsicht, Prüfung, Überprüfung, Revision)
+T: (noun) попечение (Obsorge, Fürsorge, Sorge, Pflege, Betreuung, Aufsicht)
+T: (noun) присмотр (Aufsicht, Beaufsichtigung, Überwachung, Obhut, Pflege)
+T: (noun) наблюдение (Beobachtung, Observation, Wahrnehmung, Bemerkung, Beaufsichtigung, Aufsicht)
+T: (noun) дежурство (Aufsicht, Dienst)
+T: (noun) дежурный (Aufsicht, Aufsicht führende, Wache, Diensthabende, Aufseher, Wächter)
+T: (noun) наблюдатель (Späher, Aufsicht, Betrachter, Beobachter)
+T: (noun) смотритель (Aufsicht, Aufseher, Wärter)
+T: (noun) надсмотр (Aufsicht, Beaufsichtigung, Überwachung)
+D: (noun) das Achten darauf, dass bestimmte Vorschriften eingehalten werden, dass nichts passiert
+D: (noun) Aufsicht führende Person, Stelle
+D: (noun) die Sicht von oben auf etwas
+
+## Hündchen
+T: (noun) собачка (Drehklinke, Klinke, Abzug, Hündchen)
+
+## renovieren
+T: (verb) обновлять (erneuern, auffrischen, renovieren, verjüngen, einweihen)
+T: (verb) восстанавливать (instand setzen, restituieren, wieder herstellen, wieder aufbauen, aufbauen, renovieren)
+T: (verb) ремонтировать (instand setzen, wieder herrichten, reparieren, ausbessern, renovieren, überholen)
+D: (verb) (schadhaft, unansehnlich Gewordenes) wieder instand setzen, neu herrichten
+
+## durchschneiden
+T: (verb) разрезать (zerschneiden, aufschneiden, durchschneiden, tranchieren, schlitzen, zerschlitzen)
+T: (verb) перерезать (abschneiden, durchschneiden)
+T: (verb) прорезать (ausschneiden, durchschlitzen, durchschneiden, einschneiden)
+T: (verb) рассекать (spalten, durchschneiden)
+T: (verb) пересекать (durchkreuzen, kreuzen, überschneiden, durchschneiden, überqueren, durchqueren)
+D: (verb) schneidend durchtrennen
+D: (verb) in einer scharfen Linie eine Fläche, einen Raum durchqueren, durchziehen (3) (und dadurch optisch teilen)
+D: (verb) in zwei Teile schneiden
+
+## versinken
+T: (verb) тонуть (ertrinken, sinken, versinken, untergehen, untertauchen, versacken)
+T: (verb) коснеть (versumpfen, versinken)
+T: (verb) затонуть (einsinken, untergehen, versinken, untertauchen, untersinken)
+T: (verb) утонуть (ertrinken, versinken, ersaufen)
+T: (verb) утопать (ertrinken, versinken)
+T: (verb) погружаться (zusammensinken, versinken, sinken, tauchen, sich vertiefen)
+T: (verb) оседать (zusammensinken, herabsinken, sich senken, versinken, absacken, sich absetzen)
+T: (verb) опускаться (zurücksinken, zusammensinken, wegsinken, herabsinken, sinken, versinken)
+T: (verb) завязнуть (stecken bleiben, versinken, festsitzen, festfahren)
+T: (verb) предаваться (sich ergeben, sich hingeben, sich widmen, nachhängen, schwelgen, versinken)
+T: (verb) погрязнуть (versinken, festsitzen, stecken bleiben)
+D: (verb) unter die Oberfläche von etwas geraten und verschwinden
+D: (verb) einsinken
+D: (verb) sich einer Sache ganz hingeben und nichts anderes mehr bemerken, spüren
+
+## Tageslicht
+T: (noun) дневной свет (Tageslicht, Tagesschein)
+D: (noun) Licht, natürliche Helligkeit des Tages
+
+## erbitten
+T: (verb) выпрашивать (benzen, erbitten, erbetteln, betteln, erflehen)
+T: (verb) выпросить (erbitten, sich ausbitten)
+T: (verb) вымаливать (erbitten, erbetteln, erflehen)
+T: (verb) упрашивать (benzen, inständig bitten, erbitten)
+D: (verb) höflich, in höflichen Worten um etwas für sich selbst bitten
+D: (verb) aufgrund von Bitten bereit sein (etwas zu tun)
+
+## Beichte
+T: (noun) исповедь (Beichte, Bekenntnisse)
+T: (noun) признание (Anerkennung, Offenbarung, Beichte, Akzeptierung, Bekenntnis, Geständnis)
+D: (noun) Bekenntnis der Sünden in der christlichen Kirche
+D: (noun) Bekenntnis (1a)
+
+## Massage
+T: (noun) массаж (Massage)
+D: (noun) Behandlung des menschlichen Körpers oder einzelner Körperteile durch Klopfen, Kneten, Walken, Reiben, Streichen (zur Steigerung der Durchblutung, zur Lockerung verspannter Muskulatur o. Ä.)
+
+## eisern
+T: (adjective) железный (eisern, ehern)
+T: (adjective) неприкосновенный (unantastbar, unangreifbar, eisern, unangefochten)
+D: (adjective) aus Eisen bestehend
+D: (adjective) unerschütterlich, standhaft
+D: (adjective) unerbittlich hart, streng (an etwas festhaltend)
+
+## wodurch
+T: через который
+D: (adverb) durch welche Sache
+D: (adverb) durch welche (gerade erwähnte) Sache
+
+## umher
+T: (adverb) кругом (rundherum, ringsherum, herum, umher, weithin)
+T: (adverb) вокруг (ringsum, ringsherum, rundherum, herum, umher)
+D: (adverb) ringsum, nach allen Seiten; bald hier[hin], bald dort[hin]
+D: bald hierhin, bald dorthin …, z. B. umherlaufen; er läuft umher, ist umhergelaufen
+
+## Portal
+T: (noun) портал (Portal, Haupteingang)
+D: (adjective) die zur Leber führende Pfortader betreffend, durch sie bewirkt
+D: (noun) baulich hervorgehobener, repräsentativ gestalteter größerer Eingang an einem Gebäude
+D: (noun) torartige Struktur am Eingang zu einem Tunnel
+D: (noun) (fest stehende oder fahrbare) tor-, portalartige Tragkonstruktion (für eine bestimmte Art von Kränen)
+D: (noun) (meist mit Werbung gestaltete) erste Seite eines Internetauftritts
+
+## Zeitalter
+T: (noun) эпоха (Epoche, Zeit, Zeitalter)
+T: (noun) век (Jahrhundert, Zeitalter)
+T: (noun) эра (Ära, Epoche, Zeitalter)
+D: (noun) größerer Zeitraum in der Geschichte; Ära (1b)
+D: (noun) Erdzeitalter, Ära (2)
+
+## auskommen
+T: (verb) обходиться (umgehen, verfahren, behandeln, auskommen, entbehren)
+T: (verb) ладить (sich vertragen, auskommen, harmonieren, zurechtmachen)
+T: (verb) уживаться (auskommen, sich vertragen)
+D: (verb) von etwas so viel zur Verfügung haben oder etwas so einteilen, dass es für einen bestimmten Zweck reicht
+D: (verb) in einer gegebenen Situation, Lage zurechtkommen
+D: (verb) sich vertragen, verstehen
+D: (verb) entkommen, entfliehen, entwischen
+D: (noun) ausreichender Lebensunterhalt; für jemandes Lebensunterhalt ausreichendes Einkommen
+
+## Dock
+T: (noun) док (Dock)
+D: (noun) Anlage in Werften und Häfen zum Überholen, Warten von Schiffen
+D: (noun) Hafenbecken, dessen Wasserstand durch Schleusen konstant gehalten wird
+D: (noun) Gerüst zum Warten, Überholen von Flugzeugen
+
+## stützen
+T: (verb) подпирать (stützen, abstützen)
+T: (verb) упирать (stemmen, stützen)
+T: (verb) поддерживать (halten, stützen, unterstützen, befürworten, eintreten für, unterhalten)
+T: (verb) подкреплять (untermauern, verstärken, bekräftigen, erhärten, bestärken, stützen)
+
+## Antrieb
+T: (noun) побуждение (Veranlassung, Anregung, Ermunterung, Stimulation, Antrieb, Ansporn)
+T: (noun) стимул (Anregung, Stimulus, Anreiz, Ansporn, Antrieb, Impuls)
+T: (noun) импульс (Anregung, Anstoß, Impuls, Antrieb, Ansporn, Puls)
+T: (noun) привод (Vorführung, Antrieb, Triebwerk, Antriebsvorrichtung)
+T: (noun) силовая установка (Antrieb, Triebwerk)
+T: (noun) двигатель (Antrieb, Maschine, Motor, Triebwerk, Triebwerkanlage, Triebwerkeinheit)
+D: (noun) Kraft, die eine Maschine o. Ä. in Gang bringt und in Bewegung hält
+D: (noun) innere Kraft, die jemanden zu einem bestimmten Verhalten treibt
+
+## Armut
+T: (noun) бедность (Armut, Elend, Dürftigkeit)
+T: (noun) нужда (Zores, Not, Armut, Drangsal, Dürftigkeit, Entbehrung)
+T: (noun) убожество (Armseligkeit, Ärmlichkeit, Armut, Dürftigkeit, Erbärmlichkeit, Schäbigkeit)
+T: (noun) нищета (Bettelarmut, Armut, Elend)
+T: (noun) беднота (Armut, Elend, Dürftigkeit, die Armen)
+D: (noun) das Armsein, materielle Not
+D: (noun) Dürftigkeit, Kümmerlichkeit, Kargheit
+
+## aufwecken
+T: (verb) будить (wecken, aufwecken, erwecken, wachrufen)
+T: (verb) пробуждать (aufwecken, wecken, erwecken, wachrufen)
+T: (verb) разбудить (wecken, aufwecken, erwecken, wachrütteln)
+T: (verb) расшевеливать (aufrütteln, aufwecken)
+D: (verb) wach machen, aus dem Schlaf wecken
+D: (verb) auf-, wachrütteln
+
+## Einwand
+T: (noun) возражение (Monitum, Einwendung, Erwiderung, Entgegnung, Widerrede, Einwand)
+T: (noun) отговорка (Ausrede, Ausflucht, Einwand, Vorwand)
+D: (noun) (gegen etwas vorgebrachte) abweichende Auffassung
+
+## Wiese
+T: (noun) луг (Wiese, Trift)
+D: (noun) mit Gras bewachsene, wenig oder nicht bearbeitete Fläche
+
+## Zahlung
+T: (noun) плата (Zahlung, Bezahlung, Gebühr, Platte, Entgelt, Ebene)
+T: (noun) платеж (Zahlung, Leistung, Zahlungsleistung, Zahlungsausgang, Zahlungsvorgang)
+T: (noun) взнос (Erlag, Zahlung, Einlage, Rate, Gebühr, Beitrag)
+D: (noun) das Zahlen; das Gezahltwerden
+D: (noun) gezahlter Geldbetrag
+
+## Rüstung
+T: (noun) вооружение (Rüstung, Aufrüstung, Bewaffnung, Ausrüstung, Waffe)
+T: (noun) доспехи (Rüstung, Harnisch)
+T: (noun) леса (Rüstung, Gerüst)
+T: (noun) оснащение (Ausrüstung, Rüstung, Ausstattung, Bestückung)
+T: (noun) подмости (Rüstung)
+
+## Ast
+T: (noun) сук (Ast)
+T: (noun) сучок (Knagge, Knaggen, Ast, Knoten, Zweig, Auge)
+T: (noun) ветка (Zweig, Ast, Reis)
+T: (noun) ветвь (Branche, Zweig, Ast, Strang)
+T: (noun) лапа (Pfote, Tatze, Pratze, Pranke, Patsche, Ast)
+D: (noun) stärkerer Zweig eines Baumes [der unmittelbar aus dem Stamm hervorgeht]
+D: (noun) Stelle im bearbeiteten Holz, an der ein Ast abzweigte
+D: (noun) Rücken
+D: (noun) krummer, verwachsener Rücken
+
+## dreifach
+T: (adjective) тройной (dreifach)
+T: (adjective) троекратный (dreifach, dreimalig)
+T: (adverb) втрое (dreifach)
+T: (adverb) втройне (dreifach, dreimal)
+D: dreimal genommen, ausgeführt u. Ä.
+
+## Krüppel
+T: (noun) калека (Krüppel)
+T: (noun) инвалид (Geschädigte, Invalide, Behinderte, Körperbehinderte, Krüppel)
+
+## Bestrafung
+T: (noun) наказание (Maßreglung, Strafe, Bestrafung, Maßregelung, Buße, Plage)
+T: (noun) кара (Bestrafung, Abrechnung, Vergeltung, Heimsuchung)
+T: (noun) штраф (Strafe, Bestrafung, Buße, Geldstrafe, Sanktion)
+D: (noun) das Bestrafen; das Bestraftwerden
+
+## eintragen
+T: (verb) вносить (eintragen, hineintragen, einbringen, hereinbringen, einreichen, beitragen)
+T: (verb) занести (hereinbringen, eintragen, verschütten)
+T: (verb) заносить (vorbeibringen, einschleppen, eintragen, verbuchen, zuwehen, verwehen)
+T: (verb) регистрировать (registrieren, eintragen, erfassen, protokollieren, anmelden)
+T: (verb) записывать (verzeichnen, aufschreiben, intitulieren, anschreiben, aufzeichnen, eintragen)
+T: (verb) вписывать (einschreiben, eintragen)
+T: (verb) зачислять (anrechnen, eintragen, einstellen, anstellen, einreihen)
+T: (verb) приносить (zutragen, rapportieren, bringen, herantragen, herbringen, eintragen)
+D: (verb) in eine Liste o. Ä. schreiben
+D: (verb) (als Markierungen o. Ä.) einzeichnen
+D: (verb) in Bezug auf etwas eine rechtsgültige o. ä. Eintragung vornehmen
+D: (verb) sammelnd an einer bestimmten Stelle zusammentragen; irgendwohin tragen
+D: (verb) (besonders von Stoffen, die im ökologischen Bereich eine Rolle spielen) zuführen, hineinbringen; hineingelangen, eindringen lassen
+D: (verb) Ertrag abwerfen, Gewinn bringen; einträglich sein
+D: (verb) (als Folge seines Handelns, Verhaltens o. Ä.) jemandem zuteilwerden lassen; einbringen
+
+## Hummer
+T: (noun) омар (Hummer)
+T: (noun) лобстер (Hummer)
+D: (noun) eine besonders große Art von Krebsen, deren Fleisch als Delikatesse gilt
+
+## Stier
+T: (noun) бык (Stier, Bulle, Ochse, Pfeiler, Rind)
+T: (noun) телец (Stier)
+T: (noun) Телец (Stier)
+D: (adjective) (vom Augenausdruck) glasig, starr, ausdruckslos [ins Leere] blickend
+D: (adjective) ohne Geld; finanziell am Ende
+D: (adjective) flau (c); wie ausgestorben
+D: (noun) geschlechtsreifes männliches Rind; Bulle
+D: (noun) Tierkreiszeichen für die Zeit vom 21. 4. bis 20. 5.
+D: (noun) jemand, der im Zeichen Stier (2a) geboren ist
+D: (noun) Sternbild am nördlichen Sternenhimmel
+
+## Drittel
+T: (noun) треть (Drittel)
+D: den dritten Teil einer genannten Menge ausmachend
+D: (noun) dritter Teil einer Menge, Strecke
+D: (noun) Abschnitt, der den dritten Teil des (in drei gleich große Flächen aufgeteilten) Spielfeldes einnimmt
+D: (noun) zeitlicher Abschnitt, der den dritten Teil der (in drei gleich lange Einheiten geteilten) Spielzeit ausmacht
+
+## Lieferwagen
+T: (noun) пикап (Lieferwagen)
+T: (noun) фургон (Lieferwagen)
+D: (noun) kleiner, meist geschlossener Lastkraftwagen zum Transport leichterer Güter
+
+## hysterisch
+T: (adjective) истеричный (hysterisch)
+T: (adjective) истерический (hysterisch)
+D: (adjective) an Hysterie (1) leidend
+
+## falten
+T: (verb) делать складки (falten)
+T: (verb) морщить (runzeln, falten, knittern, kräuseln, verziehen)
+T: (verb) сгибать (biegen, falzen, verbiegen, umbiegen, krümmen, falten)
+T: (verb) заворачивать (umkrempeln, einlenken, einwickeln, einpacken, einhüllen, falten)
+T: (verb) закладывать складки (falten)
+D: (verb) sorgfältig zusammenlegen, sodass an der umgeschlagenen Stelle eine Falte (1a), ein Knick entsteht
+D: (verb) in Falten (2) ziehen; runzeln
+D: (verb) aus sich heraus Falten bilden, sich in Falten legen
+D: (verb) (von den Händen) zusammenlegen und ineinander verschränken
+D: (verb) in Gesteinsschichten der Erdkruste Falten (3) bilden, entstehen lassen
+D: (verb) aus sich heraus Falten (3) bilden
+
+## Muffin
+T: Маффин
+D: (noun) in einer kleinen Form gebackenes Kleingebäck
+
+## Blondine
+T: (noun) блондинка (Blonde, Blondine)
+D: (noun) Frau mit blonden Haaren
+
+## einweihen
+T: (verb) торжественно открывать (feierlich eröffnen, einweihen)
+T: (verb) освящать (weihen, einweihen, heiligen)
+T: (verb) посвящать (weihen, widmen, einweihen, einführen, einsegnen, initiieren)
+T: (verb) обновлять (erneuern, auffrischen, renovieren, verjüngen, einweihen)
+D: (verb) (ein Bauwerk nach seiner Fertigstellung) in einem Festakt seiner Bestimmung übergeben
+D: (verb) zum ersten Mal tragen, verwenden; in Gebrauch nehmen
+D: (verb) jemanden mit etwas, was er noch nicht weiß oder kennt, was nicht allgemein bekannt ist, was als vertraulich behandelt werden soll, vertraut machen
+
+## zudem
+T: (adverb) кроме того (außerdem, hinzu, überdies, sonst, weiterhin, zudem)
+T: (adverb) к тому же (zudem)
+D: (adverb) außerdem
+
+## Sturz
+T: (noun) падение (Umsturz, Gehre, Rückgang, Absturz, Inzidenz, Sturz)
+T: (noun) свержение (Sturz, Umsturz)
+T: (noun) низвержение (Entthronung, Sturz)
+T: (noun) низложение (Entthronung, Absetzung, Sturz)
+T: (noun) крушение (Sturz, Untergang, Zusammenbruch, Scheitern)
+T: (noun) перемычка (Abdämmung, Abspundung, Dämme, Jumper, Oberschwelle, Sturz)
+T: (noun) обвал (Einsturz, Absturz, Einfall, Erdrutsch, Abrutsch, Sturz)
+D: (noun) das Stürzen (1a)
+D: (noun) das Hinstürzen aus aufrechter Haltung
+D: (noun) [durch Misstrauensvotum] erzwungenes Abtreten einer Regierung, eines Regierenden, Ministers o. Ä.
+D: (noun) Achssturz
+D: (noun) [waagrechter] oberer Abschluss einer Maueröffnung in Form eines Trägers aus Holz, Stein oder Stahl
+D: (noun) Glassturz
+D: (noun) Baumstumpf
+
+## untertauchen
+T: (verb) нырять (tauchen, eintauchen, untertauchen, sich ducken, springen)
+T: (verb) окунаться (eintauchen, tauchen, untertauchen)
+T: (verb) тонуть (ertrinken, sinken, versinken, untergehen, untertauchen, versacken)
+T: (verb) затонуть (einsinken, untergehen, versinken, untertauchen, untersinken)
+T: (verb) скрываться (entweichen, sich verbergen, sich verstecken, flüchten, flüchtig werden, untertauchen)
+T: (verb) исчезать (rarefizieren, verschwinden, schwinden, dahinschwinden, untertauchen, zerrinnen)
+T: (verb) уходить в подполье (untertauchen)
+T: (verb) погружать (einsenken, tauchen, eintauchen, untertauchen, versenken, senken)
+T: (verb) окунать (eintauchen, tauchen, untertauchen)
+D: (verb) unter die Oberfläche tauchen
+D: (verb) unter Wasser drücken
+D: (verb) verschwinden, nicht mehr zu sehen sein
+D: (verb) sich an einen unbekannten Ort begeben und sich so jemandes Zugriff entziehen
+D: (verb) unter etwas tauchen
+
+## bunt
+T: (adjective) пестрый (bunt, buntscheckig, kunterbunt, zusammengewürfelt, gefleckt, scheckig)
+T: (adjective) разноцветный (verschiedenfarbig, vielfarbig, bunt, kunterbunt)
+T: (adjective) смешанный (zusammengewürfelt, vermischt, gemischt, divers, bunt gemischt, bunt)
+T: (adjective) разнородный (verschiedenartig, gemischter Herkunft, gemischt, bunt gemischt, bunt)
+D: (adjective) (im Gegensatz zu den unbunten Farben [Weiß, Grau, Schwarz]) bestimmte, meist leuchtende Farbtöne besitzend
+D: (adjective) gemischt, vielgestaltig
+D: (adjective) ungeordnet, wirr
+
+## Zins
+T: (noun) процент дохода (Zins)
+T: (noun) ссудный процент (Zins)
+T: (noun) подать (Steuer, Abgabe, Zins)
+T: (noun) арендная плата (Pacht, Miete, Zins, Mietbetrag)
+D: (noun) (nach Prozenten berechneter) Betrag, den jemand von der Bank für seine Einlagen (8) erhält oder den er für zeitweilig geliehenes Geld bezahlen muss
+D: (noun) Miete (1)
+D: (noun) Grundzins
+
+## Gemahl
+T: (noun) супруг (Gatte, Ehemann, Gemahl)
+T: (noun) муж (Mann, Ehemann, Gatte, Gemahl)
+D: (noun) Ehemann bzw.Ehefrau (wird gewöhnlich auf den Ehemann einer anderen Frau bezogen und schließt einen höheren gesellschaftlichen Status ein)
+
+## lauschen
+T: (verb) подслушивать (horchen, lauschen, abhören, belauschen, mithören, lüren)
+T: (verb) прислушиваться (lauschen, belauschen, horchen, zuhören)
+D: (verb) [heimlich] mit gespannter Aufmerksamkeit zuhören, sodass einem kein Wort, kein Ton entgehen kann; horchen (1a)
+D: (verb) bestimmten Worten oder Klängen, jemandem zuhören
+D: (verb) horchen (1b)
+
+## verschicken
+T: (verb) отправлять (versenden, absenden, entsenden, senden, verschicken, fortschicken)
+T: (verb) посылать (senden, schicken, nachschicken, verschicken, entsenden)
+T: (verb) ссылать (verschicken, ausweisen, verbannen, deportieren)
+D: (verb) versenden
+D: (verb) zur Erholung, zu einer Kur o. Ä. an einen anderen Ort schicken, reisen lassen
+
+## verjagen
+T: (verb) прогонять (durchjagen, wegjagen, forttreiben, verjagen, herausfeuern, vertreiben)
+T: (verb) сгонять (verjagen, vertreiben, verscheuchen, auftreiben, zusammentreiben, zusammendrängen)
+T: (verb) изгонять (vertreiben, verjagen, verstoßen, austreiben, verweisen, ausstoßen)
+T: (verb) разгонять (verjagen, vertreiben, zerstreuen, verscheuchen, auftreiben, auflösen)
+T: (verb) развеивать (verwehen, verjagen, vertreiben)
+T: (verb) отгонять (abtreiben, verjagen, verscheuchen, zurückdrängen, verbannen)
+D: (verb) fortjagen, gewaltsam vertreiben
+
+## Sprichwort
+T: (noun) пословица (Sprichwort)
+D: (noun) kurz gefasster, lehrhafter und einprägsamer Satz, der eine immer wieder gemachte Erfahrung ausdrückt
+
+## hierfür
+T: для этого
+
+## Vergeltung
+T: (noun) вознаграждение (Belohnung, Entgeld, Bezahlung, Gegenleistung, Provision, Vergeltung)
+T: (noun) отплата (Abrechnung, Vergeltung)
+T: (noun) расплата (Abrechnung, Vergeltung)
+T: (noun) воздаяние (Vergeltung, Belohnung, Entgelt)
+T: (noun) возмездие (Vergeltung)
+T: (noun) кара (Bestrafung, Abrechnung, Vergeltung, Heimsuchung)
+T: (noun) месть (Rache, Vergeltung)
+D: (noun) das Vergelten
+D: (noun) Rache, Revanche (1)
+
+## immerzu
+T: (adverb) беспрестанно (fortwährend, ständig, immerzu)
+D: (adverb) dauernd, ständig [sich wiederholend], immer wieder
+
+## Anfrage
+T: (noun) запрос (Anfrage, Anforderung, Nachfrage, Ersuchen, Forderung, Abfrage)
+D: (noun) Bitte um Auskunft oder Aufklärung
+
+## erzielen
+T: (verb) добиваться (abgewinnen, erlangen, sich bewerben, erreichen, erfechten, erzielen)
+T: (verb) достигать (zuwege bringen, zu Wege bringen, erreichen, erstreben, gelangen, erzielen)
+D: (verb) (ein bestimmtes Ziel, etwas Angestrebtes) erreichen
+
+## Schnurrbart
+T: (noun) усы (Bart, Schnurrbart, Schnauzbart)
+D: (noun) Bart oberhalb des Mundes
+
+## Brötchen
+T: (noun) булка (Semmel, Brötchen)
+T: (noun) булочка (Brötchen, Schrippe)
+T: (noun) сдобная булочка (Brötchen)
+
+## Haushalt
+T: (noun) домашнее хозяйство (Haushalt, Haushaltung)
+T: (noun) дом (Anstalt, Hausstand, Haushalt, Haus, Heim, Geschäft)
+T: (noun) семья (Familie, Hausgemeinschaft, Haushalt, Geschlecht, Angehörigen, Mischpoche)
+T: (noun) бюджет (Haushalt, Etat, Budget, Finanzen)
+D: (noun) Wirtschaftsführung mehrerer [in einer Familie] zusammenlebender Personen oder einer einzelnen Person
+D: (noun) zu einem Haushalt (1) gehörende Personengruppe
+D: (noun) Einnahmen und Ausgaben eines Staates o. Ä.
+
+## Dekan
+T: (noun) декан (Dekan)
+T: (noun) настоятель собора (Dekan)
+D: (noun) Dechant
+D: (noun) Superintendent
+D: (noun) Vorsteher einer Fakultät oder eines Fachbereichs an der Universität
+
+## Portion
+T: (noun) порция (Portion, Schlag)
+T: (noun) дача (Landhaus, Wochenendhaus, Weekendhaus, Datsche, Cottage, Portion)
+T: (noun) доля (Quote, Portion, Teil, Anteil, Bruchteil, Beitrag)
+T: (noun) часть (Fach, Partie, Portion, Teil, Anteil, Verband)
+T: (noun) доза (Dose, Dosis, Portion)
+D: (noun) (besonders von Speisen) [für eine Person bzw. für ein einzelnes Mahl] abgemessene Menge
+D: (noun) bestimmte, meist nicht geringe Menge
+
+## brennend
+T: (adjective) горящий (brennend)
+T: (adjective) животрепещущий (aktuell, brennend)
+T: (adjective) горячий (brühwarm, heiß, brünstig, glühend, warm, brennend)
+T: (adjective) пылкий (brünstig, feurig, hitzig, glühend, heiß, brennend)
+T: (adjective) жгучий (brennend, glühend, brühheiß, heftig)
+T: (adjective) насущный (unabweisbar, unabweislich, lebensnotwendig, dringend, dringlich, brennend)
+D: (adjective) in Flammen stehend
+D: (adjective) beißend, durchdringend, stechend
+D: (adjective) sehr wichtig, akut
+D: (adjective) sehr
+
+## Anker
+T: (noun) якорь (Anker)
+T: (noun) анкер (Anker, Queranker)
+D: (noun) schweres eisernes, an einer Kette oder einem Tau befestigtes, meist zweiarmiges hakenartiges Gerät, das vom Schiff auf den Grund eines Gewässers hinabgelassen wird, wo es sich festhakt und dadurch das Schiff an seinem Platz festhält
+D: (noun) ankerförmiges bewegliches Teil der mechanischen Steuerung der Uhr
+D: (noun) Eisenhaken zur Befestigung von Mauerwerk, Balken o. Ä.
+D: (noun) beweglicher Teil eines elektromagnetischen Geräts, der von einem Magneten angezogen wird
+D: (noun) früheres Flüssigkeitsmaß von etwa 34 bis 39 Litern
+
+## Abfall
+T: (noun) отбросы (Abfall, Ausschuss, Auswurf, Unrat, Abfallstoffe, Schabine)
+T: (noun) отходы (Abfall, Endenabfall, Fusti, Abfallstoffe, Abfallstoff, Ausschuss)
+T: (noun) мусор (Schutt, Kehricht, Müll, Abfall, Schmutz)
+T: (noun) склон (Böschung, Gehre, Neigung, Abhang, Hang, Abfall)
+T: (noun) спад (Flaute, Rückgang, Abfall, Rückschlag, Schwund, Abnahme)
+T: (noun) градиент (Gradient, Gradiente, Zuwachsrate, Abfall)
+T: (noun) затухание (Relaxation, Abfall)
+D: (noun) Reste, die bei der Zubereitung oder Herstellung von etwas entstehen; unbrauchbarer Überrest
+D: (noun) Lossagung von einem Glauben, einem Bündnis, einer bestehenden Bindung; das Abtrünnigwerden gegenüber jemandem, etwas
+D: (noun) Abnahme, Rückgang
+
