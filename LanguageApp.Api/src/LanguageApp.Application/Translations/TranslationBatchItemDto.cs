@@ -5,7 +5,6 @@ public class TranslationBatchItemDto {
 	public string DictionaryName { get; set; } = "";
 	public int TranslationId { get; set; }
 	public string Term { get; set; } = "";
-	public string? TermWordForms { get; set; }
 	public string? TermExample { get; set; }
 	public string Translation { get; set; } = "";
 	public string? TranslationWordForms { get; set; }

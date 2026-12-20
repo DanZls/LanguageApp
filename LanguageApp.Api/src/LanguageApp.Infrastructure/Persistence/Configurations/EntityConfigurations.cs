@@ -31,6 +31,7 @@ internal sealed class DictionaryEntryConfiguration : IEntityTypeConfiguration<Di
 	public void Configure(EntityTypeBuilder<DictionaryEntry> builder) {
 		builder.ToTable("Dictionaries");
 		builder.Property(entry => entry.DictionaryName).HasMaxLength(100);
+		builder.Property(entry => entry.TranslationAlternatives).HasColumnType("text[]").HasDefaultValueSql("'{}'");
 		builder.HasIndex(entry => new { entry.DictionaryName, entry.TranslationId }).IsUnique();
 	}
 }

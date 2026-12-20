@@ -37,9 +37,9 @@
             {{ "..." }}
           }
         </p>
-        @if (isTranslationVisible() && (translation().termWordForms || translation().translationWordForms)) {
+        @if (isTranslationVisible() && translation().translationWordForms) {
           <p class="field__value field__value--secondary">
-            {{ translation().termWordForms || translation().translationWordForms }}
+            {{ translation().translationWordForms }}
           </p>
         }
       </div>

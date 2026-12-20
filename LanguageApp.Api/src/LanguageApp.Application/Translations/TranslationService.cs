@@ -71,7 +71,6 @@ internal sealed class TranslationService(
 				DictionaryName = dictionaryName,
 				TranslationId = entry.TranslationId,
 				Term = entry.Term,
-				TermWordForms = entry.TermWordForms,
 				TermExample = entry.TermExample,
 				Translation = entry.Translation,
 				TranslationWordForms = entry.TranslationWordForms,

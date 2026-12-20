@@ -20,7 +20,6 @@ public abstract class UserWord {
 		DictionaryName = entry.DictionaryName;
 		TranslationId = entry.TranslationId;
 		Term = entry.Term;
-		TermWordForms = entry.TermWordForms;
 		TermExample = entry.TermExample;
 		Translation = entry.Translation;
 		TranslationWordForms = entry.TranslationWordForms;

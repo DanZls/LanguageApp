@@ -2,7 +2,6 @@ export interface TranslationBatchItemDto {
   dictionaryName: string;
   translationId: number;
   term: string;
-  termWordForms: string | null;
   termExample: string | null;
   translation: string;
   translationWordForms: string | null;
