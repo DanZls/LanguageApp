@@ -77,16 +77,25 @@ TargetLanguage: [Russian]
 Process all the rows in Source and add translations to TargetLanguage for each one
 Choose the translations from AutomaticTranslations
 However, do not copy the translations blindly, instead follow these instructions:
-- choose only one Term, the most relevant to learn and the most widely used in everyday life
-- both Term and Translation must be for a single meaning and consist of a single word (phrase) without synonyms provided along
-- if a provided translation is irrelevant, add a translation from your own knowledge
-- find a translation for each Source row, and do not skip any
-- if there is no good translation (i.e. articles to Russian), add "-" as translation
-- duplicates among translations of different terms are acceptable, focus on accurate translations instead of avoiding duplicates 
-- if a verb translates to both perfective and imperfective, assume imperfective as default
-- try to keep parts of speech consistent across term and translation (i.e. better translate "müssen" to "быть должным", not to "нужно")
+1. Add to the Results file named columns `Term`, `Translation`, `TranslationAlternatives`
+    - in Translation put only one translation, the most relevant to learn and the most widely used in everyday life
+    - in TranslationAlternatives (a json-like list) put 1-2 other translations (if also relevant enough)
+    - both Term and Translation must be for a single meaning and consist of a single word (phrase) without synonyms provided along
+    - if a provided translation is irrelevant, add a translation from your own knowledge
+    - find a translation for each Source row, and do not skip any
+    - if there is no good translation (i.e. articles to Russian), add "-" as translation
+    - duplicates among translations of different terms are acceptable, focus on accurate translations instead of avoiding duplicates 
+    - try to keep parts of speech consistent across term and translation (i.e. better translate "müssen" to "быть должным", not to "нужно")
+    - verbs: if a verb translates to both perfective and imperfective, assume imperfective as default
+    - nouns: add a proper article before a Term
+2. Add to the Results file named columns `TermExample`, `TranslationExample`
+    - example sentences
+    - pick examples such that Term appears in TermExample, Translation appears in TranslationExample, and TermExample translates to TranslationExample
+    - choose simple, structured, emotionally neutral examples that allow to see how words are used with their prepositions and declension
+    - good examples: "Sie hat sich von ihm getrennt.", "Die Shuhe passen zu deinem Kleid."
 
-Work in batches of 500 rows without subagents
+Work in batches of 500 rows with subagents, launch all of them in parallel
+Provide subagents with thoughtful prompts to increase accuracy
 After every 500 rows, run a separate subagent without access to AutomaticTranslations to review your work independently
 
 
