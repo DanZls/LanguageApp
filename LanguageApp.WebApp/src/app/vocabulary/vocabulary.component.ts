@@ -110,7 +110,6 @@ export class VocabularyComponent implements OnInit {
 
   playTranslationAudio(): void {
     if (!this.hasTranslationAudio()) {
-      this.notificationService.warning('No audio available for this translation.', 2200);
       return;
     }
 
