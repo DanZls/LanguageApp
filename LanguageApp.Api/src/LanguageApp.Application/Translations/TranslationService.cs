@@ -110,7 +110,9 @@ internal sealed class TranslationService(
 		}
 
 		// The progress row is created the first time the entry is viewed, learned or skipped
-		TranslationLearningInfo info = await learningInfos.FindAsync(update.UserEmail, update.DictionaryName, update.TranslationId, cancellationToken)
+		TranslationLearningInfo? existing = await learningInfos.FindAsync(update.UserEmail, update.DictionaryName, update.TranslationId, cancellationToken);
+		bool isFirstEncounter = existing == null;
+		TranslationLearningInfo info = existing
 			?? learningInfos.Add(new TranslationLearningInfo {
 				UserEmail = update.UserEmail,
 				DictionaryName = update.DictionaryName,
@@ -121,7 +123,7 @@ internal sealed class TranslationService(
 		if (isViewed)
 			info.MarkViewed(now, resetLearnMeter: !isLearned);
 		if (isLearned)
-			info.MarkLearned(now);
+			info.MarkLearned(now, isFirstEncounter);
 		if (isLearned || isSkipped)
 			info.CountAttempt();
 

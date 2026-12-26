@@ -19,10 +19,13 @@ public class TranslationLearningInfo {
 			LearnMeter = 0;
 	}
 
-	/// <summary>Records a successful learning attempt.</summary>
-	public void MarkLearned(DateTimeOffset at) {
+	/// <summary>
+	/// Records a successful learning attempt. A word learned the first time the user encounters it was
+	/// already familiar, so it counts twice.
+	/// </summary>
+	public void MarkLearned(DateTimeOffset at, bool isFirstEncounter) {
 		LastLearnAt = at;
-		LearnMeter += 1;
+		LearnMeter += isFirstEncounter ? 2 : 1;
 	}
 
 	/// <summary>Counts a learned or skipped event; call once per update, however many of the two it carries.</summary>
