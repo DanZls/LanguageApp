@@ -124,7 +124,7 @@ internal sealed class TranslationService(
 			info.MarkViewed(now, resetLearnMeter: !isLearned);
 		if (isLearned)
 			info.MarkLearned(now, isFirstEncounter);
-		if (isLearned || isSkipped)
+		if (isViewed || isLearned)
 			info.CountAttempt();
 
 		await unitOfWork.SaveChangesAsync(cancellationToken);
