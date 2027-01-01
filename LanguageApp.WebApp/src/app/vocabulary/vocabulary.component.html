@@ -56,10 +56,10 @@
         </button>
       }
       @if (isTranslationVisible()) {
-        <button class="action action--soft" type="button" (click)="markLearned()">
+        <button class="action action--soft action--half" type="button" (click)="markLearned()">
           Learned
         </button>
-        <button class="action action--ghost" type="button" (click)="markViewed()">
+        <button class="action action--ghost action--half" type="button" (click)="markViewed()">
           Next
         </button>
         <button class="action action--ghost" type="button" (click)="markMarked()" [disabled]="isMarked()">
